@@ -1,0 +1,44 @@
+{
+  "W4-56185a2843f398f1": {
+    "answer": {
+      "candidate_id": "W4-56185a2843f398f1",
+      "purpose": "Select the ciphering algorithm to use for signalling and data radio bearers.",
+      "procedure": "AS security algorithm configuration; external detail referenced to TS 33.501.",
+      "primary_category": "operational",
+      "secondary_role": "Functional: identifies the algorithm chosen for the security function.",
+      "rationale": "The field directly configures which algorithm is used when ciphering the bearers, so its primary role controls how protection is performed. Its algorithm-identifier role is secondary. This is a draft interpretation of the project categories; confirm it against procedural usage.",
+      "comparison_group": "Security algorithm selection and consistency across bearers",
+      "missing_evidence": "Full procedural usage and TS 33.501 are outside this supplied evidence window.",
+      "citations": [
+        {
+          "evidence_id": "E-2d9b1f28e8dcbd35",
+          "quote": "Indicates the ciphering algorithm to be used for SRBs and DRBs, as specified in TS 33.501 [11]."
+        }
+      ]
+    },
+    "evidence_hash": "78ed541a668157cc7de7055677a9a88eabec56f16e134567ed8898642b409f64",
+    "prompt_version": "week4-v1",
+    "model": "Codex in-chat example draft"
+  },
+  "W4-d0cc1625a5e5f676": {
+    "answer": {
+      "candidate_id": "W4-d0cc1625a5e5f676",
+      "purpose": "Select the integrity-protection algorithm for the applicable signalling and data radio bearers.",
+      "procedure": "AS security algorithm configuration; external detail referenced to TS 33.501 and TS 33.401.",
+      "primary_category": "operational",
+      "secondary_role": "Functional: identifies the selected integrity-protection algorithm.",
+      "rationale": "The field directly specifies the algorithm used to protect bearer integrity, controlling how that protection operates. The source also constrains when nia0 may be configured. Treat algorithm identification as a secondary functional role and review this distinction against the procedure.",
+      "comparison_group": "Security algorithm selection and consistency across bearers",
+      "missing_evidence": "Full procedural usage and external security specifications are not included in this evidence window.",
+      "citations": [
+        {
+          "evidence_id": "E-fc60da442e381fe3",
+          "quote": "Indicates the integrity protection algorithm to be used for SRBs and DRBs, as specified in TS 33.501 [11]."
+        }
+      ]
+    },
+    "evidence_hash": "4133636089b2eed20e2f85c917c8e949c32fc6ab1ba8291baf5cc97faa6bf64e",
+    "prompt_version": "week4-v1",
+    "model": "Codex in-chat example draft"
+  }
+}

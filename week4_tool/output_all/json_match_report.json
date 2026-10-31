@@ -1,0 +1,34 @@
+{
+  "sources": {
+    "ie.json": {
+      "file": "C:\\Users\\atchu\\Downloads\\26Fall-PojectJ-20261022T050145Z-1-001\\26Fall-PojectJ\\ie.json",
+      "sha256": "22b201d882ce7f4a97c8f3a4050fdb1b1b0c31b48782851b00d313061f5ebfec"
+    },
+    "definition.json": {
+      "file": "C:\\Users\\atchu\\Downloads\\26Fall-PojectJ-20261022T050145Z-1-001\\26Fall-PojectJ\\definition.json",
+      "sha256": "8ef6c48d15e80ed819c67f1434e28b0f670e4dc37d33d1f36256f1b90ece13f0"
+    },
+    "index.json": {
+      "file": "C:\\Users\\atchu\\Downloads\\26Fall-PojectJ-20261022T050145Z-1-001\\26Fall-PojectJ\\index.json",
+      "sha256": "1869957759a35d8c5303b398a6c8be6c7eb52253c63e7049b196bab7c8f5e3eb"
+    }
+  },
+  "match_counts": {
+    "matched": 4389,
+    "needs context check": 1915
+  },
+  "description_counts": {
+    "needs description scope check": 1481,
+    "not available": 4419,
+    "source-scoped description": 404
+  },
+  "suggested_group_count": 1366,
+  "fields_with_glossary_terms": 3767,
+  "limits": [
+    "Names alone never establish a field match.",
+    "Missing field versions are flagged; descriptions without a verified version are not promoted.",
+    "Merged/unscoped/ambiguous descriptions are excluded from classification evidence.",
+    "Glossary definitions retain their own sources and do not establish field behavior.",
+    "Groups are structural suggestions, not reviewed functional/procedural comparisons."
+  ]
+}

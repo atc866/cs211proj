@@ -1,0 +1,59 @@
+# ============================================================
+# Spec clause-epoch extraction pipeline - configuration
+# Change `spec_number` to process a different spec (e.g. 38331).
+# ============================================================
+
+spec_number: "38321"
+
+paths:
+  # Input .docx versions live in:  {specs_root}/{spec_number}/vXX_XX_XX.docx
+  specs_root: "/home/wing/chenwei/OAIRan/CR_test/design/specs"
+  # All outputs go to:            {db_root}/{spec_number}/
+  db_root:    "/home/wing/chenwei/OAIRan/CR_test/design/spec_db"
+
+parsing:
+  # Paragraph styles treated as clause headings (python-docx style names).
+  heading_style_prefix: "Heading"
+  max_heading_level: 9
+  # Clause-number pattern at the start of a heading paragraph, e.g.
+  # "5.4.3.1.3", "6.1.3a", "Annex B (informative): ..."
+  # Tab or spaces may separate number and title.
+  skip_before_first_match: true      # skip cover page / ToC region
+  void_title_pattern: "(?i)^\\s*\\(?void\\)?\\s*$"
+
+diff:
+  # A modified clause gets a NEW summary only if its body changed by at least
+  # this many normalized lines (insertions + deletions); otherwise the old
+  # summary is carried forward and marked stale=true.
+  regen_min_changed_lines: 3
+
+summary:
+  # "agent"     -> same prompts, same strict validation, but the model call is
+  #                handed off to an agent session (--emit-tasks / --apply-
+  #                decisions). No API key needed; this is how the shipped
+  #                38321 database was rebuilt.
+  # "anthropic" -> call the Anthropic API (needs ANTHROPIC_API_KEY in env).
+  #                Produces the real summaries AND the typed key_endpoints,
+  #                using the same prompts as construct_spec_db.py.
+  # "stub"      -> offline placeholders only (no network, no key endpoints).
+  #                Rows are marked conclusion_status="STUB" and the run ends
+  #                with a warning: a stub database cannot be used for
+  #                retrieval or clause anchoring.
+  mode: "agent"
+  model: "claude-opus-5"
+  max_body_chars: 30000        # truncate very long clause bodies before LLM
+  batch_sleep_s: 0.3
+  # Key endpoints are typed against the controlled vocabulary at
+  # audit_config.json -> vocab_path (schemas/vocab.json), the same ontology
+  # construct_spec_db.py and the clause-graph-mapping workflow use.
+  audit_config: "/home/wing/chenwei/OAIRan/CR_test/design/schemas/audit_config.json"
+  max_key_endpoints: 24
+
+entities:
+  # Regexes for 3GPP identifiers to populate the `entities` field
+  # (camelCase / hyphenated parameter names, MAC CE-ish title-case phrases).
+  patterns:
+    - "\\b[a-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+\\b"        # drx-onDurationTimer
+    - "\\b[a-z]+(?:[A-Z][a-z0-9]+)+\\b"                  # camelCase words
+    - "\\b(?:[A-Z][a-zA-Z]*\\s){1,4}(?:MAC CE|Timer|Window|Procedure)\\b"
+  max_entities_per_clause: 40

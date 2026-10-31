@@ -1,0 +1,16 @@
+{
+  "specification": "TS 38.331",
+  "version": "19.3.0",
+  "inventory_file": "C:\\Users\\atchu\\Downloads\\26Fall-PojectJ-20261022T050145Z-1-001\\26Fall-PojectJ\\week4_tool\\output_complete\\inventory.json",
+  "inventory_sha256": "a90346db83c3e147c5041b4173d38d62b8cee5a373db3deda9080b4c0787cb03",
+  "clause_file": "C:\\Users\\atchu\\Downloads\\26Fall-PojectJ-20261022T050145Z-1-001\\26Fall-PojectJ\\parser_test\\38331-j30.jsonl",
+  "clause_sha256": "e3a378297421349d71fffa2f5bf9b194910cbb697e050f447e0e1042b3d0827f",
+  "candidate_count": 6968,
+  "clause_count": 704,
+  "status_counts": {
+    "structural definition match found": 6900,
+    "name matches only": 68
+  },
+  "matching": "Case-sensitive complete ASN.1 name tokens. Structural matches additionally use containing named type, nested field path, and datatype. Matches do not establish behavior or project relevance.",
+  "text_preservation": "Complete parsed clause text is retained unchanged. Parser whitespace normalization and table serialization already occurred upstream. Preview windows are not complete evidence; open the full clause and parent context. External references are not resolved."
+}
