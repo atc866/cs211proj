@@ -29,5 +29,7 @@ htmlcov/
 
 # Large deterministic Week 6 output (rebuild from tracked Week 4/5 inputs)
 week6_tool/output/evidence_packs.jsonl
+# Rebuildable Week 7 corpus, retrieval, graph, and screening outputs.
+week7_tool/output/
 build/
 dist/
