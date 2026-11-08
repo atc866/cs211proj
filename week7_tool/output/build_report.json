@@ -1,0 +1,56 @@
+{
+  "candidate_count": 899,
+  "indexed_candidate_count": 899,
+  "extra_inventory_candidate_count": 6069,
+  "included_extra_candidate_count": 0,
+  "excluded_extra_candidate_count": 6069,
+  "extras_included": false,
+  "scope_definition": "Week 4 indexed candidates only; extras are excluded unless --include-extras is supplied",
+  "classification_definition": {
+    "Functional": "Identifies, describes, selects, or carries a capability, resource, measurement, or configuration value.",
+    "Operational": "Governs execution, timing, conditions, procedures, states, or control behavior.",
+    "tie_break": "Functional when evidence is sparse or tied; operational requires positive behavior/procedure cues."
+  },
+  "clause_count": 704,
+  "top_k": 8,
+  "classification_counts": {
+    "Functional": 745,
+    "Operational": 154
+  },
+  "classification_evidence_counts": {
+    "no field-scoped description": 695,
+    "exact field label in associated description context": 159,
+    "source-scoped JSON definition": 45
+  },
+  "candidate_scope_counts": {
+    "indexed": 899
+  },
+  "path_records": 3249,
+  "parent_child_edges": 124,
+  "branch_membership_rows": 14503,
+  "parameters_with_retrieved_context": 899,
+  "interaction_pairs": 892,
+  "all_textual_co_use_pairs_before_screen": 1492,
+  "weakness_candidates": 35,
+  "potential_redundancy_pairs": 28,
+  "possible_name_ambiguity_pairs": 7,
+  "automated_conflict_candidates": 0,
+  "documented_seed_conflicts": 0,
+  "outputs": {
+    "classifications": "candidate_classifications.csv",
+    "functional": "functional_candidates.csv",
+    "operational": "operational_candidates.csv",
+    "contexts": "evidence_packs.jsonl",
+    "paths": "containment_paths.jsonl",
+    "branches": "branch_membership.csv",
+    "interactions": "parameter_interactions.csv",
+    "findings": "weakness_candidates.csv"
+  },
+  "method_limits": [
+    "Classifications are deterministic automated assignments under the documented two-way definition, not expert-validated ground truth.",
+    "A shared containment path means co-contained, not necessarily simultaneously present; CHOICE and conditional presence must be checked.",
+    "Co-use is detected from local textual co-occurrence and does not prove simultaneous applicability.",
+    "TF-IDF is lexical sparse similarity, not semantic equivalence; redundancy rows are candidates only.",
+    "The deck's known eRedCap conflict involves candidates outside the default indexed scope and is excluded unless extras are included."
+  ]
+}

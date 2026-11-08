@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import Counter
 from week4 import parse_fields, section_spans, blocks
 ROOT=Path(__file__).resolve().parent
-SOURCE=ROOT.parent/'TS38331_Security_Handover_IE_Inventory.md'
+SOURCE=ROOT.parent/'guidance'/'reference'/'TS38331_Security_Handover_IE_Inventory.md'
 OUT=ROOT/'output_all'
 lines=SOURCE.read_text(encoding='utf-8-sig').splitlines()
 spans=section_spans(lines)

@@ -1,7 +1,7 @@
 import json,re,csv,collections,hashlib
 from pathlib import Path
 root=Path(__file__).resolve().parent
-source=root.parent/'TS38331_Security_Handover_IE_Inventory.md'
+source=root.parent/'guidance'/'reference'/'TS38331_Security_Handover_IE_Inventory.md'
 out=root/'output_all'; d=json.loads((out/'inventory.json').read_text(encoding='utf-8')); lines=source.read_text(encoding='utf-8-sig').splitlines(); pool=d['evidence_pool']; candidates=d['candidates']
 sections={int(m.group(1)):i for i,s in enumerate(lines) if (m:=re.match(r'^## (\d+)\.',s))}
 def span(n): return range(sections[n]+1,sections.get(n+1,len(lines)))

@@ -2,7 +2,8 @@
 """Build sparse, path-aware Week 7 retrieval and weakness-screening artifacts.
 
 Uses only the standard library and the tracked Week 4/5 source artifacts.
-The categories and findings are screening drafts, never human-confirmed.
+Classifications are deterministic project-rule assignments; weakness findings
+remain screening candidates, not confirmed defects.
 """
 from __future__ import annotations
 import argparse
@@ -18,7 +19,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_INVENTORY = ROOT / "week4_tool" / "output_complete" / "inventory.json"
 DEFAULT_LOOKUP = ROOT / "week5_tool" / "output" / "lookup.sqlite"
-DEFAULT_DRAFTS = ROOT / "week4_tool" / "output" / "assisted_drafts.csv"
 DEFAULT_OUT = Path(__file__).resolve().parent / "output"
 WORD = re.compile(r"[A-Za-z][A-Za-z0-9-]*")
 VERSION = re.compile(r"-(?:r\d+|v\d{3,4})$", re.I)
@@ -30,11 +30,13 @@ OP_CUES = {
     "timer": 3, "period": 2, "periodicity": 3, "offset": 3, "trigger": 3,
     "prohibit": 3, "schedule": 3, "monitoring": 2, "monitor": 2,
     "searchspace": 2, "request": 2, "activation": 2, "deactivation": 2,
-    "reconfiguration": 2, "reestablish": 2, "release": 2, "addmod": 2,
+    "reconfiguration": 2, "reestablish": 2, "reestablishment": 2,
+    "release": 2, "addmod": 2,
     "sequence": 2, "state": 2, "condition": 2, "procedure": 2,
     "start": 2, "stop": 2, "end": 2, "switch": 2, "hopping": 2,
-    "slot": 1, "occasion": 2, "reporting": 2, "reportconfig": 2,
+    "slot": 1, "occasion": 2, "reporting": 2,
     "mapping": 2, "enabled": 1, "disabled": 1, "cause": 1,
+    "time": 2, "periodic": 2,
 }
 FUNC_CUES = {
     "identifier": 3, "identity": 2, "resource": 3, "list": 2,
@@ -145,13 +147,24 @@ def exact_context_description(c, pool, all_field_names, all_field_aliases):
                 return text, "exact field label in associated description context"
     return "", "no field-scoped description"
 
-def category_draft(c, description, basis, prior):
-    if c["candidate_id"] in prior:
-        x = prior[c["candidate_id"]]
-        return x["primary_category_draft"], x.get("secondary_role_draft", "None"), "medium", "previous evidence-scoped draft"
-    full = (c.get("field", "") + " " + c.get("structure", "") + " " + description).lower()
-    op = sum(weight for cue, weight in OP_CUES.items() if cue in re.sub(r"[^a-z0-9]", "", full))
-    fu = sum(weight for cue, weight in FUNC_CUES.items() if cue in re.sub(r"[^a-z0-9]", "", full))
+def classify_parameter(c, description):
+    # Exclude container names: a parameter under an RRCReconfiguration
+    # structure is not automatically operational because of its parent.
+    full = (c.get("field", "") + " " + description)
+    def words(value):
+        value = re.sub(r"([a-z0-9])([A-Z])", r"\1 \2", value)
+        return re.findall(r"[A-Za-z]+|\d+", value.lower())
+    tokens = words(full)
+    def has_cue(cue):
+        phrase = words(cue.replace("-", " "))
+        key = "".join(phrase)
+        return any("".join(tokens[i:i+width]) == key
+                   for width in range(1, min(3, len(tokens))+1)
+                   for i in range(len(tokens)-width+1))
+    op_hits = [cue for cue in OP_CUES if has_cue(cue)]
+    fu_hits = [cue for cue in FUNC_CUES if has_cue(cue)]
+    op = sum(OP_CUES[cue] for cue in op_hits)
+    fu = sum(FUNC_CUES[cue] for cue in fu_hits)
     # Definition prose is more informative than the ASN.1 representation type.
     if description:
         if re.search(r"\b(controls?|triggers?|timing|periodicity|offset|prohibit|procedure|sequence|monitoring occasion|shall ignore|release|re-establish)\b", description, re.I):
@@ -161,11 +174,23 @@ def category_draft(c, description, basis, prior):
         confidence_base = "medium"
     else:
         confidence_base = "low"
-    if op >= 2 and fu >= 2 and abs(op-fu) <= 1:
-        return ("Operational" if op >= fu else "Functional"), ("Functional" if op >= fu else "Operational"), confidence_base, basis
-    if max(op, fu) < 2 or abs(op-fu) < 2:
-        return "Unresolved", "None", "low", "insufficient direct role cues"
-    return ("Operational" if op > fu else "Functional"), "None", confidence_base, basis
+    # ``supportedMaxAperiodic...`` names a capability quantity. Do not read
+    # the substring "period" inside "aperiodic" as timing evidence.
+    if tokens and tokens[0] in {"supported", "support", "supports"} and any(x in tokens for x in ("max", "maximum", "number", "quantity", "capability")):
+        fu += 4
+        fu_hits.append("supported capability/count override")
+        op = max(0, op - 3)
+    # Functional covers fields that identify, describe, select, or carry a
+    # capability, resource, measurement, or configuration value. Operational
+    # covers execution, timing, conditions, procedures, states, and control.
+    # When cues tie or are absent, use Functional: ASN.1 information elements
+    # usually encode data/configuration, while operational requires positive
+    # evidence that a field governs behavior or procedure.
+    if op > fu:
+        return "Operational", confidence_base, "operational role cues outweigh functional cues", ";".join(op_hits), ";".join(fu_hits)
+    if fu > op:
+        return "Functional", confidence_base, "functional role cues outweigh operational cues", ";".join(op_hits), ";".join(fu_hits)
+    return "Functional", "defaulted", "default: data/configuration field; no stronger operational evidence", ";".join(op_hits), ";".join(fu_hits)
 
 class Aho:
     """Compact exact-token multi-pattern matcher."""
@@ -253,17 +278,20 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--inventory", type=Path, default=DEFAULT_INVENTORY)
     ap.add_argument("--lookup", type=Path, default=DEFAULT_LOOKUP)
-    ap.add_argument("--drafts", type=Path, default=DEFAULT_DRAFTS)
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
     ap.add_argument("--top-k", type=int, default=8)
+    ap.add_argument("--include-extras", action="store_true",
+                    help="also process supporting/message/UE-variable records outside the current 899-record scope")
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
+    stale_unresolved = args.out / "unresolved_candidates.csv"
+    if stale_unresolved.exists(): stale_unresolved.unlink()
     inventory, pool, candidates = load_candidates(args.inventory)
+    full_candidate_count = len(candidates)
+    indexed_candidate_count = sum(bool(c.get("indexed_candidate")) for c in candidates)
+    if not args.include_extras:
+        candidates = [c for c in candidates if c.get("indexed_candidate")]
     clauses = load_clauses(args.lookup)
-    prior = {}
-    if args.drafts.exists():
-        with args.drafts.open(encoding="utf-8-sig", newline="") as f:
-            for r in csv.DictReader(f): prior[r["candidate_id"]] = r
 
     # Candidate name aliases and type/path labels are indexed once, then every
     # clause is scanned once with Aho-Corasick rather than per-candidate scans.
@@ -312,17 +340,18 @@ def main():
     for c in candidates:
         desc, basis = exact_context_description(c, pool, all_field_names, all_field_aliases)
         descs[c["candidate_id"]] = (desc, basis)
-        category, secondary, confidence, class_basis = category_draft(c, desc, basis, prior)
-        scope = "indexed" if c.get("indexed_candidate") else "supporting/message/variable scope needs review"
+        category, confidence, class_basis, op_hits, fu_hits = classify_parameter(c, desc)
+        scope = "indexed" if c.get("indexed_candidate") else ("extra scope; included explicitly" if args.include_extras else "extra scope; excluded by default")
         classifications.append({"candidate_id": c["candidate_id"], "field": c.get("field"),
             "structure": c.get("structure"), "field_path": c.get("field_path"), "datatype": c.get("datatype"),
-            "primary_category_draft": category, "secondary_role_draft": secondary,
+            "primary_category": category,
             "confidence": confidence, "classification_basis": class_basis,
+            "operational_cues": op_hits, "functional_cues": fu_hits,
             "description_basis": basis, "purpose_evidence": desc[:800], "scope_status": scope,
-            "review_status": "Draft; human review required"})
+            "classification_status": "Automatically classified under project rule"})
     write_csv(args.out / "candidate_classifications.csv", list(classifications[0]), classifications)
-    for cat, filename in (("Functional","functional_candidates.csv"),("Operational","operational_candidates.csv"),("Unresolved","unresolved_candidates.csv")):
-        subset = [r for r in classifications if r["primary_category_draft"] == cat]
+    for cat, filename in (("Functional","functional_candidates.csv"),("Operational","operational_candidates.csv")):
+        subset = [r for r in classifications if r["primary_category"] == cat]
         write_csv(args.out / filename, list(classifications[0]), subset)
     classification_by_id={r["candidate_id"]:r for r in classifications}
 
@@ -407,8 +436,7 @@ def main():
             chosen=sorted(best.values(),key=lambda x:(-x["score"],x["clause"],x["match_start"]))[:args.top_k]
             paths=cpaths[cid]
             pack={"candidate_id":cid,"field":c.get("field"),"structure":c.get("structure"),"field_path":c.get("field_path"),
-                "datatype":c.get("datatype"),"primary_category_draft":classification_by_id[cid]["primary_category_draft"],
-                "secondary_role_draft":classification_by_id[cid]["secondary_role_draft"],
+                "datatype":c.get("datatype"),"primary_category":classification_by_id[cid]["primary_category"],
                 "containment_paths":paths,"top_k":chosen,
                 "source_clause":c.get("clause"),"source_entry":c.get("source_entry"),
                 "description":descs[cid][0],"description_basis":descs[cid][1],
@@ -580,8 +608,17 @@ def main():
                                 "structure":candidate_by_id[cid].get("structure"),"member_count":len(ids)})
     write_csv(args.out / "branch_membership.csv",["branch_path","candidate_id","field","structure","member_count"],branch_rows)
 
-    report={"candidate_count":len(candidates),"clause_count":len(clauses),"top_k":args.top_k,
-      "classification_counts":dict(Counter(r["primary_category_draft"] for r in classifications)),
+    report={"candidate_count":len(candidates),"indexed_candidate_count":indexed_candidate_count,
+      "extra_inventory_candidate_count":full_candidate_count-indexed_candidate_count,
+      "included_extra_candidate_count":sum(not c.get("indexed_candidate") for c in candidates),
+      "excluded_extra_candidate_count":full_candidate_count-len(candidates),
+      "extras_included":args.include_extras,
+      "scope_definition":"Week 4 indexed candidates only; extras are excluded unless --include-extras is supplied",
+      "classification_definition":{"Functional":"Identifies, describes, selects, or carries a capability, resource, measurement, or configuration value.",
+        "Operational":"Governs execution, timing, conditions, procedures, states, or control behavior.",
+        "tie_break":"Functional when evidence is sparse or tied; operational requires positive behavior/procedure cues."},
+      "clause_count":len(clauses),"top_k":args.top_k,
+      "classification_counts":dict(Counter(r["primary_category"] for r in classifications)),
       "classification_evidence_counts":dict(Counter(r["description_basis"] for r in classifications)),
       "candidate_scope_counts":dict(Counter(r["scope_status"] for r in classifications)),
       "path_records":len(path_rows),"parent_child_edges":len(parent_edges),"branch_membership_rows":len(branch_rows),
@@ -590,15 +627,15 @@ def main():
       "potential_redundancy_pairs":len(redundant),"possible_name_ambiguity_pairs":len(ambiguities),"automated_conflict_candidates":0,
       "documented_seed_conflicts":len([x for x in conflicts if x["finding_type"]=="known_example_conflict_retrieved"]),
       "outputs":{"classifications":"candidate_classifications.csv","functional":"functional_candidates.csv",
-        "operational":"operational_candidates.csv","unresolved":"unresolved_candidates.csv",
+        "operational":"operational_candidates.csv",
         "contexts":"evidence_packs.jsonl","paths":"containment_paths.jsonl","branches":"branch_membership.csv",
         "interactions":"parameter_interactions.csv","findings":"weakness_candidates.csv"},
-      "method_limits":["All classifications are drafts. The existing 54 evidence-scoped Week 4 drafts are seeded; remaining labels use transparent sparse lexical cues and require review.",
+      "method_limits":["Classifications are deterministic automated assignments under the documented two-way definition, not expert-validated ground truth.",
         "A shared containment path means co-contained, not necessarily simultaneously present; CHOICE and conditional presence must be checked.",
         "Co-use is detected from local textual co-occurrence and does not prove simultaneous applicability.",
         "TF-IDF is lexical sparse similarity, not semantic equivalence; redundancy rows are candidates only.",
-        "The project example conflict is retrieved as a seed so it can be checked against the extracted clauses."]}
+        "The deck's known eRedCap conflict involves candidates outside the default indexed scope and is excluded unless extras are included."]}
     (args.out/"build_report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-    print(json.dumps({k:report[k] for k in ("candidate_count","clause_count","classification_counts","candidate_scope_counts","path_records","parent_child_edges","parameters_with_retrieved_context","interaction_pairs","weakness_candidates","potential_redundancy_pairs","possible_name_ambiguity_pairs","automated_conflict_candidates","documented_seed_conflicts")},indent=2))
+    print(json.dumps({k:report[k] for k in ("candidate_count","excluded_extra_candidate_count","classification_counts","candidate_scope_counts","path_records","parent_child_edges","parameters_with_retrieved_context","interaction_pairs","weakness_candidates","potential_redundancy_pairs","possible_name_ambiguity_pairs","automated_conflict_candidates","documented_seed_conflicts")},indent=2))
 
 if __name__=="__main__": main()

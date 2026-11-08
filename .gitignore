@@ -29,7 +29,15 @@ htmlcov/
 
 # Large deterministic Week 6 output (rebuild from tracked Week 4/5 inputs)
 week6_tool/output/evidence_packs.jsonl
-# Rebuildable Week 7 corpus, retrieval, graph, and screening outputs.
+# Rebuildable Week 7 output. Track the compact final classification and summary;
+# keep large retrieval/graph artifacts local and reproducible.
 week7_tool/output/
+!week7_tool/output/
+week7_tool/output/*
+!week7_tool/output/build_report.json
+!week7_tool/output/candidate_classifications.csv
+!week7_tool/output/functional_candidates.csv
+!week7_tool/output/operational_candidates.csv
+!week7_tool/output/weakness_candidates.csv
 build/
 dist/

@@ -1,6 +1,6 @@
 import json,hashlib
 from pathlib import Path
-root=Path(__file__).resolve().parent; out=root/'output_all'; source=root.parent/'TS38331_Security_Handover_IE_Inventory.md'; lines=source.read_text(encoding='utf-8-sig').splitlines(); d=json.loads((out/'inventory.json').read_text(encoding='utf-8')); types=d['types']; items=[]
+root=Path(__file__).resolve().parent; out=root/'output_all'; source=root.parent/'guidance'/'reference'/'TS38331_Security_Handover_IE_Inventory.md'; lines=source.read_text(encoding='utf-8-sig').splitlines(); d=json.loads((out/'inventory.json').read_text(encoding='utf-8')); types=d['types']; items=[]
 for i,t in enumerate(types):
  if t['field_count']!=0: continue
  start=t['line']-1; end=types[i+1]['line']-1 if i+1<len(types) else next(j for j in range(start+1,len(lines)) if lines[j].startswith('## 8.'))

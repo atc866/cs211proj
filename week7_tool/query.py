@@ -13,7 +13,7 @@ def csv_rows(path):
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--candidate",help="candidate ID")
-    ap.add_argument("--category",choices=("Functional","Operational","Unresolved"))
+    ap.add_argument("--category",choices=("Functional","Operational"))
     ap.add_argument("--parent",help="exact structure/path label (falls back to substring only when there is no exact match)")
     ap.add_argument("--limit",type=int,default=20)
     ap.add_argument("--top-k",type=int,default=8)
@@ -23,7 +23,7 @@ def main():
     selected=set()
     match_mode=None
     if args.candidate:selected.add(args.candidate)
-    elif args.category:selected.update(r["candidate_id"] for r in classes if r["primary_category_draft"]==args.category)
+    elif args.category:selected.update(r["candidate_id"] for r in classes if r["primary_category"]==args.category)
     elif args.parent:
         branch_rows=csv_rows(OUT/"branch_membership.csv")
         needle=args.parent.strip().lower()
@@ -50,7 +50,7 @@ def main():
         if not r:continue
         p=packs.get(cid,{})
         out.append({"candidate_id":cid,"field":r["field"],"structure":r["structure"],
-            "category_draft":r["primary_category_draft"],"confidence":r["confidence"],
+            "category":r["primary_category"],"confidence":r["confidence"],
             "scope_status":r["scope_status"],"containment_paths":p.get("containment_paths",[]),
             "top_k":p.get("top_k",[])[:args.top_k]})
     result={"selected_count":len(selected),"returned":len(out),"items":out}

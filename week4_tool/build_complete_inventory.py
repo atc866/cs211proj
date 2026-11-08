@@ -1,7 +1,7 @@
 import json, hashlib
 from pathlib import Path
 from week4 import section_spans,blocks,make_evidence,export
-ROOT=Path(__file__).resolve().parent; src=ROOT.parent/'TS38331_Security_Handover_IE_Inventory.md'; prev=ROOT/'output_all'; out=ROOT/'output_complete'; out.mkdir(exist_ok=True)
+ROOT=Path(__file__).resolve().parent; src=ROOT.parent/'guidance'/'reference'/'TS38331_Security_Handover_IE_Inventory.md'; prev=ROOT/'output_all'; out=ROOT/'output_complete'; out.mkdir(exist_ok=True)
 data=json.loads((prev/'inventory.json').read_text(encoding='utf8')); sections=json.loads((prev/'fields_with_sections.json').read_text(encoding='utf8')); lines=src.read_text(encoding='utf8').splitlines(); spans=section_spans(lines)
 by_id={r['candidate_id']:r for r in data['candidates']}; pool=data['evidence_pool']; added=0
 context={}
