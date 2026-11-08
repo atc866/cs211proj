@@ -1,0 +1,14 @@
+{
+  "row_count": 9,
+  "primary_category_counts": {
+    "Functional": 3,
+    "Operational": 6
+  },
+  "all_are_unreviewed_drafts": true,
+  "selection_rule": "Include only records with exactly one definition candidate whose container exactly matches candidate.structure; other occurrences in an aggregate are excluded.",
+  "limitations": [
+    "This recovers only 9 of 236 possible-description records.",
+    "Review the full clause before accepting a category.",
+    "No conflict, ambiguity, or redundancy conclusion is implied."
+  ]
+}

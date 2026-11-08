@@ -26,5 +26,8 @@ Thumbs.db
 .coverage
 htmlcov/
 *.egg-info/
+
+# Large deterministic Week 6 output (rebuild from tracked Week 4/5 inputs)
+week6_tool/output/evidence_packs.jsonl
 build/
 dist/
