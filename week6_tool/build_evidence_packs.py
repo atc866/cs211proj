@@ -24,15 +24,61 @@ def display_path(path):
         return str(path)
 
 # Internal clause citations are resolved against the indexed TS 38.331 clauses.
-CLAUSE_REF = re.compile(r"(?i)\b(?:clause|clauses)\s+((?:\d+(?:\.\d+)+(?:\s*(?:,|and|or|to|–|-)?\s*)?)+)")
-CLAUSE_NUM = re.compile(r"\d+(?:\.\d+)+")
+CLAUSE_TOKEN = r"\d+[a-z]?(?:\.\d+[a-z]?)+"
+CLAUSE_REF = re.compile(r"(?i)\b(?:sub)?clauses?\s+(" + CLAUSE_TOKEN + r"(?:\s*(?:,|/|and/or|and|or|to|–|-)?\s*" + CLAUSE_TOKEN + r")*)")
+CLAUSE_NUM = re.compile(CLAUSE_TOKEN, re.I)
 EXT_REF = re.compile(r"\[(\d{1,3})\]")
+SPEC_CODE = re.compile(r"(?i)(?:\bTS\s*|\b)(\d{2}\.\d{3})\b")
 
-def refs_in(text):
-    internal = set()
+def ref_spec(context, ref_catalog):
+    """Resolve a clause's owning spec from its nearby spec code/bibliography key."""
+    explicit = list(SPEC_CODE.finditer(context))
+    if explicit:
+        return explicit[-1].group(1), "nearby specification number"
+    for number in reversed(EXT_REF.findall(context)):
+        entry = ref_catalog.get(number, "")
+        match = SPEC_CODE.search(entry)
+        if match:
+            return match.group(1), f"bibliography [{number}]"
+    return None, "no specification qualifier"
+
+def refs_in(text, clause_ids, ref_catalog):
+    internal, external_clauses, unresolved, resolutions = set(), set(), set(), []
     for m in CLAUSE_REF.finditer(text):
-        internal.update(CLAUSE_NUM.findall(m.group(1)))
-    return sorted(internal), sorted(set(EXT_REF.findall(text)), key=int)
+        for target in CLAUSE_NUM.findall(m.group(1)):
+            context = text[max(0,m.start()-150):min(len(text),m.end()+80)]
+            target_spec, basis = ref_spec(context, ref_catalog)
+            target_spec = target_spec.replace(" ", "") if target_spec else None
+            if target_spec and target_spec != "38.331":
+                ref_number = next((n for n in reversed(EXT_REF.findall(context))
+                                   if SPEC_CODE.search(ref_catalog.get(n, ""))), "")
+                external_clauses.add((target, target_spec, ref_number, basis))
+                status = "external_clause_resolved_to_spec"
+                resolved_target = f"TS {target_spec} clause {target}"
+            elif target in clause_ids:
+                internal.add(target)
+                ref_number = ""
+                status = "internal_clause_resolved_exact"
+                resolved_target = f"TS 38.331 clause {target}"
+            else:
+                unresolved.add(target)
+                ref_number = ""
+                status = "broken_local_target_absent_from_source"
+                resolved_target = ""
+            nearest_parent = ""
+            if status == "broken_local_target_absent_from_source":
+                parts=target.split(".")
+                for i in range(len(parts)-1,0,-1):
+                    candidate_parent=".".join(parts[:i])
+                    if candidate_parent in clause_ids:
+                        nearest_parent=candidate_parent
+                        break
+            resolutions.append({"target_clause":target,"target_specification":target_spec or "TS 38.331 (assumed)",
+                "reference_number":ref_number,"nearest_existing_parent_clause":nearest_parent,
+                "resolution_status":status,"resolved_target":resolved_target,"resolution_basis":basis,
+                "source_excerpt":context.strip()})
+    return (sorted(internal), sorted(set(EXT_REF.findall(text)), key=int),
+            sorted(external_clauses), sorted(unresolved), resolutions)
 
 def occurrences(text, name):
     # ASN.1 identifiers here are treated as complete tokens, including hyphens.
@@ -112,22 +158,30 @@ def main():
     clauses = {r["clause_num"]: {"clause_id": r["clause_id"], "text": r["text"]}
                for r in con.execute("SELECT clause_id,clause_num,text FROM clauses")}
     id_to_num = {v["clause_id"]: k for k,v in clauses.items()}
-    parsed = {}
-    incoming = defaultdict(set)
-    unresolved_refs = Counter()
-    for num, row in clauses.items():
-        ints, ext = refs_in(row["text"])
-        resolved = [x for x in ints if x in clauses]
-        missing = [x for x in ints if x not in clauses]
-        parsed[num] = {"internal": ints, "external": ext, "resolved": resolved, "missing": missing}
-        for ref in resolved:
-            incoming[ref].add(num)
-        unresolved_refs.update(ext)
     ref_catalog = {}
     for line in clauses.get("2", {}).get("text", "").splitlines():
         m = re.match(r"\s*\[(\d+)\]\s*(.*)", line)
         if m:
             ref_catalog[m.group(1)] = m.group(2).strip()
+    parsed = {}
+    incoming = defaultdict(set)
+    unresolved_refs = Counter()
+    ref_resolution_rows = []
+    ref_status_counts = Counter()
+    for num, row in clauses.items():
+        ints, ext, ext_clauses, missing, resolutions = refs_in(row["text"], clauses, ref_catalog)
+        parsed[num] = {"internal": ints, "external": ext, "external_clauses": ext_clauses,
+                       "resolved": ints, "missing": missing, "resolutions": resolutions}
+        for ref in ints:
+            incoming[ref].add(num)
+        unresolved_refs.update(ext)
+        for resolution in resolutions:
+            ref_status_counts[resolution["resolution_status"]] += 1
+            ref_resolution_rows.append({"source_clause":num, **resolution})
+    ref_resolution_rows.sort(key=lambda x:(x["source_clause"],x["target_specification"],x["target_clause"],x["reference_number"]))
+    with (args.out / "clause_reference_resolution.csv").open("w",encoding="utf-8",newline="") as f:
+        w=csv.DictWriter(f,fieldnames=["source_clause","target_clause","target_specification","reference_number","nearest_existing_parent_clause","resolution_status","resolved_target","resolution_basis","source_excerpt"],lineterminator="\n")
+        w.writeheader();w.writerows(ref_resolution_rows)
 
     candidates = list(con.execute("SELECT candidate_id,structure,field,field_path,record_json FROM candidates ORDER BY candidate_id"))
     match_index = build_match_index(clauses, candidates)
@@ -143,7 +197,7 @@ def main():
     stats = Counter()
     with packs_path.open("w", encoding="utf-8") as out, summary_path.open("w", encoding="utf-8", newline="") as summary_file:
         summary = csv.writer(summary_file, lineterminator="\n")
-        summary.writerow(["candidate_id", "structure", "parameter", "lookup_status", "definition_clauses", "direct_usage_clauses", "incoming_reference_clauses", "external_reference_numbers", "ts_24_501_match_clauses", "unresolved_internal_clause_refs"])
+        summary.writerow(["candidate_id", "structure", "parameter", "lookup_status", "definition_clauses", "direct_usage_clauses", "incoming_reference_clauses", "external_reference_numbers", "external_clause_reference_count", "ts_24_501_match_clauses", "unresolved_internal_clause_refs"])
         for cand in candidates:
             cid, structure, field, field_path = cand["candidate_id"], cand["structure"], cand["field"], cand["field_path"]
             source = json.loads(cand["record_json"])
@@ -159,10 +213,11 @@ def main():
             # 6.3.2 often contains the whole IE catalog and its references are
             # not field-specific evidence for every field in that catalog.
             usage_sources = sorted(set(mention_map) - set(declarations))
-            refs = set(); external = set(); unresolved = set()
+            refs = set(); external = set(); external_clause_refs = set(); unresolved = set()
             for num in usage_sources:
                 refs.update((num, target) for target in parsed[num]["resolved"])
                 external.update((num, target) for target in parsed[num]["external"])
+                external_clause_refs.update((num,target,spec,bib) for target,spec,bib,basis in parsed[num]["external_clauses"])
                 unresolved.update(parsed[num]["missing"])
             # Include incoming references to direct evidence clauses and one-hop referenced clauses.
             incoming_nums = sorted({src for target in direct for src in incoming[target]} - set(direct))
@@ -188,6 +243,10 @@ def main():
                 "external_references": [{"source_clause": source, "reference_number": target,
                                           "bibliography_entry": ref_catalog.get(target)}
                                          for source, target in sorted(external, key=lambda x:(x[0],int(x[1])))],
+                "external_clause_references": [{"source_clause": source,"target_clause":target,
+                    "target_specification":spec,"reference_number":bib,
+                    "bibliography_entry":ref_catalog.get(bib)}
+                    for source,target,spec,bib in sorted(external_clause_refs)],
                 "cross_spec_mentions": {"specification": "TS 24.501", "version": "19.8.0",
                                         "basis": "Exact field-name occurrence in supplied local snapshot; lexical match only.",
                                         "clauses": cross_spec},
@@ -195,13 +254,14 @@ def main():
                 "lookup_status": source.get("status"),
                 "limits": ["Clause presence does not establish field-specific meaning or project scope.",
                            "Cross-reference edges are followed from field-mention clauses outside matched structural definition clauses; definition clause citations remain available in the Week 5 lookup.",
-                           "External reference numbers are not resolved to other specifications.",
+                           "External clause references are mapped to their specification and clause number; full external texts are not loaded except for the existing TS 24.501 snapshot.",
                            "Review complete source clauses and applicability conditions in the Week 5 lookup."]
             }
             out.write(json.dumps(pack, ensure_ascii=False) + "\n")
             summary.writerow([cid, structure, field, source.get("status"), ";".join(declarations),
                               ";".join(sorted(mention_map)), ";".join(incoming_nums),
                               ";".join(sorted({target for _, target in external}, key=int)),
+                              len(external_clause_refs),
                               ";".join(sorted(cross_spec)),
                               ";".join(sorted(unresolved))])
             stats["candidates"] += 1
@@ -218,9 +278,12 @@ def main():
         "clause_count": len(clauses), "cross_spec_snapshot": display_path(args.nas_clauses) if nas_clauses else None,
         "cross_spec_version": "19.8.0" if nas_clauses else None,
         "pack_file": display_path(packs_path), "summary_csv": display_path(summary_path),
-        "reference_detection": {"internal": "Explicit 'clause(s) N.N[.N...]' citations resolved by exact clause number; source clause is retained; shorthand inherited subclause references are not inferred.",
-                                "external": "Bracketed numbers are mapped to bibliography entries in TS 38.331 clause 2 when available. Exact field-name search is performed in the supplied TS 24.501 snapshot only when usage text cites [23]."},
+        "reference_detection": {"internal": "Explicit clause/subclause numeric and alphanumeric references are resolved against exact TS 38.331 clause IDs. Missing local targets are recorded as unresolved snapshot targets, with the citation excerpt and nearest clause context.",
+                                "external": "Explicit specification numbers and bibliography entries distinguish other-spec clauses from local references. Exact field-name search is performed in the supplied TS 24.501 snapshot only when a field-mention clause cites [23]."},
         "counts": dict(stats),
+        "clause_reference_resolution_counts":dict(ref_status_counts),
+        "distinct_unresolved_local_targets":len({r["target_clause"] for r in ref_resolution_rows if r["resolution_status"]=="broken_local_target_absent_from_source"}),
+        "clause_reference_resolution_file":display_path(args.out/"clause_reference_resolution.csv"),
         "external_reference_number_frequency": dict(unresolved_refs),
         "known_gaps": ["This is deterministic retrieval, not semantic classification.",
                        "Only TS 24.501 has a local cross-spec snapshot; exact matches are lexical and its v19.8.0 snapshot does not establish version-aligned meaning with TS 38.331 v19.3.0.",

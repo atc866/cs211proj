@@ -1,6 +1,6 @@
-# Week 7 pipeline guide
+# Week 7 pipeline
 
-## One-command build
+## Build
 
 From the repository root:
 
@@ -8,51 +8,74 @@ From the repository root:
 python3 week7_tool/build_pipeline.py --top-k 8
 ```
 
-The default reads the 6,968-record source inventory but processes only the 899
-records marked as indexed Week 4 candidates. The other 6,069 rows remain in the
-inventory and are excluded. To intentionally expand scope later, pass
-`--include-extras`.
+By default the pipeline includes all **6,968 records** in
+`week4_tool/output_complete/inventory.json`: 899 original indexed records and
+6,069 additional records. `--indexed-only` selects only the earlier 899-row
+subset. Results are generated in `week7_tool/output/` from the Week 4
+inventory and Week 5 SQLite clause index.
 
-The builder uses the standard Python library and the existing Week 5 SQLite
-clause index. It regenerates the ignored `week7_tool/output/` directory.
-
-## Classification rule
+## Classification
 
 - **Functional:** identifies, describes, selects, or carries a capability,
   resource, measurement, or configuration value.
 - **Operational:** governs execution, timing, conditions, procedures, states,
   or control behavior.
 
-Classification uses available field-specific description text and the field
-name, but not the containing structure's name. Direct procedure/control cues
-outweigh data cues. If those cues tie or no useful definition is available,
-the classifier assigns Functional: ASN.1 information elements usually encode
-data/configuration, and Operational requires positive evidence that the field
-governs behavior or procedure. Every in-scope row receives exactly one
-category. There is no unresolved queue.
+The classifier uses field-specific evidence and field names, not the parent
+container name. Procedure/control evidence must be positive to classify a
+record as Operational. Ties and sparse evidence default to Functional. Every
+record receives a category and rationale; the result is a consistent
+automated project classification, not expert validation.
 
-This deterministic rule resolves the inventory consistently and keeps manual
-work small. It is an operational project convention, not an assertion that an
-expert has validated every semantic interpretation. Revisit the definition
-only if the group or advisor changes the intended meanings.
+## Procedure descriptions
 
-## Pipeline stages
+`procedure_descriptions.csv` and `.jsonl` contain one row per candidate. For
+each row the builder preserves all direct field mentions found in sections
+5.x/11.x, and adds the strongest available ancestor/container match for each
+procedure clause where a direct mention is absent. The description quotes the
+source context and distinguishes direct evidence from inherited context. If
+no procedure mention is found, it says so and uses a retrieved definition or
+context excerpt as a fallback when available. `procedure_status` makes the
+evidence level explicit. These descriptions are bounded by the indexed
+TS 38.331 v19.3.0 clause text.
 
-1. **Filter scope.** Retain the indexed 899 and exclude supporting,
-   message/UE-variable and other extras. They remain noted in the report.
-2. **Classify each candidate.** Extract a field-specific definition where
-   available, compare operational and functional cues, apply the documented
-   Functional tie-break, and record the rationale and confidence.
-3. **Build containment.** Keep each matching nested path, infer datatype-based
-   parent-child edges, and create branch membership for top-down retrieval.
-4. **Retrieve specification context.** Scan the Week 5 clause corpus once with
-   exact multi-pattern matching and rank up to K definition, direct-use, parent
-   context, and procedure snippets for each candidate.
-5. **Build co-use/influence links.** Record parameters mentioned near each
-   other in procedure clauses, the shared clauses and branches, text between
-   mentions, and conditional/action cues. This does not claim concurrency.
-6. **Screen for weaknesses.** Generate lexical overlap and reused-name leads.
-   These are investigation candidates, not confirmed specification defects.
+## Comparison groups and analysis tracks
+
+Every record can belong to multiple reproducible groups: containing ASN.1 IE,
+inventory source entry/topic, suggested inventory groups, and clauses where
+procedure context is shared. Membership and group summaries are emitted in
+`comparison_group_membership.csv` and `comparison_group_summary.csv`, with
+Functional, Operational, and mixed cross-track group lists. Hierarchy and
+branch membership allow top-down queries from parent containers to children.
+
+The analysis produces three pairwise comparison files:
+
+1. **Functional:** compare definitions, domains, requirements, and constraints
+   for possible ambiguity, redundancy, or inconsistent meaning.
+2. **Operational:** compare action, conditions, order, exceptions, and state
+   effects in shared procedure contexts.
+3. **Cross-track:** check whether operational conditions/actions satisfy the
+   related functional meaning, domain, or capability.
+
+The underlying co-use graph records nearby mentions and intervening influence
+cues. Co-occurrence is not proof of concurrent applicability; check optional
+fields, CHOICE alternatives, conditions, and full clauses before treating a
+pair as a conflict. Sparse TF-IDF and name/domain comparisons are candidate
+generators, not semantic verdicts.
+
+## Other stages
+
+1. Parse and index the specification once, retaining clause text and source
+   identity.
+2. Classify every inventory row and preserve its declaration/domain evidence.
+3. Build containment paths, parent-child links, and comparison-group
+   memberships.
+4. Retrieve up to K ranked contextual clauses per record.
+5. Resolve internal and cited external clause references in Week 6 artifacts.
+6. Extract complete per-record procedure evidence and build the three Week 7
+   comparison tracks.
+7. Emit ambiguity, redundancy, domain mismatch, ordering/exception, and
+   cross-track leads as review candidates.
 
 ## Queries
 
@@ -62,24 +85,27 @@ python3 week7_tool/query.py --parent RRCReconfiguration --limit 25
 python3 week7_tool/query.py --category Functional --limit 25
 ```
 
-Parent lookup prefers exact path segments. A short substring such as `RC` is
-ambiguous and should not be used for a broad parent fetch.
+Use an exact parent segment when possible; short strings such as `RC` can
+match multiple branches.
 
-## Generated files
+## Main outputs
 
-- `candidate_classifications.csv`: all 899 in-scope rows and rationale.
-- `functional_candidates.csv`, `operational_candidates.csv`: category fetch
-  lists.
-- `containment_paths.jsonl`, `parent_child_edges.csv`,
-  `branch_membership.csv`: hierarchy artifacts.
-- `evidence_packs.jsonl`: up to K relevant specification snippets per row.
-- `parameter_interactions.csv`: procedural co-use and intervening influence.
-- `weakness_candidates.csv`: initial ambiguity/redundancy leads and any
-  in-scope known example.
-- `build_report.json`: counts, category rule, scope, and limitations.
+- `candidate_classifications.csv`, `functional_candidates.csv`,
+  `operational_candidates.csv`: all in-scope records and rationales.
+- `procedure_descriptions.csv.gz`: compressed, shareable copy of the full CSV;
+  `procedure_descriptions.csv` / `.jsonl`: one procedure evidence record per
+  candidate, retaining all matched direct excerpts and inherited context.
+- `comparison_group_membership.csv`, `comparison_group_summary.csv`, and
+  track-specific group files: multi-membership grouping for comparisons.
+- `functional_track_comparisons.csv`, `operational_track_comparisons.csv`,
+  `cross_track_checks.csv`: pairwise Week 7 comparison work.
+- `containment_paths.jsonl`, `parent_child_edges.csv`, `branch_membership.csv`:
+  hierarchy for top-down fetches.
+- `evidence_packs.jsonl`, `parameter_interactions.csv`: top-K source evidence
+  and co-use/influence context.
+- `weakness_candidates.csv`, `build_report.json`: screening leads and counts.
 
-The compact classification files, findings, and build report are tracked so
-the group can share the results directly. Large retrieval and branch files are
-ignored by Git and recreated by the command above. For continuation notes and
-current counts, see
-[`WEEK7_AI_HANDOFF.md`](WEEK7_AI_HANDOFF.md).
+Most generated files are reproducible and ignored by Git; the compact
+classification and summary outputs are tracked. Check the report for exact
+scope, procedure coverage, comparison counts, and known limitations after each
+build.

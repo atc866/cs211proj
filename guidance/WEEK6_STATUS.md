@@ -2,56 +2,50 @@
 
 ## Work completed
 
-1. **Set a reproducible source baseline.** The existing Week 5 index uses
-   TS 38.331 v19.3.0 and contains the full parsed text for 704 clauses. It
-   indexes 6,968 candidate field records from the combined inventory.
-2. **Matched candidates to specification declarations.** The Week 5 build
-   reports 6,900 structural matches using containing type, nested field path,
-   and datatype. Another 68 candidates have exact field-name matches only and
-   remain weaker, unresolved matches.
-3. **Retrieved candidate usages.** The Week 6 builder searches candidate field
-   names across the indexed clauses and stores direct clause locations with
-   short surrounding snippets. It produced 15,315 candidate-to-usage-clause
-   links. Full clause text remains available in the Week 5 lookup database.
-4. **Added deterministic clause-reference retrieval.** Explicit internal
-   clause citations resolve to indexed clause numbers where possible. Packs
-   record the source and target clauses, one-hop context, and incoming clauses
-   that cite candidate evidence clauses. The current report counts 3,413
-   candidates with incoming-reference clauses.
-5. **Mapped external reference numbers.** Bracketed citations are linked to
-   bibliography entries in TS 38.331 clause 2. For usage clauses that cite
-   `[23]` (TS 24.501), the builder also searches the supplied TS 24.501 v19.8.0
-   extraction for exact field-name mentions; it found such matches for 72
-   candidate records.
-6. **Produced reusable outputs.** The builder writes one evidence-pack row per
-   candidate, a 6,968-row summary CSV, and a JSON build report. Rebuild with:
+1. **Expanded candidate coverage.** The current source inventory contains
+   6,968 records; Week 6 now creates an evidence pack and summary row for every
+   record.
+2. **Indexed TS 38.331 v19.3.0.** The repaired DOCX parser recognizes deep,
+   unspaced Heading 6 clause identifiers. The lookup database contains 710
+   unique clause numbers (711 extracted records, including a duplicate).
+3. **Matched declarations and usages.** Week 5 reports structural matches
+   for 6,900 candidates and name-only matches for 68. Week 6 records direct
+   usage and definition links, plus incoming clause references.
+4. **Resolved internal and external clause citations.** Exact local clause
+   targets are linked. External citations are classified against TS 38.331
+   bibliography/specification identifiers so they are not mistaken for local
+   clauses. Citations absent from the supplied local snapshot retain their
+   source excerpt and nearest local context.
+5. **Built cross-reference evidence.** The latest report covers all 6,968
+   candidates, with 15,325 direct usage links, 6,902 definition links, 495
+   candidates with incoming references, and 1,740 with external references.
+   The TS 24.501 v19.8.0 snapshot has exact-name lexical matches for 72
+   candidates.
 
-   ```sh
-   python3 week6_tool/build_evidence_packs.py
-   ```
+## Remaining reference cases
 
-## What remains
+The resolver reports only **two distinct unresolved local target numbers**,
+found in three candidate evidence packs: `5.3.5.16.1.3` and
+`5.8.9.1a.3.1`. Neither has a heading/target in the supplied TS 38.331
+snapshot. Their nearest existing context is retained in
+`week6_tool/output/clause_reference_resolution.csv`; these are source-snapshot
+gaps, not silently guessed resolutions. The other citations detected by the
+parser resolve either to exact local clauses or to cited external
+specifications.
 
-- This is deterministic retrieval, not semantic resolution. A field-name hit
-  can refer to a sibling occurrence, and a clause match does not prove purpose,
-  relevance, or behavior.
-- The report has 1,472 candidates with unresolved internal clause-reference
-  numbers. Citations expressed in shorthand or without an explicit clause
-  number may not be detected.
-- TS 24.501 exact-name hits are lexical leads from v19.8.0. Their meaning and
-  version alignment with TS 38.331 v19.3.0 have not been established.
-- Other referenced specifications are mapped to bibliography entries but their
-  texts have not been loaded. Cross-specification dependencies and incoming
-  IE-to-IE references still need evidence review.
-- Applicability conditions, dependencies, and lifecycle rules are not yet
-  semantically assembled or human-validated into complete evidence chains.
+External bibliography mapping does not load every external specification.
+Only TS 24.501 has a local snapshot, and its exact-name hits are lexical leads;
+version alignment and semantic applicability still need review. References
+without explicit detectable clause or bibliography syntax may remain
+undetected.
 
-## Artifacts
+## Rebuild and artifacts
 
-- Week 5 searchable lookup: `week5_tool/output/lookup.html`
-- Week 6 builder and methodology: `week6_tool/build_evidence_packs.py` and
-  `week6_tool/README.md`
-- Compact outputs committed with the project: `week6_tool/output/build_report.json`
-  and `week6_tool/output/candidate_evidence_summary.csv`
-- Full `evidence_packs.jsonl` output is about 55 MiB and intentionally excluded
-  from Git. Rebuild it using the command above; its inputs are tracked.
+```sh
+python3 week6_tool/build_evidence_packs.py
+```
+
+The script writes `week6_tool/output/build_report.json`,
+`candidate_evidence_summary.csv`, `clause_reference_resolution.csv`, and the
+full `evidence_packs.jsonl`. The detailed pack is large and ignored by Git; all
+tracked inputs and the builder are sufficient to recreate it.

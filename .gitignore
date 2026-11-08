@@ -38,6 +38,6 @@ week7_tool/output/*
 !week7_tool/output/candidate_classifications.csv
 !week7_tool/output/functional_candidates.csv
 !week7_tool/output/operational_candidates.csv
-!week7_tool/output/weakness_candidates.csv
+!week7_tool/output/procedure_descriptions.csv.gz
 build/
 dist/

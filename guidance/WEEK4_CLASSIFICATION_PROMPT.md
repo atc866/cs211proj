@@ -1,6 +1,8 @@
 # Week 4 classification prompt
 
-Use the same prompt for all three sections. Attach the matching `section_N.csv`
+Historical Week 4 prompt: it was written for the original 899 indexed rows.
+For current all-record scope and generated results, follow
+[`WEEK7_PIPELINE.md`](WEEK7_PIPELINE.md). Use the same prompt for all three sections. Attach the matching `section_N.csv`
 as the candidate input. The CSV is the assigned scope; do not omit rows. This
 default uses the 899-row indexed candidate set in `week4_tool/output`.
 

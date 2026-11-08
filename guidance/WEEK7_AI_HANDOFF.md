@@ -1,82 +1,56 @@
 # Week 7 AI and group handoff
 
-This is the compact continuation note for another agent or group member. Read
-`WEEK7_PIPELINE.md` for the user-facing method; the builder and query script are
-in `week7_tool/`.
-
-## Current rules and scope
-
-- Default scope: 899 records with `indexed_candidate=true` from
-  `week4_tool/output_complete/inventory.json`.
-- Excluded for now: 6,069 supporting/message/UE-variable and other inventory
-  extras. They remain in the source inventory. Do not report them as part of
-  the classified population. Later inclusion requires `--include-extras` and a
-  deliberate scope expansion.
-- Every in-scope record is assigned exactly one label. Functional is data,
-  capability, resource, measurement, identity, or configuration content.
-  Operational governs execution, timing, conditions, procedure, state, or
-  control. Evidence ties or gaps default to Functional; container names are
-  excluded from classification evidence.
-- This is automated labeling under a transparent project convention. Avoid
-  describing it as expert-reviewed ground truth.
-
-## Build and query
+Read [`WEEK7_PIPELINE.md`](WEEK7_PIPELINE.md) for the method and
+`week7_tool/build_pipeline.py` for the reproducible implementation. All Week 7
+outputs can be rebuilt from tracked Week 4/5 inputs:
 
 ```sh
 python3 week7_tool/build_pipeline.py --top-k 8
-python3 week7_tool/query.py --category Operational --limit 25
-python3 week7_tool/query.py --parent RRCReconfiguration --limit 25
 ```
 
-Compact classification/summary outputs are tracked; large evidence/graph
-outputs are ignored under `week7_tool/output/`. The build reads 704
-source clauses from the Week 5 SQLite index, retains multiple candidate paths,
-and creates separate category lists, top-K evidence packs, parent/child and
-branch files, procedural co-use/influence pairs, initial weakness leads, and a
-build report.
+## Current scope and rule
 
-## Interpretation cautions
+- Default: all 6,968 inventory records (899 original indexed + 6,069
+  supporting/message/variable/other records). `--indexed-only` selects the
+  historical 899 subset.
+- Every candidate gets one primary classification. Functional covers
+  capability, resource, measurement, identity, or configuration content;
+  Operational covers execution, timing, conditions, procedure, state, or
+  control. Sparse/tied evidence defaults to Functional. These are automated
+  labels under the project convention, not expert-validated ground truth.
+- Procedure records preserve direct field-use excerpts and the best available
+  inherited container context per clause. No-match records are labeled and
+  include a definition/context fallback when available.
+- Comparison groups support multiple memberships and top-down parent/child
+  queries. Functional, Operational, and cross-track comparisons are separate
+  outputs.
 
-- Co-use links are local textual co-occurrences, not a concurrency proof.
-  Review optionality, CHOICE alternatives, condition clauses, and procedure
-  scope if an interaction is later selected for deeper work.
-- Lexical overlap and reused-name rows are ranked leads; verify definitions,
-  scope, parent context, and exceptions before calling them actual redundancy
-  or ambiguity.
-- The project deck's known eRedCap example concerns message candidates outside
-  the default 899 indexed set. It is therefore excluded from default findings;
-  include extras only if the group deliberately expands scope.
-- Input source versions are the existing Week 4 inventory and Week 5 TS 38.331
-  v19.3.0 clause lookup. Do not silently mix later specification versions.
+## Latest reproducible build
 
-## Expected result accounting
+`week7_tool/output/build_report.json` is authoritative; regenerate it after
+changing inputs or code. The latest build processed all 6,968 records and
+assigned 6,035 Functional / 933 Operational. It retrieved top-K context for
+all records, generated 6,968 procedure descriptions, 3,353 comparison groups
+with 62,184 memberships, 28,903 screened interaction pairs, and 1 documented
+eRedCap seed conflict. Procedure evidence statuses were 2,434 direct,
+2,506 inherited-container, and 2,028 no procedure match in indexed clause
+text. The no-match status means the bounded corpus did not yield a procedure
+hit; it is not evidence that the parameter has no procedure.
 
-Latest default build produced:
+The build generated 26,958 Functional comparisons, 794 Operational
+comparisons, 5,321 cross-track checks, and 7,945 weakness-screening rows.
+These intentionally include broad candidate pairs and are not confirmed
+defects. Narrow them by comparison-group membership, clauses, and source
+context before reporting a concrete problem.
 
-| Measure | Count |
-|---|---:|
-| In-scope candidates | 899 |
-| Functional | 745 |
-| Operational | 154 |
-| Assigned Functional by sparse/tied-evidence rule | 455 |
-| Excluded extras | 6,069 |
-| Candidates with top-K context | 899 |
-| Containment path records | 3,249 |
-| Parent-child edges | 124 |
-| Procedural co-use/influence pairs | 892 |
-| Weakness review leads | 35 (28 overlap, 7 reused-name) |
+## Interpretation limits
 
-These counts are reproducible, not hand-entered. After rebuilding, read
-`week7_tool/output/build_report.json` for exact counts and require:
-
-- candidate count = 899;
-- Functional count + Operational count = 899;
-- excluded extra count = 6,069;
-- every candidate has a category, classification rationale, and status;
-- output contains no `Unresolved` category;
-- `functional_candidates.csv` + `operational_candidates.csv` cover the full
-  classification table without overlaps.
-
-If any of these conditions fails, inspect the build report and scope filter
-before sharing results. No group member needs to reclassify rows unless the
-project definition changes or they identify a concrete counterexample.
+- A shared path means co-contained, not necessarily simultaneously present;
+  verify optionality, CHOICE alternatives, and conditions.
+- Co-use is local textual proximity, not proof of concurrent applicability.
+- Sparse TF-IDF/name/domain differences are leads, not semantic conclusions.
+- The clause snapshot is TS 38.331 v19.3.0. External references resolved to
+  bibliography/spec identifiers are not the same as loading and analyzing
+  those external specifications.
+- Consult the Week 6 status for the two unresolved local references and
+  external-reference coverage.

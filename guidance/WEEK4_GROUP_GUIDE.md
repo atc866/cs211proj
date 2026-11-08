@@ -1,7 +1,10 @@
 # Week 4 group guide
 
-The current automated classification covers the full 899-row indexed Week 4
-scope. Group members do not need to repeat the row-by-row classification.
+The original Week 4 work packages covered the 899 indexed candidates. The
+current expanded Week 7 pipeline classifies all 6,968 inventory records,
+including 6,069 additional records. Group members can use its category lists,
+procedure descriptions, and comparison groups for targeted checks instead of
+repeating the row-by-row assignment.
 
 ## Classification convention
 
@@ -42,6 +45,6 @@ the project agrees that the category definitions themselves should change.
 
 ## Scope
 
-Only the 899 indexed candidates are in the current result. The 6,069 supporting,
-message/UE-variable and other records in the combined inventory are excluded
-for now and should not be added to a member's review batch.
+The original Week 4 work packages still represent only the 899 indexed
+candidates. For current expanded-scope work, use the 6,968-row Week 7 outputs;
+do not mistake the historical Week 4 work packages for the complete population.

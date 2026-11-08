@@ -2,29 +2,31 @@
 
 ## Read first
 
-- Project scope and definition: repository `README.md` and the supplied
+- Project scope and task definitions: repository `README.md` and the supplied
   `projectj.pptx`.
-- Week 7 classification/retrieval method:
-  [`WEEK7_PIPELINE.md`](WEEK7_PIPELINE.md).
-- Agent continuation notes:
+- Week 7 method and output guide: [`WEEK7_PIPELINE.md`](WEEK7_PIPELINE.md).
+- Current counts and interpretation notes:
   [`WEEK7_AI_HANDOFF.md`](WEEK7_AI_HANDOFF.md).
+- Week 6 reference resolution status: [`WEEK6_STATUS.md`](WEEK6_STATUS.md).
 - Historical Week 4 group workflow: [`WEEK4_GROUP_GUIDE.md`](WEEK4_GROUP_GUIDE.md).
-- Week 6 task summary: [`WEEK6_STATUS.md`](WEEK6_STATUS.md).
-- Tool-specific readmes are beside each tool in `week4_tool/` through
-  `week7_tool/`.
 
 ## Current state
 
-- Week 4 inventory and three group work packages exist for the 899 indexed
-  candidates. Existing 54-row assisted drafts remain historical suggestions.
-- Week 5 provides the local TS 38.331 v19.3.0 clause lookup (704 clauses).
-- Week 6 evidence retrieval builder and outputs are present.
-- Week 7 now defaults to exactly the indexed 899. It automatically assigns
-  Functional or Operational with a documented tie-break, constructs the
-  containment and co-use artifacts, and screens for possible ambiguity or
-  redundancy leads.
-- The 6,069 supporting/message/UE-variable extras stay outside current
-  results. They remain available in the combined source inventory.
+- The combined Week 4 inventory has 6,968 records: 899 original indexed
+  candidates plus 6,069 additional records.
+- Week 5 indexes TS 38.331 v19.3.0. The parser was extended to recognize
+  deep, unspaced Heading 6 clause IDs in the DOCX source.
+- Week 6 retrieves candidate evidence and classifies internal and cited
+  external clause references; two local citation targets remain absent from
+  the supplied source snapshot.
+- Week 7 now defaults to all 6,968 records. It assigns Functional/Operational
+  labels, produces per-record procedure descriptions, comparison groups,
+  hierarchy and top-K evidence, and Functional, Operational, and cross-track
+  comparison outputs.
+- Automated labels and screening rows are reproducible leads, not
+  expert-validated ground truth. The broad comparison outputs are meant to be
+  filtered by source context and comparison group before presenting a
+  suspected issue.
 
 ## Rebuild
 
@@ -32,7 +34,7 @@
 python3 week7_tool/build_pipeline.py --top-k 8
 ```
 
-All Week 7 generated files are ignored and reproducible under
-`week7_tool/output/`. For the exact counts from the most recent build, inspect
-`build_report.json` after rebuilding. Do not treat automated classifications or
-weakness leads as expert-validated ground truth.
+Generated artifacts are under `week7_tool/output/`; most are intentionally
+ignored by Git because the detailed procedure and pairwise context files are
+large. Compact classification/report files are tracked. Use
+`week7_tool/output/build_report.json` for the exact latest counts.
