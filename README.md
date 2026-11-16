@@ -1,6 +1,6 @@
 # Project J: parameter classification and specification analysis
 
-This repository contains the Week 4–7 workflow for organizing candidate
+This repository contains the Week 4–8 workflow for organizing candidate
 parameters from 3GPP TS 38.331, retrieving their specification context, and
 screening for possible inconsistencies.
 
@@ -48,6 +48,16 @@ It writes a per-record checklist and an audit report. A passed check means the
 record is complete and follows the documented rule; sparse evidence remains
 visible and the audit does not claim expert semantic validation.
 
+Week 8 reviews each generated weakness lead and builds a traceable evidence
+chain. After rebuilding Week 6 and Week 7 outputs, run:
+
+```sh
+python3 week8_tool/review_findings.py
+```
+
+The review table separates confirmed, rejected, and unresolved leads; read
+[`guidance/WEEK8_REVIEW.md`](guidance/WEEK8_REVIEW.md) before interpreting them.
+
 Useful lookups:
 
 ```sh
@@ -67,6 +77,8 @@ inputs; the source snapshot is TS 38.331 v19.3.0.
 - `week6_tool/`: candidate evidence packs and cross-reference resolution.
 - `week7_tool/`: all-record classification, retrieval, comparisons, and
   weakness screening.
+- `week8_tool/`: review dispositions and evidence-chain assembly for every
+  Week 7 screening lead.
 - `guidance/`: human instructions, handoff notes, and project context.
 
 ## Later scope note

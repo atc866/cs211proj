@@ -4,9 +4,9 @@
   "procedure_rows": 6968,
   "evidence_packs": 6968,
   "top_k_limit": 8,
-  "comparison_group_membership_rows": 62184,
+  "comparison_group_membership_rows": 61400,
   "comparison_group_summary_matches_membership": true,
-  "procedure_clause_ids_checked": 438,
+  "procedure_clause_ids_checked": 425,
   "procedure_clause_ids_missing_from_lookup": [],
   "classification_counts": {
     "Operational": 933,

@@ -41,5 +41,12 @@ week7_tool/output/*
 !week7_tool/output/procedure_descriptions.csv.gz
 !week7_tool/output/candidate_review_checklist.csv
 !week7_tool/output/quality_audit.json
+# Week 8 reviewed findings are shared in compressed, traceable form.
+week8_tool/output/
+!week8_tool/output/
+week8_tool/output/*
+!week8_tool/output/reviewed_findings.csv.gz
+!week8_tool/output/review_evidence.jsonl.gz
+!week8_tool/output/review_report.json
 build/
 dist/

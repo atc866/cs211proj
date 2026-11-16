@@ -63,6 +63,11 @@ fields, CHOICE alternatives, conditions, and full clauses before treating a
 pair as a conflict. Sparse TF-IDF and name/domain comparisons are candidate
 generators, not semantic verdicts.
 
+To reduce false links from ordinary words used as field names, the procedure
+and co-use matcher skips bare aliases such as `one`, `start`, and `time`;
+versioned exact field names remain eligible. These records still receive
+classification, declaration, and parent-context retrieval.
+
 ## Other stages
 
 1. Parse and index the specification once, retaining clause text and source

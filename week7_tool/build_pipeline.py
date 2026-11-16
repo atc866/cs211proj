@@ -27,6 +27,14 @@ VERSION = re.compile(r"-(?:r\d+|v\d{3,4})$", re.I)
 BOUNDARY_CHARS = set("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_-")
 INFLUENCE = re.compile(r"\b(if|when|unless|then|otherwise|ignore|shall|must|only|present|absent|provided|before|after|until|while|trigger|release|apply|applies)\b", re.I)
 COUSE_EXCLUDE = {"setup","release","spare1","spare2","spare3","spare4","spare5","spare6","spare7","criticalExtensions","criticalExtensionsFuture","c1","c2","nothing"}
+# Bare natural-language/ASN.1 choice labels create widespread accidental
+# co-use hits. Exact versioned names remain eligible; only these bare aliases
+# are suppressed in procedure and pair screening.
+LOW_INFORMATION_ALIASES = {"one","two","three","four","five","six","seven","eight","nine","ten",
+    "start","end","value","time","list","type","id","name","number","other","none","null"}
+
+def skip_co_use_alias(term):
+    return term in COUSE_EXCLUDE or term in LOW_INFORMATION_ALIASES
 
 OP_CUES = {
     "timer": 3, "period": 2, "periodicity": 3, "offset": 3, "trigger": 3,
@@ -506,7 +514,7 @@ def main():
         text=clause["text"]; terms=clause_hits[num]
         clause_direct_ids=set()
         for term,spans in terms.items():
-            if "field" in term_roles[term] and term not in COUSE_EXCLUDE and len(term_to_candidates[term])<=25:
+            if "field" in term_roles[term] and not skip_co_use_alias(term) and len(term_to_candidates[term])<=25:
                 for cid in term_to_candidates[term]:
                     clause_direct_ids.add(cid)
                     for start,end in spans[:3]:
@@ -632,7 +640,7 @@ def main():
         mentions=[]
         for term, occs in clause_hits[num].items():
             if "field" not in term_roles[term]: continue
-            if term in COUSE_EXCLUDE: continue
+            if skip_co_use_alias(term): continue
             cids=term_to_candidates[term]
             if len(cids)>25: continue
             for a,b in occs:
@@ -917,6 +925,7 @@ def main():
       "method_limits":["Classifications are deterministic automated assignments under the documented two-way definition, not expert-validated ground truth.",
         "A shared containment path means co-contained, not necessarily simultaneously present; CHOICE and conditional presence must be checked.",
         "Co-use is detected from local textual co-occurrence and does not prove simultaneous applicability.",
+        "Bare generic field aliases such as one, start, and time are excluded from procedure/co-use links to reduce accidental word matches; their exact versioned names remain searchable.",
         "TF-IDF is lexical sparse similarity, not semantic equivalence; redundancy rows are candidates only.",
         "Procedure descriptions retain all direct 5.x/11.x excerpts and the best available inherited parent/container excerpt per clause; if no procedure context exists, that absence is stated and a definition fallback is given where available.",
         "The deck's known eRedCap conflict is emitted only when its candidate records are in scope; full-inventory mode includes the example when present."]}

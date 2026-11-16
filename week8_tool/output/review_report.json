@@ -1,0 +1,29 @@
+{
+  "week": 8,
+  "screening_candidates_reviewed": 7106,
+  "review_status_counts": {
+    "confirmed": 1,
+    "unresolved": 4076,
+    "rejected": 3029
+  },
+  "finding_type_status_counts": {
+    "functional_requirement_operational_rule_candidate::unresolved": 3967,
+    "known_example_conflict_retrieved::confirmed": 1,
+    "operational_rule_order_or_exception_candidate::unresolved": 109,
+    "possible_ambiguity_from_reused_name::rejected": 48,
+    "possible_functional_domain_mismatch::rejected": 2781,
+    "potential_redundancy_or_overlap::rejected": 200
+  },
+  "confirmed_findings": 1,
+  "confirmed_finding_basis": "The single confirmed finding is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2.",
+  "unresolved_findings": 4076,
+  "rejected_screening_leads": 3029,
+  "evidence_records": 7106,
+  "unique_affected_candidates_with_week6_packs": 2339,
+  "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
+  "interpretation": "Every Week 7 screening row received a disposition and an evidence-chain record. Rejected means the specific weakness claim is not supported by the lead evidence under the Project J definition; unresolved means additional semantic or scope evidence is needed. Confirmed counts only the demonstrated project example.",
+  "outputs": {
+    "reviewed_findings": "reviewed_findings.csv.gz",
+    "evidence_chains": "review_evidence.jsonl.gz"
+  }
+}
