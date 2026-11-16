@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project J evidence tree</title>
+<style>
+:root { color-scheme: light; font: 15px/1.55 "Segoe UI", system-ui, sans-serif; color: #1e2926; background: #f7f8f5; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { padding: 1.25rem 2rem; background: #153c35; color: #fff; }
+h1, h2, h3, p { margin: 0 0 .6rem; }
+h1 { font-size: 1.65rem; margin: 0; }
+header p { margin: .15rem 0 0; color: #d4e8de; }
+main { display: grid; grid-template-columns: minmax(300px, 37%) minmax(0, 1fr); min-height: calc(100vh - 6.25rem); }
+nav, #reading { padding: 1.25rem 1.5rem; min-width: 0; }
+nav { background: #fff; border-right: 1px solid #dce4dc; max-height: calc(100dvh - 6.25rem); overflow: auto; }
+label { display: block; font-weight: 650; }
+input { width: 100%; padding: .6rem .75rem; border: 1px solid #879c93; border-radius: .35rem; font: inherit; margin: .25rem 0 .5rem; }
+button { font: inherit; cursor: pointer; color: #145749; }
+button:focus-visible, summary:focus-visible, input:focus-visible { outline: 2px solid #0869a1; outline-offset: 2px; }
+button.field { display: block; background: transparent; border: 0; text-align: left; padding: .16rem .35rem; overflow-wrap: anywhere; }
+button[aria-current="true"] { background: #d8ede3; border-radius: .3rem; color: #143f36; font-weight: 700; }
+summary { cursor: pointer; overflow-wrap: anywhere; }
+#tree details > div { margin-left: .65rem; padding-left: .6rem; border-left: 1px solid #dce4dc; }
+#tree > details { margin-bottom: .35rem; }
+#tree > details > summary { font-weight: 650; }
+#results { margin: 0 0 .9rem; padding-left: 1.25rem; }
+#results button { border: 0; padding: .25rem 0; text-align: left; background: transparent; overflow-wrap: anywhere; }
+.muted, small { color: #4e635b; }
+.path { overflow-wrap: anywhere; }
+#identity { margin-bottom: 1rem; }
+section { margin: 1.15rem 0; }
+article, .reference { border: 1px solid #dce4dc; border-radius: .4rem; padding: .8rem; margin: .55rem 0; background: #fff; }
+article p, .reference p { margin: .3rem 0; }
+pre { font: .88rem/1.55 Consolas, monospace; background: #eef3ee; border-radius: .3rem; white-space: pre-wrap; overflow-wrap: anywhere; margin: .45rem 0; padding: .7rem; }
+details > summary { margin: .18rem 0; }
+details.context { margin-top: .6rem; }
+.search-controls { display: flex; align-items: center; gap: .7rem; margin-bottom: .5rem; }
+.search-controls select { font: inherit; padding: .2rem .4rem; }
+.new-passage { color: #145749; font-weight: 650; }
+.route-button { background: #fff; border: 1px solid #a1b7aa; border-radius: .25rem; padding: .1rem .4rem; text-align: left; overflow-wrap: anywhere; }
+.evidence-route { margin: .4rem 0; padding-left: 1.5rem; }
+.evidence-route li { margin: .25rem 0; }
+h4 { margin: .75rem 0 .35rem; }
+@media (max-width: 825px) {
+  main { display: block; }
+  nav { max-height: 44vh; border-right: 0; border-bottom: 1px solid #dce4dc; }
+}
+</style>
+</head>
+<body>
+<header><h1>Project J evidence tree</h1><p>Follow connections between fields to find evidence in the extracted specification.</p></header>
+<main>
+  <nav aria-label="Evidence tree">
+    <label for="search">Find a field</label>
+    <input id="search" type="search" placeholder="Field, path, or candidate ID" autocomplete="off">
+    <p id="status" class="muted" role="status" aria-live="polite"></p>
+    <ul id="results" hidden></ul>
+    <div id="tree"></div>
+  </nav>
+  <div id="reading" aria-label="Selected field evidence">
+    <h2 id="field-title" tabindex="-1">Field evidence</h2>
+    <div id="identity"><p class="muted">Select a field in the tree or search results.</p></div>
+    <div id="neighborhood"></div>
+    <div id="evidence"></div>
+  </div>
+</main>
+<script type="application/json" id="tree-data">TREE_DATA_PLACEHOLDER</script>
+<script>
+"use strict";
+const model = JSON.parse(document.getElementById("tree-data").textContent);
+const search = document.getElementById("search");
+const status = document.getElementById("status");
+const results = document.getElementById("results");
+const tree = document.getElementById("tree");
+const title = document.getElementById("field-title");
+const identity = document.getElementById("identity");
+const evidence = document.getElementById("evidence");
+const searchable = Object.entries(model.candidates).map(([id, field]) => ({
+  id, label: field.structure + " / " + field.path,
+  terms: (field.structure + " " + field.path + " " + id).toLowerCase(),
+}));
+const branches = new Map();
+let selected;
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function fold(label, parent, render) {
+  const outer = element("details");
+  const content = element("div");
+  outer.append(element("summary", label), content);
+  parent.append(outer);
+  let rendered = false;
+  function populate() {
+    if (rendered) return;
+    rendered = true;
+    render(content);
+  }
+  outer.addEventListener("toggle", () => {
+    if (outer.open) populate();
+  });
+  return () => {
+    outer.open = true;
+    populate();
+  };
+}
+
+function branchKey(parts) { return JSON.stringify(parts); }
+
+function fieldButton(id, label, path) {
+  const button = element("button", label, "field");
+  button.type = "button";
+  button.dataset.candidate = id;
+  if (id === selected) button.setAttribute("aria-current", "true");
+  button.addEventListener("click", () => selectField(id, path));
+  return button;
+}
+
+function showNodes(parent, nodes, path) {
+  for (const [label, node] of Object.entries(nodes)) {
+    const here = [...path, label];
+    const hasChildren = Object.keys(node.children).length > 0;
+    if (node.fields.length && !hasChildren) {
+      for (const id of node.fields) parent.append(fieldButton(id, label, here));
+      continue;
+    }
+    branches.set(branchKey(here), fold(label, parent, content => {
+      for (const id of node.fields) content.append(fieldButton(id, "View " + label, here));
+      showNodes(content, node.children, here);
+    }));
+  }
+}
+
+function specLabel(clauseId) {
+  if (clauseId === model.unresolved) return model.unresolved;
+  const clause = model.clauses[clauseId];
+  return clause.specification + " v" + clause.version;
+}
+
+function clauseLabel(clauseId) {
+  if (clauseId === model.unresolved) return "Fields without a matched declaration";
+  const clause = model.clauses[clauseId];
+  const occurrence = clauseId.split("@").at(-1);
+  return clause.number + " " + clause.title + (occurrence === "1" ? "" : " (occurrence " + occurrence + ")");
+}
+
+for (const [spec, clauses] of Object.entries(model.tree)) {
+  branches.set(branchKey([spec]), fold(spec, tree, specBody => {
+    for (const [clauseId, nodes] of Object.entries(clauses)) {
+      const path = [spec, clauseId];
+      branches.set(branchKey(path), fold(clauseLabel(clauseId), specBody, body => showNodes(body, nodes, path)));
+    }
+  }));
+}
+
+function showSearch() {
+  const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  results.replaceChildren();
+  results.hidden = !terms.length;
+  if (!terms.length) {
+    status.textContent = searchable.length.toLocaleString() + " candidates";
+    return;
+  }
+  const matches = searchable.filter(field => terms.every(term => field.terms.includes(term)));
+  status.textContent = matches.length.toLocaleString() + " matches" + (matches.length > 30 ? " · showing first 30" : "");
+  for (const field of matches.slice(0, 30)) {
+    const row = element("li");
+    const button = element("button", field.label + " · " + field.id);
+    button.type = "button";
+    button.addEventListener("click", () => {
+      selectField(field.id);
+      tree.querySelector('[aria-current="true"]')?.scrollIntoView({block: "nearest"});
+      title.focus({preventScroll: true});
+    });
+    row.append(button);
+    results.append(row);
+  }
+}
+
+function passage(id) {
+  const [clauseId, start, end, flags] = model.passages[id];
+  const clause = model.clauses[clauseId];
+  return { clauseId, start, end, flags,
+    text: clause.text.split("\n").slice(start - 1, end).join("\n"),
+    citation: specLabel(clauseId) + " · " + clause.number + " · lines " + start + "–" + end,
+  };
+}
+
+function fullClause(parent, clauseId, label) {
+  const clause = model.clauses[clauseId];
+  if (clause) fold(label, parent, body => body.append(element("pre", clause.text)));
+}
+
+function passageCard(container, item, context) {
+  const [id, role, basis] = item;
+  const source = passage(id);
+  const card = element("article");
+  card.append(element("strong", role), element("p", source.citation, "muted"),
+    element("p", basis), element("pre", source.text));
+  if (source.flags.length) card.append(element("small", "Source cues · " + source.flags.join(", ")));
+  for (const [parent] of context) {
+    const surrounding = passage(parent);
+    fold("Enclosing procedure step · " + surrounding.citation, card, body => {
+      body.append(element("pre", surrounding.text));
+    });
+  }
+  fullClause(card, source.clauseId, "Full extracted clause");
+  container.append(card);
+}
+
+function referenceCard(container, [passageId, targetId, direction]) {
+  const target = model.reference_targets[targetId];
+  const source = passage(passageId);
+  const card = element("div", undefined, "reference");
+  card.append(element("strong", [target.specification, target.target].filter(Boolean).join(" ")),
+    element("p", direction + " · " + target.status + " · " + source.citation, "muted"));
+  fold("Reference source passage", card, body => body.append(element("pre", source.text)));
+  for (const clauseId of target.locations) {
+    fullClause(card, clauseId, "Open " + specLabel(clauseId) + " · " + clauseLabel(clauseId));
+  }
+  container.append(card);
+}
+
+function selectField(id, path, root) {
+  const field = model.candidates[id];
+  if (!path) {
+    const location = (root && model.passages[model.graph.nodes[root].declaration][0])
+      || field.declarations[0] || model.unresolved;
+    path = [specLabel(location), location, field.structure, ...field.path.split(".")];
+  }
+  for (let length = 1; length <= path.length; length++) {
+    branches.get(branchKey(path.slice(0, length)))?.();
+  }
+  selected = id;
+  tree.querySelectorAll("[aria-current]").forEach(button => button.removeAttribute("aria-current"));
+  tree.querySelectorAll("[data-candidate='" + id + "']").forEach(button => button.setAttribute("aria-current", "true"));
+
+  title.textContent = field.path;
+  identity.replaceChildren(
+    element("p", path[0] + " / " + clauseLabel(path[1]) + " / " + field.structure, "path"),
+    element("p", id + " · " + field.datatype, "muted"),
+  );
+  if (field.declarations.length > 1) {
+    const locations = element("div");
+    for (const clauseId of field.declarations) {
+      locations.append(fieldButton(id, clauseLabel(clauseId),
+        [specLabel(clauseId), clauseId, field.structure, ...field.path.split(".")]));
+    }
+    identity.append(element("p", "This candidate has matching declarations in multiple clauses."), locations);
+  }
+
+  const allRoots = model.graph.roots[id];
+  const atLocation = allRoots.filter(key => model.passages[model.graph.nodes[key].declaration][0] === path[1]);
+  showNeighborhood(id, root ? [root] : atLocation.length ? atLocation : allRoots);
+  evidence.replaceChildren();
+  fold("Original Week 6 evidence pack", evidence, body => showOriginal(field, body));
+}
+
+function showOriginal(field, body) {
+  const groups = model.groups.map(() => []);
+  const contextByMention = new Map();
+  const directMentions = new Set();
+  for (const [passageId, annotation] of field.evidence) {
+    const [role] = model.annotations[annotation];
+    if (/^(qualified )?field mention$/.test(role)) {
+      const [clauseId, line] = model.passages[passageId];
+      directMentions.add(clauseId + ":" + line);
+    }
+  }
+  for (const [passageId, annotation] of field.evidence) {
+    const item = [passageId, ...model.annotations[annotation]];
+    const [id, role, basis] = item;
+
+    if (role === "enclosing procedure step") {
+      const [, line] = basis.match(/for line (\d+)$/) || [];
+      if (line) {
+        const key = model.passages[id][0] + ":" + line;
+        if (directMentions.has(key)) {
+          if (!contextByMention.has(key)) contextByMention.set(key, []);
+          contextByMention.get(key).push(item);
+          continue;
+        }
+      }
+    }
+    const group = role === "enclosing procedure step" ? 3 : model.role_groups[role] ?? 3;
+    groups[group].push(item);
+  }
+  groups.forEach((items, index) => {
+    if (!items.length) return;
+    const section = element("section");
+    const heading = model.groups[index] + " (" + items.length + ")";
+    function render(body) {
+      for (const item of items) {
+        const [clauseId, line] = model.passages[item[0]];
+        const context = /^(qualified )?field mention$/.test(item[1])
+          ? contextByMention.get(clauseId + ":" + line) || [] : [];
+        passageCard(body, item, context);
+      }
+    }
+    if (index <= 2) fold(heading, section, render)();
+    else fold(heading, section, render);
+    body.append(section);
+  });
+  if (field.references.length) {
+    const section = element("section");
+    fold("Cross-references (" + field.references.length + ")", section, body => {
+      for (const ref of field.references) referenceCard(body, ref);
+    });
+    body.append(section);
+  }
+  const issues = Object.entries(field.issues);
+  if (issues.length) {
+    const section = element("section");
+    const list = element("ul");
+    for (const [issue, count] of issues) list.append(element("li", issue + (count > 1 ? " (" + count + ")" : "")));
+    section.append(element("h3", "Evidence gaps"), list);
+    body.append(section);
+  }
+}
+
+LINKED_VIEW_PLACEHOLDER
+
+search.addEventListener("input", showSearch);
+showSearch();
+</script>
+</body>
+</html>

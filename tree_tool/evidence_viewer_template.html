@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Evidence | Project J</title>
+<style>
+:root { color-scheme: light; font-family: "Instrument Sans", "Segoe UI", system-ui, sans-serif; color: #18261f; background: #f2f4ef; --ink: #18261f; --muted: #45574e; --accent: #006549; --line: #d9e2d9; --paper: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid #087f5c; outline-offset: 3px; }
+header { background: #17372d; color: #fff; padding: 25px clamp(18px, 4vw, 56px); }
+h1 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin: 0; line-height: 1.1; }
+header p { color: #d5e7dc; margin: 8px 0 0; }
+.layout { display: grid; grid-template-columns: minmax(245px, 330px) minmax(0, 1fr); gap: 24px; max-width: 1430px; margin: auto; padding: 24px clamp(14px, 3vw, 42px) 60px; align-items: start; }
+nav, article { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; min-width: 0; }
+nav { padding: 16px; position: sticky; top: 16px; }
+article { padding: clamp(15px, 3vw, 31px); min-height: 240px; }
+label { display: block; font-weight: 650; margin-bottom: 6px; }
+input[type="search"], select { border: 1px solid #9eafa4; border-radius: 7px; padding: 9px; background: white; color: var(--ink); max-width: 100%; }
+input[type="search"] { width: 100%; }
+input[type="checkbox"] { accent-color: var(--accent); }
+#results { max-height: min(47vh, 510px); overflow: auto; display: grid; gap: 4px; }
+.result { text-align: left; overflow-wrap: anywhere; padding: 8px 9px; color: var(--ink); border: 1px solid transparent; background: transparent; border-radius: 6px; }
+.result:hover, .result[aria-current="true"] { background: #e7f3eb; border-color: #bacfc0; }
+.result span { display: block; margin-top: 3px; }
+.pager, .toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.pager { margin-top: 10px; justify-content: space-between; }
+.action { color: var(--accent); background: #fff; border: 1px solid #a7bbae; border-radius: 7px; padding: 8px 10px; font-weight: 650; }
+.action:disabled { opacity: .50; cursor: default; }
+.action:hover:enabled { background: #e7f3eb; }
+.muted, .citation { color: var(--muted); font-size: .89rem; }
+.citation { margin: 4px 0 7px; overflow-wrap: anywhere; }
+h2 { margin: 5px 0 8px; font-size: clamp(1.2rem, 2vw, 1.8rem); overflow-wrap: anywhere; }
+h3 { margin: 22px 0 8px; }
+h4 { margin: 0; overflow-wrap: anywhere; }
+.field-detail { margin: 5px 0; overflow-wrap: anywhere; }
+.toolbar { margin: 17px 0; }
+.toolbar label { margin: 0; }
+.toolbar .status { flex-basis: 100%; margin: 0; }
+.cards { display: grid; gap: 11px; margin-top: 12px; }
+.card { padding: 13px 14px; border: 1px solid var(--line); border-radius: 9px; }
+.badge { font-size: .78rem; border-radius: 999px; padding: 3px 8px; color: #144936; background: #e3f2e8; display: inline-block; margin: 6px 0 2px; }
+pre { margin: 8px 0; background: #f3f6f3; padding: 10px; border-radius: 6px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .85rem; line-height: 1.48; }
+mark { background: #dceee2; color: inherit; }
+details { margin-top: 9px; }
+details summary { cursor: pointer; color: var(--accent); font-weight: 650; overflow-wrap: anywhere; }
+details p, details li { overflow-wrap: anywhere; }
+ol, ul { padding-inline-start: 24px; }
+li { margin-bottom: 7px; }
+[hidden] { display: none !important; }
+@media (max-width: 665px) { .layout { grid-template-columns: 1fr; gap: 12px; } nav { position: static; } #results { max-height: 235px; } }
+</style>
+</head>
+<body>
+<header><h1>Field evidence</h1><p id="inventory-count"></p></header>
+<div class="layout">
+<nav aria-label="Field search">
+  <label for="search">Search fields</label>
+  <input type="search" id="search" placeholder="Field, structure, or candidate ID" autocomplete="off">
+  <p class="muted" id="result-count" role="status"></p>
+  <div id="results"></div>
+  <div class="pager"><button class="action" id="previous" type="button">Previous</button><span id="page" class="muted"></span><button class="action" id="next" type="button">Next</button></div>
+</nav>
+<main><article id="packet" aria-live="polite">Loading evidence…</article></main>
+</div>
+<script type="application/json" id="evidence-data">EVIDENCE_DATA_PLACEHOLDER</script>
+<script>
+"use strict";
+const dataElement = document.getElementById("evidence-data");
+const {catalog, chunks, clauses} = JSON.parse(dataElement.textContent);
+dataElement.remove();
+const get = id => document.getElementById(id);
+const search = get("search");
+const results = get("results");
+const article = get("packet");
+const pageSize = 30;
+const searchable = catalog.map(row => row.slice(0, 3).join(" ").toLowerCase());
+let matches = catalog.map((_, index) => index);
+let page = 0;
+let selected = -1;
+let cachedChunk = -1;
+let cachedLines = [];
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function control(label, handler) {
+  const button = element("button", label, "action");
+  button.type = "button";
+  button.addEventListener("click", handler);
+  return button;
+}
+
+function disclosure(label, parent) {
+  const container = element("details");
+  container.append(element("summary", label));
+  parent.append(container);
+  return container;
+}
+
+function updateResults() {
+  const pages = Math.ceil(matches.length / pageSize);
+  get("result-count").textContent = matches.length.toLocaleString() + " matching fields";
+  get("page").textContent = pages ? (page + 1) + " / " + pages : "";
+  get("previous").disabled = page === 0;
+  get("next").disabled = page + 1 >= pages;
+  results.replaceChildren();
+  for (const index of matches.slice(page * pageSize, (page + 1) * pageSize)) {
+    const [id, structure, path] = catalog[index];
+    const button = element("button", path, "result");
+    button.type = "button";
+    button.dataset.index = index;
+    button.setAttribute("aria-current", String(index === selected));
+    button.append(element("span", structure + " · " + id, "muted"));
+    button.addEventListener("click", () => select(index));
+    results.append(button);
+  }
+}
+
+search.addEventListener("input", () => {
+  const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  matches = catalog.map((_, index) => index)
+    .filter(index => terms.every(term => searchable[index].includes(term)));
+  page = 0;
+  updateResults();
+});
+search.addEventListener("keydown", event => {
+  if (event.key === "Enter" && matches.length) select(matches[page * pageSize]);
+});
+get("previous").addEventListener("click", () => { page--; updateResults(); });
+get("next").addEventListener("click", () => { page++; updateResults(); });
+
+async function readPacket(row) {
+  const [, , , , chunk, offset] = row;
+  if (cachedChunk === chunk) return JSON.parse(cachedLines[offset]);
+  const bytes = Uint8Array.from(atob(chunks[chunk]), char => char.charCodeAt(0));
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+  const lines = (await new Response(stream).text()).split("\n");
+  cachedLines = lines;
+  cachedChunk = chunk;
+  return JSON.parse(lines[offset]);
+}
+
+async function select(index) {
+  selected = index;
+  for (const button of results.children) {
+    button.setAttribute("aria-current", String(Number(button.dataset.index) === index));
+  }
+  article.textContent = "Loading evidence…";
+  try {
+    const packet = await readPacket(catalog[index]);
+    if (selected === index) render(packet);
+  } catch (error) {
+    if (selected === index) article.textContent = "Could not open this evidence packet. Try a current version of Chrome, Edge, Firefox, or Safari. " + error.message;
+  }
+}
+
+function citation(packet, key, parent) {
+  const src = packet.sources[key];
+  if (!src) return;
+  const lines = src.start_line === src.end_line ? "line " + src.start_line : "lines " + src.start_line + "–" + src.end_line;
+  parent.append(element("p", key + " · " + src.specification + " v" + src.version + " · Clause " + src.clause + " · " + lines, "citation"),
+    element("pre", src.text));
+  if (src.text_truncated) parent.append(element("p", "Excerpt shortened. The citation gives the full source range.", "muted"));
+}
+
+function showPath(packet, path, parent, title) {
+  const route = disclosure(title, parent);
+  const list = element("ol");
+  for (const step of path) {
+    const li = element("li", step.relationship + " → " + step.subject + (step.via ? " via " + step.via : ""));
+    citation(packet, step.source, disclosure("Source for this link", li));
+    list.append(li);
+  }
+  route.append(list);
+}
+
+function showWhy(packet, item, parent) {
+  const explanation = element("p", "Why this is here", "field-detail");
+  explanation.style.fontWeight = "650";
+  parent.append(explanation, element("p", item.why_included, "muted"));
+  showPath(packet, item.path, parent, "Cited path from the selected field");
+  for (const path of item.alternative_paths || []) {
+    showPath(packet, path, parent, "Alternative cited path");
+  }
+}
+
+function showFullClause(packet, source, parent) {
+  const meta = packet.sources[source];
+  if (!meta || !clauses[meta.clause_id]) return;
+  const panel = disclosure("Full clause " + meta.clause + " · " + meta.title, parent);
+  panel.addEventListener("toggle", () => {
+    if (panel.open && panel.childElementCount === 1) {
+      panel.append(element("pre", clauses[meta.clause_id]));
+    }
+  });
+}
+
+function showEvidence(packet, item) {
+  const card = element("section", undefined, "card");
+  card.append(element("h4", item.role + " · " + item.subject));
+  card.append(element("span", item.in_week6 ? "In Week 6 pack" : "Added by the tree", "badge"));
+  showWhy(packet, item, card);
+  if (item.source_subjects?.length) {
+    card.append(element("p", "Text attached to " + item.source_subjects.join(", "), "muted"));
+  }
+  citation(packet, item.source, card);
+  showFullClause(packet, item.source, card);
+  if (item.other_matches.length) {
+    const group = disclosure("Other relationships to this passage", card);
+    for (const match of item.other_matches) {
+      group.append(element("p", match.role + " · " + match.subject));
+      showWhy(packet, match, group);
+    }
+  }
+  return card;
+}
+
+function showProcedureBranches(packet, parent, branches, scope) {
+  const isDirect = scope === "field";
+  for (const [index, branch] of branches.entries()) {
+    const matched = packet.sources[branch.matched_step];
+    const specific = [...branch.steps].reverse().find(step => step.role === "condition");
+    const condition = isDirect && specific ? packet.sources[specific.source] : matched;
+    const title = isDirect ? condition.text.replace(/^\s*\d+>\s*/, "").split("\n")[0] :
+      branch.matched_subject + " · Clause " + matched.clause + " · line " + matched.start_line +
+      (branch.citing_line ? " → " + packet.sources[branch.steps.at(-1).source].end_line : "");
+    const section = disclosure(title, parent);
+    section.className = "card procedure-branch";
+    section.open = isDirect && index === 0;
+    const descriptions = {
+      selected_field: "Matched the selected field",
+      linked_field: "Matched a linked field",
+      enclosing_structure: "Matched an enclosing structure",
+      possible: "Possible match",
+      followed_citation: "Followed citation",
+    };
+    const relationship = descriptions[branch.scope] || "Matched subject";
+    section.append(element("p", relationship + " · " + branch.matched_subject, "field-detail"));
+    showWhy(packet, branch, section);
+    if (branch.scope === "linked_field" || branch.scope === "enclosing_structure") {
+      section.append(element("p", "This passage explains the linked field or structure. Its presence here does not establish a rule for the selected field.", "muted"));
+    }
+    if (branch.citing_line) {
+      const callSite = disclosure("Citing line · " + branch.citing_subject, section);
+      citation(packet, branch.citing_line, callSite);
+      if (branch.citing_steps?.length) {
+        const context = disclosure("Branch containing the citation", callSite);
+        for (const step of branch.citing_steps) citation(packet, step.source, context);
+      }
+    }
+    const first = packet.sources[branch.steps[0].source];
+    const last = packet.sources[branch.steps.at(-1).source];
+    const contiguous = branch.steps.slice(1).every((step, i) =>
+      packet.sources[branch.steps[i].source].end_line + 1 === packet.sources[step.source].start_line);
+    section.append(element("p", first.specification + " v" + first.version +
+      " · Clause " + first.clause + (contiguous ? " · lines " + first.start_line + "–" + last.end_line : ""), "citation"));
+    const excerpt = element("pre");
+    for (const [index, step] of branch.steps.entries()) {
+      if (index) excerpt.append(document.createTextNode("\n"));
+      const source = packet.sources[step.source];
+      const hasMatch = source.clause_id === matched.clause_id &&
+        source.start_line <= matched.start_line && source.end_line >= matched.end_line;
+      excerpt.append(hasMatch ? element("mark", source.text) : document.createTextNode(source.text));
+    }
+    section.append(excerpt);
+    showFullClause(packet, branch.matched_step, section);
+    const stepSources = disclosure("Step citations", section);
+    for (const step of branch.steps) {
+      stepSources.append(element("p", step.role, "muted"));
+      citation(packet, step.source, stepSources);
+      if (step.otherwise_of) {
+        citation(packet, step.otherwise_of, disclosure("Condition this branch follows", stepSources));
+      }
+    }
+    for (const reference of branch.references) {
+      const target = packet.sources[reference.source];
+      const label = "Clause " + reference.clause + (target?.title ? " · " + target.title : "");
+      const clause = disclosure(label, section);
+      showWhy(packet, reference, clause);
+      if (reference.source) {
+        citation(packet, reference.source, clause);
+        showFullClause(packet, reference.source, clause);
+      } else {
+        clause.append(element("p", reference.specification + " · " + reference.status, "muted"));
+      }
+    }
+  }
+}
+
+function showGaps(packet) {
+  const gaps = packet.gaps;
+  const unconnected = Object.entries(gaps.unconnected_by_role || {});
+  const messages = [
+    [gaps.unresolved_declaration, "The field declaration could not be resolved."],
+    [gaps.no_direct_description_found, "No direct field description was found."],
+    [gaps.no_enclosing_purpose_found, "No purpose statement was found for an enclosing structure."],
+    [gaps.depth_limit_reached, "More links exist beyond the selected search depth."],
+    [gaps.node_limit_reached, "The search reached its node limit."],
+    [gaps.excerpts_omitted, gaps.excerpts_omitted + " excerpts were omitted by the excerpt limit."],
+    [gaps.references_omitted, gaps.references_omitted + " references were omitted by the reference limit."],
+    [gaps.link_issues_omitted, gaps.link_issues_omitted + " link issues were omitted by the reference limit."],
+    [gaps.procedure_branches_omitted, gaps.procedure_branches_omitted + " additional procedure branches were omitted."],
+    [gaps.procedure_leads_omitted, gaps.procedure_leads_omitted + " additional possible procedure matches were omitted."],
+    [gaps.tree_procedure_matches_omitted, gaps.tree_procedure_matches_omitted + " additional tree procedure matches were omitted."],
+  ].filter(([condition]) => condition);
+  if (!messages.length && !unconnected.length && !gaps.ambiguous_links.length && !gaps.unresolved_links.length) return;
+  const panel = disclosure("Evidence gaps and search limits", article);
+  if (messages.length) {
+    const list = element("ul");
+    for (const [, message] of messages) list.append(element("li", message));
+    panel.append(list);
+  }
+
+  if (unconnected.length) {
+    const missing = disclosure("Omitted items without a verified path", panel);
+    const list = element("ul");
+    for (const [role, count] of unconnected) list.append(element("li", role + " · " + count));
+    missing.append(list);
+  }
+  for (const [label, issues] of [["Ambiguous link", gaps.ambiguous_links], ["Unfollowed link", gaps.unresolved_links]]) {
+    for (const issue of issues) {
+      const row = disclosure(label + " · " + issue.label, panel);
+      row.append(element("p", issue.relationship + " from " + issue.subject, "muted"));
+      citation(packet, issue.source, row);
+      showWhy(packet, issue, row);
+      for (const alternative of issue.alternatives) {
+        row.append(element("p", "Possible target · " + alternative.subject));
+        citation(packet, alternative.source, row);
+      }
+    }
+  }
+}
+
+function render(packet) {
+  article.replaceChildren(
+    element("h2", packet.field_path),
+    element("p", packet.structure + " · " + packet.candidate_id, "field-detail"),
+    element("p", packet.datatype + " · Depth " + packet.search.depth + " · " + packet.search.nodes_visited + " source nodes searched", "muted")
+  );
+  const toolbar = element("div", undefined, "toolbar");
+  const status = element("p", "", "muted status");
+  status.role = "status";
+  toolbar.append(control("Copy packet JSON", async () => {
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(packet, null, 2));
+      status.textContent = "Evidence packet copied.";
+    } catch {
+      status.textContent = "Clipboard access is unavailable. Use Download JSON.";
+    }
+  }), control("Download JSON", () => {
+    const link = element("a");
+    const url = URL.createObjectURL(new Blob([JSON.stringify(packet, null, 2)], {type: "application/json"}));
+    link.href = url;
+    link.download = packet.candidate_id + ".json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }), status);
+  article.append(toolbar);
+
+  article.append(element("h3", "Field-specific procedures"));
+  if (packet.procedure_branches.length) {
+    showProcedureBranches(packet, article, packet.procedure_branches, "field");
+  } else {
+    article.append(element("p", "No field-specific procedure evidence found.", "muted"));
+  }
+  for (const [title, branches] of [["Related procedures", packet.related_procedures],
+                                   ["Followed citations", packet.followed_citations],
+                                   ["Possible procedure matches", packet.possible_procedures]]) {
+    if (!branches.length) continue;
+    const group = disclosure(title + " (" + branches.length + ")", article);
+    showProcedureBranches(packet, group, branches, "other");
+  }
+  showGaps(packet);
+  if (packet.references.length) {
+    const refs = disclosure("Week 6 references (" + packet.references.length + ")", article);
+    for (const ref of packet.references) {
+      const item = disclosure(ref.direction + " · " + ref.specification + " · " + ref.target, refs);
+      item.append(element("p", ref.status, "muted"));
+      showWhy(packet, ref, item);
+      for (const loc of ref.locations) {
+        item.append(element("p", loc.specification + " v" + loc.version + " · " + loc.number + " " + loc.title, "muted"));
+      }
+      citation(packet, ref.source, item);
+    }
+  }
+
+  const filters = element("div", undefined, "toolbar");
+  const filterLabel = element("label", "Evidence type");
+  filterLabel.htmlFor = "role-filter";
+  const role = element("select");
+  role.id = "role-filter";
+  const all = element("option", "All evidence types");
+  all.value = "";
+  role.append(all);
+  for (const kind of new Set(packet.evidence.flatMap(item => [item.role, ...item.other_matches.map(match => match.role)]))) {
+    role.append(element("option", kind));
+  }
+  const checkbox = element("input");
+  checkbox.type = "checkbox";
+  const newLabel = element("label");
+  newLabel.append(checkbox, document.createTextNode(" Added by the tree only"));
+  filters.append(filterLabel, role, newLabel);
+
+  const heading = element("h3");
+  const cards = element("div", undefined, "cards");
+  article.append(heading, filters, cards);
+  function filter() {
+    const shown = packet.evidence.filter(item => (!role.value || item.role === role.value ||
+      item.other_matches.some(match => match.role === role.value)) && (!checkbox.checked || !item.in_week6));
+    heading.textContent = shown.length + " of " + packet.evidence.length + " evidence excerpts";
+    cards.replaceChildren(...shown.map(item => showEvidence(packet, item)));
+    if (!shown.length) cards.append(element("p", "No excerpts match these filters.", "muted"));
+  }
+  role.addEventListener("change", filter);
+  checkbox.addEventListener("change", filter);
+  filter();
+}
+
+get("inventory-count").textContent = catalog.length.toLocaleString() + " inventory records · Offline viewer";
+updateResults();
+if (catalog.length) select(0);
+else article.textContent = "This export contains no evidence packets.";
+</script>
+</body>
+</html>
+
