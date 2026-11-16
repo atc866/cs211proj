@@ -37,6 +37,17 @@ co-use/influence links, and three comparison tracks: Functional,
 Operational, and Functional-to-Operational cross-track checks. The findings
 are prompts for investigation, not confirmed specification defects.
 
+Run the audit after building to re-check record coverage, category-rule
+consistency, group links, procedure entries, and retrieved clause links:
+
+```sh
+python3 week7_tool/audit_outputs.py
+```
+
+It writes a per-record checklist and an audit report. A passed check means the
+record is complete and follows the documented rule; sparse evidence remains
+visible and the audit does not claim expert semantic validation.
+
 Useful lookups:
 
 ```sh

@@ -77,6 +77,19 @@ generators, not semantic verdicts.
 7. Emit ambiguity, redundancy, domain mismatch, ordering/exception, and
    cross-track leads as review candidates.
 
+Run the post-build audit with:
+
+```sh
+python3 week7_tool/audit_outputs.py
+```
+
+This re-applies the documented classification rule to every record and checks
+that classifications, group memberships, procedure descriptions, evidence
+packs, and referenced clauses line up with the inputs. It writes
+`candidate_review_checklist.csv` and `quality_audit.json`. A record marked
+checked has passed these reproducibility and completeness checks; sparse
+evidence remains visible, and the audit does not certify semantic truth.
+
 ## Queries
 
 ```sh
@@ -104,6 +117,8 @@ match multiple branches.
 - `evidence_packs.jsonl`, `parameter_interactions.csv`: top-K source evidence
   and co-use/influence context.
 - `weakness_candidates.csv`, `build_report.json`: screening leads and counts.
+- `candidate_review_checklist.csv`, `quality_audit.json`: checked per-record
+  completeness and rule consistency, including sparse-evidence flags.
 
 Most generated files are reproducible and ignored by Git; the compact
 classification and summary outputs are tracked. Check the report for exact

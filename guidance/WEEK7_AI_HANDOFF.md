@@ -6,6 +6,7 @@ outputs can be rebuilt from tracked Week 4/5 inputs:
 
 ```sh
 python3 week7_tool/build_pipeline.py --top-k 8
+python3 week7_tool/audit_outputs.py
 ```
 
 ## Current scope and rule
@@ -42,6 +43,13 @@ comparisons, 5,321 cross-track checks, and 7,945 weakness-screening rows.
 These intentionally include broad candidate pairs and are not confirmed
 defects. Narrow them by comparison-group membership, clauses, and source
 context before reporting a concrete problem.
+
+The follow-up audit passed all 6,968 records: it reproduced each assigned
+category under the documented rule, matched group links to the membership
+table, found a procedure description and top-K pack for each candidate, and
+verified that procedure clause IDs exist in the lookup. It also records sparse
+definition evidence per candidate. These checks establish completeness and
+reproducibility, not expert semantic validation.
 
 ## Interpretation limits
 
