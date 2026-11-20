@@ -20,10 +20,12 @@ for folder in ("week6_tool", "week6_tool_local"):
         sys.path.insert(0, str(index_folder))
         break
 from source_index import ENTRY, SourceIndex, Span
-from procedure_branches import ProcedureBranches, name_key
+from procedure_branches import ProcedureBranches, ancestors, name_key
 from procedure_evidence import (CITATION_ORIGIN, MATCH_NAME, MATCH_ROLES, ProcedureMatch,
                                 branch_rows, is_procedure, numbered_branches, pack_procedures)
 from evidence_provenance import CitationOrigins, hop, proof
+from measurement_events import MeasurementEvents
+from shared_week6 import SharedWeek6, incompatible_event, occurrences, qualifier_paths, surrounding_block
 
 
 RANK = (
@@ -57,7 +59,7 @@ class Hit:
 
 
 class Exporter:
-    def __init__(self, tree):
+    def __init__(self, tree, shared_week6_path=None):
         self.tree = tree
         self.nodes = tree["graph"]["nodes"]
         self.roots = tree["graph"]["roots"]
@@ -66,10 +68,14 @@ class Exporter:
         self.annotations = tree["annotations"]
         self.parents = {}
         self.text_owners = defaultdict(set)
+        self.prose_owners = defaultdict(set)
         for key, node in self.nodes.items():
             for passage, kind, _, _, _ in node["text"]:
                 if kind in {"Definition", "Applicability"}:
-                    self.text_owners[self.span(passage)].add(node["label"])
+                    span = self.span(passage)
+                    self.text_owners[span].add(node["label"])
+                    for line in range(span.start, span.end + 1):
+                        self.prose_owners[span.clause, line].add(node["label"])
             for edge in node["edges"]:
                 if edge["relation"] == "contains" and edge["target"]:
                     self.parents[edge["target"]] = (key, edge["citation"])
@@ -79,6 +85,20 @@ class Exporter:
         self.definitions = {decl.span: decl for declarations in self.source.definitions.values()
                             for decl in declarations}
         self.procedures = ProcedureBranches(self.nodes, self.parents, self.source, self.span)
+        self.measurement_events = MeasurementEvents(self.nodes, self.parents, self.source, self.span)
+        self.shared_week6 = SharedWeek6(shared_week6_path, self.clauses, tree.get('clause_sha256'))
+        self.related_field_nodes = defaultdict(list)
+        self.description_rows = {(clause, row['start_line'], row['end_line']): row
+                                 for clause, record in self.clauses.items()
+                                 for row in record.get('source_blocks', ())
+                                 if row['kind'] == 'table_row' and row.get('label')}
+        self.field_nodes = defaultdict(list)
+        for key, node in self.nodes.items():
+            if node["kind"] == "field":
+                spec = self.clauses[self.span(node["declaration"]).clause]["specification"]
+                name = node["label"].rsplit(" / ", 1)[-1].rsplit(".", 1)[-1]
+                self.field_nodes[spec, name].append(key)
+                self.related_field_nodes[spec, name_key(name)].append(key)
 
     def span(self, passage):
         return Span(*self.passages[str(passage)][:3])
@@ -305,6 +325,38 @@ class Exporter:
             "matched_step": cite(match.span), "steps": steps, "references": [],
         }
 
+    def measurement_event_rules(self, roots, cite):
+        for root in roots:
+            subject = self.nodes[root]["label"]
+            declaration = cite(self.span(self.nodes[root]["declaration"]))
+            for clause, line, routes in self.measurement_events.rule_matches(root):
+                meta = self.clauses[clause]
+                match = Span(clause, line, line)
+                matched_source = cite(match)
+                paths = [[hop("selected declaration", subject, declaration),
+                          *(hop(relation, owner, cite(span)) for relation, owner, span in route),
+                          hop("event rule names this parameter in the configuration", configuration,
+                              matched_source)]
+                         for configuration, route in routes]
+                rows = []
+                for number in range(1, len(self.source.lines[clause]) + 1):
+                    role = "matched step" if number == line else "event rule"
+                    rows.append((Span(clause, number, number), role, None))
+                configuration = routes[0][0].rsplit(" / ", 1)[-1].rsplit(".", 1)[-1]
+                why = (f"{meta['title']} defines this parameter in {configuration}. "
+                       "The cited declarations connect that configuration to the selected event field. "
+                       "The event rule includes the numbered instructions, equations, and variable definitions.")
+                missing = [block["label"] for block in meta.get("source_blocks", ())
+                           if block["kind"] == "unrecovered_equation"]
+                yield {
+                    **proof("selected_field", subject, why, paths[0], paths[1:]),
+                    "unrecovered_equations": missing,
+                    "display_title": meta["title"], "branch_status": "measurement_event_rule",
+                    "matched_subject": subject, "matched_step": matched_source,
+                    "starting_declaration": declaration, "provenance": "tree",
+                    "steps": self.serialize_steps(rows, cite), "references": [],
+                }
+
     def procedure_branches(self, roots, cite, limit):
         branches = []
         omitted = 0
@@ -458,6 +510,179 @@ class Exporter:
             })
         return followed, retained, excluded_by_limit, branch_omissions
 
+    def shared_passages(self, candidate, pack, roots, prior, sources, cite, limit):
+        row, status = self.shared_week6.joined(candidate, pack)
+        stats = {"input_format": self.shared_week6.format, "status": status}
+        if not row:
+            return [], [], stats, None
+        counts = Counter(usage_clauses=len(row["clause_numbers"]),
+                         incoming_references=row["incoming_count"], external_references=row["external_count"])
+        field = row["field"]
+        peers = self.field_nodes[row["specification"], field]
+        declaration_lines = {(span.clause, line) for node in peers
+                             for span in (self.span(self.nodes[node]["declaration"]),)
+                             for line in range(span.start, span.end + 1)}
+        covered = defaultdict(list)
+        for item in prior:
+            if item["scope"] != "selected_field":
+                continue
+            position = sources[item.get("matched_step", item.get("source"))]
+            for number in range(position["start_line"], position["end_line"] + 1):
+                covered[position["clause_id"], number].append(item)
+        items, leads = [], []
+        for number in row["clause_numbers"]:
+            clause = self.shared_week6.resolve(row, number)
+            if not clause:
+                counts["unavailable_clauses"] += 1
+                continue
+            meta = self.clauses[clause]
+            if incompatible_event(pack["path"], meta["title"]):
+                counts["different_event_clauses"] += 1
+                continue
+            lines = self.source.lines[clause]
+            for line in occurrences(meta["text"], field, row["offsets"].get(number, ())):
+                if (clause, line) in declaration_lines:
+                    continue
+                anchor = Span(clause, line, line)
+                if covered[clause, line]:
+                    for item in covered[clause, line]:
+                        retrieved = item.setdefault("retrieved_by", [])
+                        if "shared_week6" not in retrieved:
+                            retrieved.append("shared_week6")
+                        item["shared_week6_match"] = cite(anchor)
+                    counts["corroborated_matches"] += 1
+                    continue
+                if not roots:
+                    counts["unresolved_without_declaration"] += 1
+                    continue
+                step = self.procedures.steps.get((clause, line))
+                scope_text = (" ".join(item.text for item in (*ancestors(step), step))
+                              if step else lines[line - 1])
+                routes = []
+                for root in roots:
+                    if len(peers) == 1 and root == peers[0]:
+                        routes.append((root, (), "The exact field name has a single declaration in the indexed tree."))
+                    else:
+                        for owner, path in qualifier_paths(root, peers, self.measurement_events.contexts, scope_text):
+                            routes.append((root, path, f"The same rule names {owner}, which distinguishes this declaration."))
+                group = items if routes else leads
+                if len(group) >= limit:
+                    counts["omitted_verified_matches" if routes else "omitted_name_matches"] += 1
+                    continue
+                context, kind = surrounding_block(clause, lines, line)
+                block_spans = context if isinstance(context, tuple) else (context,)
+                scope = "selected_field" if routes else "possible"
+                reason = routes[0][2] if routes else "The source context does not identify the selected declaration."
+                why = f"Shared Week 6 found this exact field name. {reason}"
+                paths = []
+                for root, route, _ in (routes or [(roots[0], (), reason)])[:MAX_CITATION_PATHS]:
+                    label = self.nodes[root]["label"]
+                    declaration = cite(self.span(self.nodes[root]["declaration"]))
+                    paths.append([hop("selected declaration", label, declaration),
+                                  *(hop(relation, owner, cite(span)) for relation, owner, span in route),
+                                  hop("exact field-name occurrence" if routes else "same-name search lead",
+                                      field, cite(anchor))])
+                subject = self.nodes[routes[0][0]]["label"] if routes else field
+                owners = self.prose_owners[clause, line]
+                if routes and owners and subject not in owners:
+                    subject = ", ".join(sorted(owners))
+                    scope = "linked_field"
+                    why += f" The spec attaches this passage to {subject}; it refers to the selected field."
+                    for path in paths:
+                        path.append(hop("passage describes", subject, cite(anchor)))
+                match = ProcedureMatch(anchor, subject, scope, why, "shared_week6")
+                if step:
+                    sections = numbered_branches(self.procedures.steps, match)
+                    kind = "numbered_branch"
+                else:
+                    sections = [[(span, "source block", None) for span in block_spans]]
+                for section in sections:
+                    if len(group) >= limit:
+                        counts["omitted_verified_matches" if routes else "omitted_name_matches"] += 1
+                        continue
+                    group.append({
+                        **proof(scope, subject, why, paths[0], paths[1:]),
+                        "matched_subject": subject, "matched_step": cite(anchor),
+                        "display_title": meta["title"], "steps": self.serialize_steps(section, cite),
+                        "branch_status": kind, "provenance": "shared_week6",
+                        "retrieved_by": ["shared_week6"], "references": [],
+                    })
+        stats.update(counts, verified_passages=len(items), name_match_leads=len(leads))
+        return items, leads, stats, row
+
+    def shared_references(self, row, items, prior, sources, cite, limit):
+        """Carry forward only citations made by a verified passage in this packet."""
+        if not row or not row["outgoing"]:
+            return
+        seen = {(item["source"], loc["number"]) for item in prior for loc in item["locations"]}
+        for item in items:
+            if item["scope"] != "selected_field":
+                continue
+            for ref in item.get("steps", ()):
+                source = sources[ref["source"]]
+                span = Span(source["clause_id"], source["start_line"], source["end_line"])
+                for site, link in self.source.references_in(span):
+                    if (link.kind != "clause" or link.status != "resolved" or len(link.locations) != 1
+                            or (source["clause"], link.target) not in row["outgoing"]
+                            or self.shared_week6.resolve(row, link.target) != link.locations[0]):
+                        continue
+                    citing = cite(site)
+                    if (citing, link.target) in seen:
+                        continue
+                    seen.add((citing, link.target))
+                    label = f'{link.spec} clause {link.target}'
+                    path = [*item["path"], hop("citing line", label, citing)]
+                    meta = self.clauses[link.locations[0]]
+                    yield {
+                        **proof("citation", label, "Shared Week 6 recorded a citation present in this verified passage.", path),
+                        "specification": link.spec, "target": link.target, "source": citing,
+                        "status": link.status, "direction": "outgoing", "provenance": "shared_week6",
+                        "locations": [{key: meta[key] for key in ("specification", "version", "number", "title")}],
+                    }
+                    limit -= 1
+                    if limit <= 0:
+                        return
+
+    def related_descriptions(self, roots, field, cite):
+        if not roots:
+            return []
+        starting_node = self.nodes[roots[0]]
+        declaration = self.span(starting_node["declaration"])
+        spec = self.clauses[declaration.clause]["specification"]
+        direct = {self.span(passage) for root in roots for passage, kind, *_ in self.nodes[root]["text"]
+                  if kind == "Definition"}
+        output = []
+        seen = set()
+        for key in self.related_field_nodes[spec, name_key(field)]:
+            if key in roots:
+                continue
+            node = self.nodes[key]
+            owner = node["label"]
+            for passage, kind, _, _, _ in node["text"]:
+                span = self.span(passage)
+                if kind != "Definition" or span in direct or (owner, span) in seen:
+                    continue
+                seen.add((owner, span))
+                source = cite(span, max(EXCERPT_CHARS, len(self.source.quote(span))))
+                row = self.description_rows.get((span.clause, span.start, span.end))
+                path = [
+                    hop("selected declaration", starting_node["label"], cite(declaration)),
+                    hop("same-name declaration", owner, cite(self.span(node["declaration"]))),
+                ]
+                if row and row.get("heading_line"):
+                    heading = Span(span.clause, row["heading_line"], row["heading_line"])
+                    path.append(hop("owning description table", row["owner"], cite(heading)))
+                path.append(hop("field-description row", owner, source))
+                explanation = ("The field name matches another declaration, allowing the specification's "
+                               "release suffix to differ. This description belongs to that other declaration.")
+                output.append({
+                    **proof("same_name_other_declaration", owner, explanation, path),
+                    "role": "related description", "source": source,
+                    "table_owner": row.get("owner") if row else None,
+                    "source_candidate_ids": node["candidates"],
+                })
+        return output
+
     def packet(self, candidate_id, depth_limit, node_limit, excerpt_limit, reference_limit,
                procedure_branch_limit=PROCEDURE_BRANCH_LIMIT):
         pack = self.tree["candidates"][candidate_id]
@@ -592,6 +817,7 @@ class Exporter:
             evidence.append({**describe(primary), "in_week6": from_week6(span),
                              "other_matches": [describe(hit) for hit in relationships.values()]})
         procedure_branches, omitted_branches = self.procedure_branches(roots, cite, procedure_branch_limit)
+        procedure_branches = [*self.measurement_event_rules(roots, cite), *procedure_branches]
         covered = {(sources[row["source"]]["clause_id"], sources[row["source"]]["start_line"])
                    for branch in procedure_branches for row in branch["steps"]}
         leads = list(dict.fromkeys(lead for root in roots for lead in self.procedures.leads.get(root, ())))
@@ -650,15 +876,20 @@ class Exporter:
             matched = sources[branch["matched_step"]]
             branch.setdefault("in_week6", from_week6(Span(matched["clause_id"],
                                                            matched["start_line"], matched["end_line"])))
+        shared, shared_leads, shared_summary, shared_row = self.shared_passages(
+            candidate_id, pack, roots, [*evidence, *procedure_branches], sources, cite, excerpt_limit)
         followed, refs, references_omitted, reference_branches_omitted = self.followed_references(
-            pack, [*evidence, *procedure_branches, *related_procedures], sources, cite,
+            pack, [*evidence, *procedure_branches, *related_procedures, *shared], sources, cite,
             reference_limit, procedure_branch_limit, unconnected)
+        refs.extend(self.shared_references(shared_row, [*procedure_branches, *shared], refs,
+                                          sources, cite, reference_limit))
         gaps = {
             "unconnected_by_role": dict(sorted(unconnected.items())),
             "procedure_branches_omitted": omitted_branches + reference_branches_omitted,
             "procedure_leads_omitted": max(0, len(leads) - reference_limit),
             "tree_procedure_matches_omitted": max(0, len(graph_matches) - excerpt_limit),
             "unresolved_declaration": not roots,
+            "unresolved_declaration_reason": pack.get("unresolved_declaration_reason"),
             "no_direct_description_found": not any(h.role == "direct field description" for h in hits),
             "no_enclosing_purpose_found": not any(h.role == "enclosing structure purpose" for h in hits),
             "depth_limit_reached": more_depth, "node_limit_reached": more_nodes,
@@ -670,8 +901,13 @@ class Exporter:
                                     + max(0, len(unresolved) - reference_limit)),
         }
         return {
-            "schema_version": 3, "candidate_id": candidate_id, "field": pack["path"].rsplit(".", 1)[-1],
+            "schema_version": 5, "candidate_id": candidate_id, "field": pack["path"].rsplit(".", 1)[-1],
             "structure": pack["structure"], "field_path": pack["path"], "datatype": pack["datatype"],
+            "inventory_field_path": pack.get("inventory_field_path", pack["path"]),
+            "resolved_field_path": pack.get("resolved_field_path"),
+            "declaration_match": pack.get("declaration_match"),
+            "clause_sha256": self.tree.get("clause_sha256"),
+            "related_descriptions": self.related_descriptions(roots, pack["path"].rsplit(".", 1)[-1], cite),
             "declarations": [cite(self.span(self.nodes[root]["declaration"])) for root in roots],
             "search": {"depth": depth_limit, "nodes_visited": len(reached), "node_limit": node_limit,
                        "excerpt_limit": excerpt_limit, "reference_limit": reference_limit,
@@ -680,6 +916,7 @@ class Exporter:
             "evidence": evidence, "procedure_branches": procedure_branches,
             "related_procedures": related_procedures, "possible_procedures": possible_procedures,
             "followed_citations": followed, "references": refs, "gaps": gaps, "sources": sources,
+            "shared_week6": shared_summary, "shared_week6_passages": shared, "shared_week6_leads": shared_leads,
         }
 
 
@@ -696,6 +933,7 @@ def main():
     selection.add_argument("--candidate", action="append", help="Candidate ID. May be repeated.")
     selection.add_argument("--all", action="store_true", help="Export the entire inventory.")
     parser.add_argument("--tree", type=Path, default=ROOT / "tree.json")
+    parser.add_argument("--week6", type=Path, help="Shared Week 6 JSONL or CSV. Defaults to the project outputs.")
     parser.add_argument("--output", type=Path, required=True, help="Destination JSON Lines file.")
     parser.add_argument("--viewer", type=Path, help="Also write a self-contained offline HTML viewer.")
     parser.add_argument("--depth", type=int, choices=range(7), default=2)
@@ -714,7 +952,12 @@ def main():
     missing = set(ids) - tree["candidates"].keys()
     if missing:
         parser.error("unknown candidate IDs: " + ", ".join(sorted(missing)))
-    exporter = Exporter(tree)
+    week6_output = ROOT.parent / "week6_tool" / "output"
+    default_inputs = (week6_output / "evidence_packs.jsonl", week6_output / "candidate_evidence_summary.csv")
+    shared_input = args.week6 or next((path for path in default_inputs if path.is_file()), None)
+    if shared_input and (not shared_input.is_file() or shared_input.resolve() in {p.resolve() for p in outputs}):
+        parser.error("shared Week 6 input must exist and use a different path from the outputs")
+    exporter = Exporter(tree, shared_input)
     for output in outputs:
         output.parent.mkdir(parents=True, exist_ok=True)
     catalog, chunks, batch = [], [], []

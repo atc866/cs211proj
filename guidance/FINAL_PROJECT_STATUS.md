@@ -1,5 +1,10 @@
 # Project J: final status and presentation plan
 
+**V5 rebuild update.** The missing parser and database builder described in
+this earlier status report are now included. See the [rebuild commands and
+v5 evidence review](../README.md#review-and-rebuild-v5) for the current handoff.
+
+
 ## What is complete
 
 - The Week 4 inventory covers 6,968 records: 899 original indexed candidates

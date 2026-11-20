@@ -1,0 +1,25 @@
+{
+  "docx_sha256": "9f95ee3b0cf0a4cf81bfe4fb97f073c17f4a24503fde40e6f9e1d3b2b8352e39",
+  "equations": {
+    "5.5.4.11": {
+      "C1-1": {
+        "expression": "Ms - Hys > Thresh",
+        "pdf_page": 292
+      },
+      "C1-2": {
+        "expression": "Ms + Hys < Thresh",
+        "pdf_page": 292
+      }
+    },
+    "5.5.4.12": {
+      "C2-1": {
+        "expression": "Ms + Hys < Thresh",
+        "pdf_page": 292
+      },
+      "C2-2": {
+        "expression": "Ms - Hys > Thresh",
+        "pdf_page": 292
+      }
+    }
+  }
+}

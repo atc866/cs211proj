@@ -4,7 +4,7 @@ from pathlib import Path
 import re
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "week6_tool"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "week6_tool_local"))
 from source_index import COND, IDENT, TOKEN, SourceIndex, Span, base, flags
 
 

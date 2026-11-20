@@ -1,4 +1,5 @@
 import unittest,tempfile,json,sys,types,sqlite3
+from contextlib import closing
 from pathlib import Path
 from docx import Document
 import lookup
@@ -19,4 +20,27 @@ class LookupTests(unittest.TestCase):
    (p/'inventory.json').write_text(json.dumps({'candidates':rows}),encoding='utf8'); lookup.build(p/'inventory.json',p/'clauses.jsonl',p/'out')
    db=sqlite3.connect(p/'out/lookup.sqlite'); result=[json.loads(x[0]) for x in db.execute('select record_json from candidates order by candidate_id')]
    self.assertEqual([r['status'] for r in result],['structural definition match found','name matches only','no exact name match']); self.assertEqual(db.execute('select text from clauses').fetchone()[0],original); db.close()
+ def test_short_path_requires_unique_structure_and_datatype(self):
+  with tempfile.TemporaryDirectory(dir=lookup.ROOT) as tmp:
+   p=Path(tmp)
+   text="\n".join([
+    "ExampleConfig ::= SEQUENCE {",
+    "branch SEQUENCE { timer INTEGER },",
+    "left SEQUENCE { repeated INTEGER },",
+    "right SEQUENCE { repeated INTEGER }",
+    "}",
+   ])
+   source={'clause_num':'6.3','clause_title':'Config','text':text}
+   (p/'clauses.jsonl').write_text(json.dumps(source)+'\n',encoding='utf8')
+   values=[('timer','INTEGER'),('timer','BOOLEAN'),('repeated','INTEGER')]
+   rows=[{'candidate_id':str(i),'structure':'ExampleConfig','field':name,
+          'field_path':name,'datatype':dtype,'source_entry':'ExampleConfig'}
+         for i,(name,dtype) in enumerate(values)]
+   (p/'inventory.json').write_text(json.dumps({'candidates':rows}),encoding='utf8')
+   lookup.build(p/'inventory.json',p/'clauses.jsonl',p/'out')
+   with closing(sqlite3.connect(p/'out/lookup.sqlite')) as db:
+    found=[json.loads(r[0]) for r in db.execute('select record_json from candidates order by candidate_id')]
+   self.assertEqual([r['resolved_field_path'] for r in found],['branch.timer',None,None])
+   self.assertEqual(found[0]['inventory_field_path'],'timer')
+   self.assertEqual(found[0]['candidate_id'],'0')
 if __name__=='__main__': unittest.main()

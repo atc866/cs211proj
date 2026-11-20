@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 6 · Parameter evidence</title>
+<style>
+:root { color-scheme: light; font: 16px/1.5 system-ui,sans-serif; color: #162733; background: #edf3f4; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1130px; padding: clamp(14px, 4vw, 40px); }
+header { margin-bottom: 24px; }
+h1, h2, h3, p { margin: 0 0 10px; }
+h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); }
+h2 { overflow-wrap: anywhere; }
+.eyebrow { color: #185960; font-weight: 700; }
+.muted, small { color: #435966; }
+.card, details.group { border: 1px solid #bed0d3; border-radius: 10px; background: white; padding: 14px; }
+.focus { margin-top: 10px; padding: 12px; border-left: 4px solid #16747f; background: #f4f9f9; }
+.focus pre { background: white; }
+.filters { display: flex; flex-wrap: wrap; align-items: end; gap: 14px; margin-bottom: 12px; }
+label { display: grid; gap: 4px; }
+label:first-child { flex: 1 1 270px; }
+input, select, button { font: inherit; border: 1px solid #9cb1b7; border-radius: 6px; padding: 7px 10px; background: white; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .5; }
+button.field { padding: 0; border: 0; text-align: left; font-weight: 650; color: #075963; text-decoration: underline; overflow-wrap: anywhere; }
+button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #16747f; outline-offset: 3px; }
+table { border-collapse: collapse; width: 100%; text-align: left; }
+th, td { padding: 8px; border-bottom: 1px solid #dfe7e8; overflow-wrap: anywhere; }
+table th { background: #eaf2f3; }
+.pager { display: flex; gap: 12px; align-items: center; margin-top: 14px; }
+dialog { width: min(1000px, calc(100vw - 24px)); max-height: 90vh; padding: clamp(12px, 3vw, 25px); border: 1px solid #9cb1b7; border-radius: 10px; }
+dialog::backdrop { background: rgb(20 38 48 / 60%); }
+dialog > form { float: right; margin: 0 0 8px 8px; }
+details { margin-top: 10px; }
+summary { cursor: pointer; font-weight: 650; }
+article { border-top: 1px solid #dfe7e8; padding: 12px 0; }
+article:first-of-type { margin-top: 10px; }
+article:last-child { padding-bottom: 0; }
+pre { margin: 7px 0; padding: 10px; background: #f1f6f7; font-size: .87rem; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 25rem; overflow: auto; }
+.badge { display: inline-block; background: #e4efef; border-radius: 4px; padding: 1px 5px; margin: 2px 5px 0 0; color: #224c50; }
+ul { padding-left: 25px; }
+@media (max-width: 560px) { th, td { padding: 6px; } table { font-size: .91rem; } .filters select { max-width: 82vw; } }
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow">PROJECT J · WEEK 6</p>
+  <h1>Parameter evidence packs</h1>
+  <p>Find a field by name, containing structure, nested path, or candidate ID.</p>
+  <p class="muted" id="overview"></p>
+</header>
+<main>
+  <section class="card" aria-label="Search evidence packs">
+    <div class="filters">
+      <label>Search <input type="search" id="search" placeholder="Try carrierFreq-r16"></label>
+      <label>Filter <select id="filter">
+        <option value="">All packs</option>
+        <option value="identity">Field identity unresolved</option>
+        <option value="description">Has a field description</option>
+        <option value="procedure">Has a linked procedure passage</option>
+        <option value="unresolved_reference">Has unresolved references</option>
+      </select></label>
+    </div>
+    <p id="count" role="status"></p>
+    <table>
+      <thead><tr><th scope="col">Containing structure</th><th scope="col">Field path</th><th scope="col">Evidence found</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="pager"><button id="previous">Previous</button><span id="page"></span><button id="next">Next</button></div>
+  </section>
+  <details class="group"><summary>Coverage and source details</summary><pre id="report"></pre></details>
+</main>
+<dialog id="detail" aria-labelledby="detail-title">
+  <form method="dialog"><button>Close</button></form>
+  <h2 id="detail-title"></h2>
+  <p class="muted" id="detail-meta"></p>
+  <p>Each excerpt links to the full extracted clause. Context and name-only leads need interpretation before you apply a rule to the field.</p>
+  <div id="pack"></div>
+</dialog>
+<script id="evidence-data" type="application/json">__EVIDENCE_DATA__</script>
+<script>
+"use strict";
+(() => {
+const data = JSON.parse(document.getElementById("evidence-data").textContent);
+const byId = id => document.getElementById(id);
+const pageSize = 35;
+let page = 0;
+const lineCache = new Map();
+const groups = [
+  ["Declaration and field description", ["declaration", "declaration owner", "field description", "conditional presence"]],
+  ["Usage and procedural context", null],
+  ["Containing structures and declared types", ["structural link", "type declaration", "type context", "referenced IE declaration"]],
+  ["Search leads needing review", ["name-only lead", "lookup lead", "type lead"]]
+];
+const usageRoles = new Set(["field mention", "qualified field mention", "structure context", "entry context",
+  "linked field context", "enclosing procedure step", "referenced clause context"]);
+
+function node(tag, content, className) {
+  const element = document.createElement(tag);
+  if (content !== undefined) element.textContent = content;
+  if (className) element.className = className;
+  return element;
+}
+
+function details(label, className) {
+  const element = node("details", undefined, className);
+  element.append(node("summary", label));
+  return element;
+}
+
+function location(key) {
+  const clause = data.clauses[key];
+  const occurrence = clause.duplicate_number ? " (occurrence " + clause.number_occurrence + ")" : "";
+  return clause.specification + " v" + clause.version + " · " + clause.clause_num + occurrence + " " + clause.clause_title;
+}
+
+function clauseDetails(key, label) {
+  const block = details((label || "Full extracted clause") + " · " + location(key));
+  block.addEventListener("toggle", () => {
+    if (block.open && !block.querySelector("pre")) {
+      block.append(node("pre", data.clauses[key].text || "This heading has no body text. Check its subsections."));
+    }
+  });
+  return block;
+}
+
+function sourceText(key, start, end) {
+  if (!lineCache.has(key)) lineCache.set(key, data.clauses[key].text.split("\n"));
+  return lineCache.get(key).slice(start - 1, end).join("\n");
+}
+
+function excerpt(key, start, end) {
+  return [
+    node("small", location(key) + " · extracted lines " + (start === end ? start : start + "–" + end)),
+    node("pre", sourceText(key, start, end))
+  ];
+}
+
+function sourceArticle(id, role, basis) {
+  const [key, start, end, flags] = data.passages[id];
+  const article = node("article");
+  article.append(node("strong", role));
+  if (basis) article.append(node("p", basis));
+  article.append(...excerpt(key, start, end));
+  for (const flag of flags) article.append(node("span", flag, "badge"));
+  article.append(clauseDetails(key));
+  return article;
+}
+
+function linkedFieldDistances(pack) {
+  const parentsByType = new Map();
+  for (const [, annotation] of pack.items) {
+    const [role, basis] = data.annotations[annotation];
+    if (role !== "structural link") continue;
+    // The builder records each link as “Parent → Child (kind: field.path)”.
+    const link = /^(\S+) → (\S+) \((field type|list element|alias): (.+)\)$/.exec(basis);
+    if (!link) continue;
+    const [, parent, child, kind, path] = link;
+    if (!parentsByType.has(child)) parentsByType.set(child, []);
+    parentsByType.get(child).push({ parent, kind, path });
+  }
+
+  const distances = new Map();
+  const seen = new Set([pack.candidate.structure]);
+  const queue = [[pack.candidate.structure, 0]];
+  for (const [type, depth] of queue) {
+    for (const { parent, kind, path } of parentsByType.get(type) || []) {
+      if (kind === "field type") {
+        const field = path.split(".").pop();
+        const base = field.replace(/(?:-r\d+|-v\d{3,})$/, "");
+        for (const name of [field, base]) {
+          if (!distances.has(name)) distances.set(name, depth + 1);
+        }
+      }
+      if (!seen.has(parent)) {
+        seen.add(parent);
+        queue.push([parent, depth + 1]);
+      }
+    }
+  }
+  return distances;
+}
+
+function closestProcedure(pack, entries) {
+  if (!pack.coverage.declaration) return null;
+  const distances = linkedFieldDistances(pack);
+  const conditions = new Map();
+  const matches = [];
+  for (const [id, annotation] of entries) {
+    const [role, basis] = data.annotations[annotation];
+    const [key, start, end] = data.passages[id];
+    if (!data.clauses[key].clause_num.startsWith("5.")) continue;
+    if (role === "enclosing procedure step") {
+      const parent = /^Numbered parent step for line (\d+)$/.exec(basis);
+      if (parent) {
+        const target = key + ":" + parent[1];
+        if (!conditions.has(target)) conditions.set(target, []);
+        conditions.get(target).push(id);
+      }
+      continue;
+    }
+    const direct = role === "field mention" || role === "qualified field mention";
+    const term = direct ? pack.candidate.field : /^Exact mention of (\S+)$/.exec(basis)?.[1];
+    const distance = direct ? 0 : role === "linked field context" ? distances.get(term) : undefined;
+    if (distance === undefined) continue;
+    const step = /^\d+>\s*(.*)/.exec(sourceText(key, start, end))?.[1];
+    const action = Boolean(step && !/^(?:if|else\s+if|when|unless|upon)\b/i.test(step));
+    matches.push({ id, key, start, term, distance, action });
+  }
+  const parentsFor = match => conditions.get(match.key + ":" + match.start) || [];
+  matches.sort((a, b) => a.distance - b.distance || Number(b.action) - Number(a.action));
+  const first = matches[0];
+  if (!first) return null;
+  const parents = parentsFor(first);
+  const ids = new Set([...parents, first.id]);
+  // Adjacent actions under the same conditions belong in the same reading box.
+  let nextLine = data.passages[first.id][2] + 1;
+  for (const match of matches.slice(1)) {
+    if (!first.action || !match.action || match.key !== first.key || match.term !== first.term
+        || match.start !== nextLine || parentsFor(match).join(",") !== parents.join(",")) continue;
+    ids.add(match.id);
+    nextLine = data.passages[match.id][2] + 1;
+  }
+  return { ...first, ids };
+}
+
+function usageSection(pack, label) {
+  const entries = pack.items.filter(([, annotation]) => usageRoles.has(data.annotations[annotation][0]));
+  const best = closestProcedure(pack, entries);
+  const section = details(label, "group");
+  section.open = true;
+  const focus = node("section", undefined, "focus");
+  focus.append(node("h3", "Start here"));
+  if (best) {
+    const reason = best.distance === 0
+      ? "This passage names the selected field, using the spelling found in the spec."
+      : "This passage names " + best.term + ", a field that carries this parameter through the containing structures.";
+    focus.append(node("p", reason));
+    const ranges = [];
+    const spans = [...best.ids].map(id => data.passages[id]).sort((a, b) => a[1] - b[1]);
+    for (const [, start, end] of spans) {
+      const last = ranges.at(-1);
+      if (last && start <= last[1] + 1) last[1] = Math.max(last[1], end);
+      else ranges.push([start, end]);
+    }
+    for (const [start, end] of ranges) focus.append(...excerpt(best.key, start, end));
+    focus.append(clauseDetails(best.key));
+  } else {
+    focus.append(node("p", "The lookup did not find a procedure that names this field or a linked containing field. Broader matches, when available, are below."));
+  }
+  section.append(focus);
+
+  const other = new Map();
+  for (const [id, annotation] of entries) {
+    if (best?.ids.has(id)) continue;
+    if (!other.has(id)) other.set(id, []);
+    other.get(id).push(data.annotations[annotation]);
+  }
+  if (other.size) {
+    const more = details("More context (" + other.size + " excerpts)");
+    more.append(node("p", "Includes other procedure steps and broader mentions of containing messages. Repeated source lines are grouped into one card."));
+    for (const [id, labels] of other) {
+      const roles = [...new Set(labels.map(([role]) => role))];
+      const bases = [...new Set(labels.map(([, basis]) => basis).filter(Boolean))];
+      const article = sourceArticle(id, roles.join(" · "), bases[0]);
+      if (bases.length > 1) {
+        const reasons = details("Other reasons this excerpt appeared");
+        const list = node("ul");
+        for (const basis of bases.slice(1)) list.append(node("li", basis));
+        reasons.append(list);
+        article.append(reasons);
+      }
+      more.append(article);
+    }
+    section.append(more);
+  }
+  return section;
+}
+
+function show(pack) {
+  const candidate = pack.candidate;
+  byId("detail-title").textContent = candidate.structure + " → " + candidate.field_path;
+  byId("detail-meta").textContent = [
+    candidate.candidate_id, candidate.datatype, candidate.status,
+    "Markdown sections " + (candidate.markdown_sections.join(", ") || "unlisted")
+  ].join(" · ");
+  const body = byId("pack");
+  body.replaceChildren();
+  for (const [label, roles] of groups) {
+    if (!roles) {
+      body.append(usageSection(pack, label));
+      continue;
+    }
+    const entries = pack.items.filter(item => roles.includes(data.annotations[item[1]][0]));
+    if (!entries.length) continue;
+    const group = details(label + " (" + entries.length + ")", "group");
+    group.open = label === groups[0][0];
+    for (const [id, annotation] of entries) group.append(sourceArticle(id, ...data.annotations[annotation]));
+    body.append(group);
+  }
+
+  if (pack.references.length) {
+    const refs = details("Cross-references (" + pack.references.length + ")", "group");
+    for (const [source, id, direction] of pack.references) {
+      const ref = data.reference_targets[id];
+      const item = sourceArticle(source, direction + " · " + ref.specification + " " + ref.target, ref.status);
+      for (const key of ref.locations) item.append(clauseDetails(key, direction === "incoming" ? "Referenced clause" : "Target source"));
+      refs.append(item);
+    }
+    body.append(refs);
+  }
+
+  const issues = Object.entries(pack.issues);
+  if (issues.length) {
+    const section = details("Gaps and unresolved items (" + issues.length + ")", "group");
+    section.open = !pack.coverage.declaration;
+    const list = node("ul");
+    for (const [issue, count] of issues) list.append(node("li", issue + " (" + count + ")"));
+    section.append(list);
+    body.append(section);
+  }
+  byId("detail").showModal();
+  byId("detail").scrollTop = 0;
+}
+
+function render(reset = false) {
+  if (reset) page = 0;
+  const terms = byId("search").value.toLowerCase().trim().split(/\s+/);
+  const filter = byId("filter").value;
+  const results = data.packs.filter(pack => {
+    const candidate = pack.candidate;
+    const text = [candidate.structure, candidate.field_path, candidate.candidate_id].join(" ").toLowerCase();
+    const matchesFilter = !filter || (filter === "identity" ? !pack.coverage.declaration : pack.coverage[filter]);
+    return matchesFilter && terms.every(term => text.includes(term));
+  });
+  const pageCount = Math.max(1, Math.ceil(results.length / pageSize));
+  page = Math.min(page, pageCount - 1);
+  byId("rows").replaceChildren();
+  for (const pack of results.slice(page * pageSize, (page + 1) * pageSize)) {
+    const candidate = pack.candidate;
+    const row = node("tr");
+    const field = node("td");
+    const button = node("button", candidate.field_path, "field");
+    button.type = "button";
+    button.setAttribute("aria-label", candidate.structure + " " + candidate.field_path);
+    button.onclick = () => show(pack);
+    field.append(button);
+    const labels = [];
+    if (pack.coverage.declaration) labels.push("Declaration");
+    if (pack.coverage.description) labels.push("Description");
+    if (pack.coverage.procedure) labels.push("Procedure");
+    row.append(node("td", candidate.structure), field, node("td", labels.join(" · ") || "Leads only"));
+    byId("rows").append(row);
+  }
+  byId("count").textContent = results.length.toLocaleString() + " of " + data.packs.length.toLocaleString() + " records";
+  byId("page").textContent = (page + 1) + " / " + pageCount;
+  byId("previous").disabled = page === 0;
+  byId("next").disabled = page + 1 >= pageCount;
+}
+
+const overview = data.report.packs_with;
+byId("overview").textContent = data.packs.length.toLocaleString() + " packs · "
+  + (overview.declaration || 0).toLocaleString() + " with declarations · "
+  + (overview.procedure || 0).toLocaleString() + " with linked procedure passages";
+byId("report").textContent = JSON.stringify(data.report, null, 2);
+byId("search").oninput = () => render(true);
+byId("filter").onchange = () => render(true);
+byId("previous").onclick = () => { page--; render(); };
+byId("next").onclick = () => { page++; render(); };
+render();
+})();
+</script>
+</body>
+</html>

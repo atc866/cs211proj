@@ -76,3 +76,32 @@ Version 3 adds scope, subject, why_included, and a path rooted in the selected A
 
 Use procedure_branches for field-specific procedures, related_procedures for wider context, and followed_citations for destinations reached from a verified citing line. A followed citation includes the citing line and its available branch context. Numbered procedure evidence includes the applicable branch, including alternate conditions or notes captured by the outline parser. The viewer also embeds full clauses for on-demand reading. If parsing yields only an excerpt or no indexed action for a condition, check branch_status and the full clause.
 
+
+
+### Shared Week 6 as a second input
+
+Build the shared evidence packs with the Week 6 builder, then run the existing tree exporter command. The exporter automatically uses week6_tool/output/evidence_packs.jsonl when present. It falls back to candidate_evidence_summary.csv for clause leads. Use the week6 option to specify either input explicitly. The tree snapshot remains the source of declaration paths and source text.
+
+The version 4 JSON records input coverage under shared_week6. Verified new passages appear under shared_week6_passages, and ambiguous same-name occurrences appear under shared_week6_leads. Evidence already recovered by the tree is annotated with retrieved_by and a source ID when shared Week 6 corroborates the same occurrence. A same-numbered clause in another specification fails the source lookup. Verified internal citations from the shared JSONL can appear with the other references. Incoming and external references are counted and do not assert a field-level relationship.
+
+For Event A1 hysteresis, open clause 5.5.4.2 under Field-specific procedures. The numbered instructions, both inequalities, and variable definitions appear together. Event A2 has its own cited rule even though shared Week 6 reports many of the same lexical matches for both fields.
+
+
+
+### Source fidelity and declaration repair
+
+To rebuild from the supplied specification, run these from the project root:
+
+```powershell
+python parser_test/rebuild_38331_snapshot.py
+python week5_tool/lookup.py build
+python week6_tool/build_evidence_packs.py
+python week6_tool_local/evidence.py build
+python tree_tool/build_tree.py
+python tree_tool/export_evidence.py --all --output tree_tool/output/field_evidence.jsonl --viewer tree_tool/output/field_evidence.html
+```
+
+For a staged rebuild, use the parser's out option, the Week 5 clauses and out options, the shared Week 6 db and out options, the local Week 6 lookup and out options, the tree database and output options, and the exporter tree and week6 options. Use one staged clause snapshot throughout. The exporter checks the shared Week 6 fingerprint against the tree. The local builder uses the checked-in TS 24.501 parsed snapshot by default and accepts a Word override.
+
+The version 5 packet includes the inventory field path, resolved ASN.1 path, and declaration match status. Related descriptions cite the other declaration and its description table. A same-name description is context for another declaration. It carries no field-specific claim about the selected field. Equations from native Word math are retained in the clause text. Four embedded-object expressions are keyed to the verified Word file hash and their PDF page.
+

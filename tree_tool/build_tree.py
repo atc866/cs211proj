@@ -9,7 +9,7 @@ from linked_search import build_graph
 
 
 ROOT = Path(__file__).resolve().parent
-DATABASE = ROOT.parent / "week6_tool" / "output" / "evidence.sqlite"
+DATABASE = ROOT.parent / "week6_tool_local" / "output" / "evidence.sqlite"
 UNRESOLVED = "Unresolved declaration"
 GROUPS = (
     "Field description and declaration",
@@ -62,6 +62,7 @@ def build(db):
             "title": source["clause_title"],
             "text": source["text"],
             "status": source.get("status"),
+            "source_blocks": source.get("source_blocks", []),
         }
     passages = {
         passage_id: [clause_id, start, end, json.loads(flags)]
@@ -81,6 +82,10 @@ def build(db):
         source = json.loads(raw)
         candidates[key] = {
             "structure": source["structure"], "path": source["field_path"],
+            "inventory_field_path": source.get("inventory_field_path", source["field_path"]),
+            "resolved_field_path": source.get("resolved_field_path"),
+            "declaration_match": source.get("declaration_match"),
+            "unresolved_declaration_reason": source.get("unresolved_declaration_reason"),
             "datatype": source["datatype"], "issues": json.loads(issues),
             "coverage": json.loads(coverage), "evidence": [], "references": [],
         }
@@ -138,6 +143,7 @@ def build(db):
         "tree": tree, "candidates": candidates, "clauses": clauses,
         "passages": passages, "annotations": annotations, "reference_targets": targets,
         "graph": build_graph(clauses, candidates, passages, annotations),
+        "clause_sha256": report.get("clause_sha256"),
     }
 
 

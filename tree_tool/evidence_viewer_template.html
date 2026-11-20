@@ -186,6 +186,9 @@ function showWhy(packet, item, parent) {
   const explanation = element("p", "Why this is here", "field-detail");
   explanation.style.fontWeight = "650";
   parent.append(explanation, element("p", item.why_included, "muted"));
+  if (item.retrieved_by?.includes("shared_week6")) {
+    parent.append(element("span", "Found by shared Week 6", "badge"));
+  }
   showPath(packet, item.path, parent, "Cited path from the selected field");
   for (const path of item.alternative_paths || []) {
     showPath(packet, path, parent, "Alternative cited path");
@@ -229,9 +232,9 @@ function showProcedureBranches(packet, parent, branches, scope) {
     const matched = packet.sources[branch.matched_step];
     const specific = [...branch.steps].reverse().find(step => step.role === "condition");
     const condition = isDirect && specific ? packet.sources[specific.source] : matched;
-    const title = isDirect ? condition.text.replace(/^\s*\d+>\s*/, "").split("\n")[0] :
+    const title = branch.display_title || (isDirect ? condition.text.replace(/^\s*\d+>\s*/, "").split("\n")[0] :
       branch.matched_subject + " · Clause " + matched.clause + " · line " + matched.start_line +
-      (branch.citing_line ? " → " + packet.sources[branch.steps.at(-1).source].end_line : "");
+      (branch.citing_line ? " → " + packet.sources[branch.steps.at(-1).source].end_line : ""));
     const section = disclosure(title, parent);
     section.className = "card procedure-branch";
     section.open = isDirect && index === 0;
@@ -245,6 +248,9 @@ function showProcedureBranches(packet, parent, branches, scope) {
     const relationship = descriptions[branch.scope] || "Matched subject";
     section.append(element("p", relationship + " · " + branch.matched_subject, "field-detail"));
     showWhy(packet, branch, section);
+    if (branch.unrecovered_equations?.length) {
+      section.append(element("p", "Equation text unavailable: " + branch.unrecovered_equations.join(", "), "muted"));
+    }
     if (branch.scope === "linked_field" || branch.scope === "enclosing_structure") {
       section.append(element("p", "This passage explains the linked field or structure. Its presence here does not establish a rule for the selected field.", "muted"));
     }
@@ -299,7 +305,7 @@ function showGaps(packet) {
   const gaps = packet.gaps;
   const unconnected = Object.entries(gaps.unconnected_by_role || {});
   const messages = [
-    [gaps.unresolved_declaration, "The field declaration could not be resolved."],
+    [gaps.unresolved_declaration, gaps.unresolved_declaration_reason || "The field declaration could not be resolved."],
     [gaps.no_direct_description_found, "No direct field description was found."],
     [gaps.no_enclosing_purpose_found, "No purpose statement was found for an enclosing structure."],
     [gaps.depth_limit_reached, "More links exist beyond the selected search depth."],
@@ -364,7 +370,25 @@ function render(packet) {
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }), status);
   article.append(toolbar);
+  if (packet.resolved_field_path && packet.inventory_field_path !== packet.resolved_field_path) {
+    article.append(element("p", "Inventory path: " + packet.inventory_field_path, "muted"));
+    article.append(element("p", "Verified declaration path: " + packet.resolved_field_path, "field-detail"));
+  }
+  if (packet.related_descriptions?.length) {
+    const related = disclosure("Related descriptions (" + packet.related_descriptions.length + ")", article);
+    for (const description of packet.related_descriptions) {
+      const row = disclosure(description.subject, related);
+      if (description.table_owner) row.append(element("p", description.table_owner + " field descriptions", "muted"));
+      showWhy(packet, description, row);
+      citation(packet, description.source, row);
+    }
+  }
 
+  if (packet.shared_week6.status === "matched") {
+    const count = packet.shared_week6.usage_clauses;
+    article.append(element("p", "Shared Week 6 checked " + count + " clause lead" + (count === 1 ? "" : "s") +
+      " for this field.", "muted"));
+  }
   article.append(element("h3", "Field-specific procedures"));
   if (packet.procedure_branches.length) {
     showProcedureBranches(packet, article, packet.procedure_branches, "field");
@@ -373,6 +397,8 @@ function render(packet) {
   }
   for (const [title, branches] of [["Related procedures", packet.related_procedures],
                                    ["Followed citations", packet.followed_citations],
+                                   ["Verified shared Week 6 passages", packet.shared_week6_passages],
+                                   ["Unverified shared Week 6 name matches", packet.shared_week6_leads],
                                    ["Possible procedure matches", packet.possible_procedures]]) {
     if (!branches.length) continue;
     const group = disclosure(title + " (" + branches.length + ")", article);

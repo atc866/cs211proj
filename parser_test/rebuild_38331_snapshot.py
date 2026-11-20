@@ -19,6 +19,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DOCX = ROOT / "ts_138331v190300p.docx"
 DEFAULT_OUT = ROOT / "parser_test" / "38331-j30.jsonl"
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+M = "{http://schemas.openxmlformats.org/officeDocument/2006/math}"
+INEQUALITY = re.compile(r"^Inequality ([A-Z][A-Z0-9]*-\d+)\b")
+DESCRIPTION_TABLE = re.compile(r"^([\w-]+(?:\s*,\s*[\w-]+)*) field descriptions?\s*$", re.I)
+BODY_HEADINGS = re.compile(r"^(5\.8\.9\.1(?:a\.[12]\.[12]|b\.[12]\.2))\s+(Sidelink .+)$")
+VERIFIED_EQUATIONS = Path(__file__).with_name("38331_verified_equations.json")
 NUMBERED_HEADING = re.compile(r"^(\d+[a-z]?(?:\.\d+[a-z]?)*)\s*(.*)$", re.I)
 ANNEX_HEADING = re.compile(r"^Annex\s+([A-Z])\s*(?:\((?:informative|normative)\)\s*)?:?\s*(.*)$", re.I)
 
@@ -29,26 +34,60 @@ def sort_key(num):
         out.append((0,int(m.group(1)),m.group(2).lower()) if m else (1,0,part))
     return out
 
-def paragraph_text(node):
-    pieces=[]
-    for child in node.iter():
-        if child.tag == W+"t": pieces.append(child.text or "")
-        elif child.tag == W+"tab": pieces.append("\t")
-        elif child.tag in {W+"br",W+"cr"}: pieces.append("\n")
-    return "".join(pieces).strip()
+def node_text(node):
+    if node.tag in {W+"t", M+"t"}:
+        return node.text or ""
+    if node.tag == W+"tab":
+        return "\t"
+    if node.tag in {W+"br", W+"cr"}:
+        return "\n"
+    if node.tag in {M+"sSub", M+"sSup", M+"sSubSup"}:
+        base = node.find(M+"e")
+        sub = node.find(M+"sub")
+        sup = node.find(M+"sup")
+        return (node_text(base) if base is not None else "") + (
+            "_{" + node_text(sub) + "}" if sub is not None else "") + (
+            "^{" + node_text(sup) + "}" if sup is not None else "")
+    if node.tag == M+"f":
+        numerator, denominator = node.find(M+"num"), node.find(M+"den")
+        if numerator is not None and denominator is not None:
+            return "(" + node_text(numerator) + ")/(" + node_text(denominator) + ")"
+    return "".join(node_text(child) for child in node)
 
-def table_text(node):
-    rows=[]
+
+def paragraph_text(node):
+    return node_text(node).strip()
+
+
+def append_table(node, lines, blocks):
+    owner = None
+    heading_line = None
     for row in node.findall("./"+W+"tr"):
-        cells=[]
-        for cell in row.findall("./"+W+"tc"):
-            paras=[paragraph_text(p) for p in cell.findall(".//"+W+"p")]
-            cells.append(" ".join(x for x in paras if x))
-        rows.append(" | ".join(cells))
-    return "\n".join(x for x in rows if x)
+        cells = [[text for p in cell.findall(".//"+W+"p") if (text := paragraph_text(p))]
+                 for cell in row.findall("./"+W+"tc")]
+        paragraphs = [text for cell in cells for text in cell]
+        if not paragraphs:
+            continue
+        heading = DESCRIPTION_TABLE.fullmatch(paragraphs[0])
+        if heading:
+            owner = heading[1]
+            heading_line = len(lines) + 1
+        start = len(lines) + 1
+        append_lines(lines, "\n".join(paragraphs) if owner else
+                     " | ".join(" ".join(cell) for cell in cells))
+        blocks.append({"kind": "table_row", "start_line": start, "end_line": len(lines),
+                       "owner": owner, "heading_line": heading_line,
+                       "label": paragraphs[0] if owner and not heading and len(paragraphs) > 1 else None})
+
+
+def append_lines(lines, text):
+    lines.extend(re.sub(r"[ \t]+", " ", line).strip()
+                 for line in text.splitlines() if line.strip())
 
 def heading_info(text, style):
-    if not re.fullmatch(r"(?:Heading\s*|H)\d+",style or "",re.I): return None
+    if not re.fullmatch(r"(?:Heading\s*|H)\d+",style or "",re.I):
+        body_heading = BODY_HEADINGS.fullmatch(text.strip())
+        return body_heading.groups() if body_heading else None
     m=NUMBERED_HEADING.match(text.strip())
     if m: return m.group(1),m.group(2).strip()
     m=ANNEX_HEADING.match(text.strip())
@@ -58,16 +97,41 @@ def heading_info(text, style):
 def parse_docx(path):
     with ZipFile(path) as z: root=ET.fromstring(z.read("word/document.xml"))
     body=root.find(".//"+W+"body")
-    records=[]; current=None; body_buf=[]; seen=False
+    verified = json.loads(VERIFIED_EQUATIONS.read_text(encoding="utf-8-sig"))
+    overrides = verified["equations"] if hashlib.sha256(path.read_bytes()).hexdigest() == verified["docx_sha256"] else {}
+    records = []
+    current = None
+    lines = []
+    blocks = []
+    pending = None
+
+    def finish_inequality():
+        nonlocal pending
+        if not pending:
+            return
+        label, heading_line = pending
+        equation = overrides.get(current["clause_num"], {}).get(label)
+        if equation:
+            append_lines(lines, equation["expression"])
+            blocks.append({"kind": "equation", "label": label, "start_line": len(lines),
+                           "end_line": len(lines), "pdf_page": equation["pdf_page"]})
+        else:
+            blocks.append({"kind": "unrecovered_equation", "label": label,
+                           "start_line": heading_line, "end_line": heading_line})
+        pending = None
+
     def flush():
-        nonlocal current,body_buf
+        nonlocal current, lines, blocks
         if current is not None:
-            text="\n".join(re.sub(r"[ \t]+"," ",x).strip() for x in body_buf if x.strip())
-            current["text"]=text
-            current["body_chars"]=len(text)
-            current["content_hash"]=hashlib.sha256(text.encode()).hexdigest()[:16]
+            finish_inequality()
+            text = "\n".join(lines)
+            current.update(text=text, body_chars=len(text),
+                           content_hash=hashlib.sha256(text.encode()).hexdigest()[:16],
+                           source_blocks=blocks)
             records.append(current)
-        current=None;body_buf=[]
+        current = None
+        lines = []
+        blocks = []
     for node in list(body):
         if node.tag==W+"p":
             text=paragraph_text(node)
@@ -76,15 +140,29 @@ def parse_docx(path):
             style_name=style.get(W+"val","") if style is not None else ""
             parsed=heading_info(text,style_name)
             if parsed:
-                flush();seen=True
+                flush()
                 number,title=parsed
-                level=int(re.search(r"\d+",style_name).group())
+                level_match = re.search(r"\d+", style_name)
+                level = int(level_match.group()) if level_match else number.count(".") + 1
                 current={"clause_num":number,"clause_title":title,"level":level,
                          "status":"void" if re.match(r"(?i)^\s*\(?void\)?\s*$",title) else "active"}
                 continue
-            if current is not None and (seen or text): body_buf.append(text)
+            if current is not None:
+                if pending and re.search(r"[<>=≤≥]", text) and not INEQUALITY.match(text):
+                    label, _ = pending
+                    append_lines(lines, text)
+                    blocks.append({"kind": "equation", "label": label,
+                                   "start_line": len(lines), "end_line": len(lines)})
+                    pending = None
+                    continue
+                finish_inequality()
+                append_lines(lines, text)
+                heading = INEQUALITY.match(text)
+                if heading:
+                    pending = (heading[1], len(lines))
         elif node.tag==W+"tbl" and current is not None:
-            body_buf.append(table_text(node))
+            finish_inequality()
+            append_table(node, lines, blocks)
     flush()
     counts=Counter(r["clause_num"] for r in records);occ=Counter();numbers=set(counts);children=defaultdict(set)
     for r in records:

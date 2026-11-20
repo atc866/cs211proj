@@ -155,6 +155,7 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     con = sqlite3.connect(args.db)
     con.row_factory = sqlite3.Row
+    snapshot = json.loads(con.execute("SELECT record_json FROM metadata").fetchone()[0]).get("clause_sha256")
     clauses = {r["clause_num"]: {"clause_id": r["clause_id"], "text": r["text"]}
                for r in con.execute("SELECT clause_id,clause_num,text FROM clauses")}
     id_to_num = {v["clause_id"]: k for k,v in clauses.items()}
@@ -230,6 +231,8 @@ def main():
             pack = {
                 "candidate_id": cid, "structure": structure, "field": field,
                 "field_path": field_path, "datatype": source.get("datatype"),
+                "inventory_field_path": source.get("inventory_field_path", field_path),
+                "resolved_field_path": source.get("resolved_field_path"), "clause_sha256": snapshot,
                 "specification": "TS 38.331", "version": "19.3.0",
                 "definition_clause_nums": declarations,
                 "direct_usage_clause_nums": sorted(mention_map),
@@ -275,7 +278,7 @@ def main():
     report = {
         "specification": "TS 38.331", "version": "19.3.0",
         "source_database": display_path(args.db), "candidate_count": len(candidates),
-        "clause_count": len(clauses), "cross_spec_snapshot": display_path(args.nas_clauses) if nas_clauses else None,
+        "clause_count": len(clauses), "clause_sha256": snapshot, "cross_spec_snapshot": display_path(args.nas_clauses) if nas_clauses else None,
         "cross_spec_version": "19.8.0" if nas_clauses else None,
         "pack_file": display_path(packs_path), "summary_csv": display_path(summary_path),
         "reference_detection": {"internal": "Explicit clause/subclause numeric and alphanumeric references are resolved against exact TS 38.331 clause IDs. Missing local targets are recorded as unresolved snapshot targets, with the citation excerpt and nearest clause context.",
