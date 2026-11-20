@@ -12,6 +12,14 @@ clause containing that step in the field’s evidence packet. For example, the
 `3> apply the p-Max in sib1-RequestConfig for UL;` action. This is proposed
 for the next packet build.
 
+**Proposed handling of fields with insufficient evidence.** The v5 review
+marked 2,631 fields as “Field role needs stronger evidence.” After the parser
+fixes and proposed Section 5 full-clause change, rebuild the packets and
+reassess those fields. Send fields with sufficient evidence through LLM
+reclassification. For the rest, keep each field and its packet in the
+inventory, mark its status as “Insufficient evidence for field role,” and skip
+classification and manual review for this pass.
+
 ## What is complete
 
 - The Week 4 inventory covers 6,968 records: 899 original indexed candidates
