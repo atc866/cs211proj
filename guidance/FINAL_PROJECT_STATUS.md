@@ -5,6 +5,13 @@ this earlier status report are now included. See the [rebuild commands and
 v5 evidence review](../README.md#review-and-rebuild-v5) for the current handoff.
 
 
+**Andrew’s proposed change for Section 5.** When a field matches a numbered
+procedure step in TS 38.331 Section 5, include the full text of the specific
+clause containing that step in the field’s evidence packet. For example, the
+`p-Max-r19` packet would include the `1>` and `2>` conditions that govern the
+`3> apply the p-Max in sib1-RequestConfig for UL;` action. This is proposed
+for the next packet build.
+
 ## What is complete
 
 - The Week 4 inventory covers 6,968 records: 899 original indexed candidates
