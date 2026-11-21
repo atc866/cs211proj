@@ -49,7 +49,9 @@ def read_evidence(path):
             if not candidate_id:
                 raise ValueError(f"{path}:{line_number}: missing candidate_id")
             if candidate_id in records:
-                raise ValueError(f"{path}:{line_number}: duplicate candidate ID {candidate_id}")
+                raise ValueError(
+                    f"{path}:{line_number}: duplicate candidate ID {candidate_id}"
+                )
             records[candidate_id] = record
     return records
 
@@ -66,16 +68,22 @@ def read_v5_review_statuses(path):
 
     content = gzip.decompress(base64.b64decode(match.group(1))).decode("utf-8")
     statuses = {}
+
     for line_number, line in enumerate(content.splitlines(), start=1):
         if not line.strip():
             continue
         record = json.loads(line)
         candidate_id = record.get("candidate_id")
         if not candidate_id:
-            raise ValueError(f"{path}: embedded record {line_number} has no candidate_id")
+            raise ValueError(
+                f"{path}: embedded record {line_number} has no candidate_id"
+            )
         if candidate_id in statuses:
-            raise ValueError(f"{path}: duplicate embedded candidate ID {candidate_id}")
+            raise ValueError(
+                f"{path}: duplicate embedded candidate ID {candidate_id}"
+            )
         statuses[candidate_id] = record.get("status", "")
+
     return statuses
 
 
@@ -188,12 +196,6 @@ def main():
             "field_path": classification.get("field_path", ""),
             "datatype": classification.get("datatype", ""),
             "scope_status": classification.get("scope_status", ""),
-            "v5_review_status": v5_statuses[candidate_id],
-            "primary_category": classification.get("primary_category", ""),
-            "classification_confidence": classification.get("confidence", ""),
-            "classification_basis": classification.get("classification_basis", ""),
-            "operational_cues": classification.get("operational_cues", ""),
-            "functional_cues": classification.get("functional_cues", ""),
             "purpose_evidence": classification.get("purpose_evidence", ""),
             "value_domain": classification.get("value_domain", ""),
             "declaration_match": packet.get("declaration_match", ""),
