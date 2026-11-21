@@ -39,7 +39,7 @@ text. The no-match status means the bounded corpus did not yield a procedure
 hit; it is not evidence that the parameter has no procedure.
 
 The build generated 25,253 Functional comparisons, 615 Operational
-comparisons, 4,516 cross-track checks, and 7,106 weakness-screening rows.
+comparisons, 4,516 cross-track checks, and 6,931 weakness-screening rows.
 These intentionally include broad candidate pairs and are not confirmed
 defects. Narrow them by comparison-group membership, clauses, and source
 context before reporting a concrete problem.
@@ -54,7 +54,7 @@ reproducibility, not expert semantic validation.
 Week 8 dispositions for every screening row and detailed evidence chains are
 in `week8_tool/output/` after running `python3 week8_tool/review_findings.py`.
 The latest report has 1 confirmed finding, 3,029 rejected screening leads, and
-4,076 unresolved leads.
+3,901 unresolved leads.
 
 ## Interpretation limits
 

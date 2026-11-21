@@ -13,13 +13,13 @@
 
 ## Current dispositions
 
-The latest build contained 7,106 screening rows:
+The latest build contained 6,931 screening rows:
 
 | Disposition | Count | Basis |
 |---|---:|---|
 | Confirmed | 1 | eRedCap barring rules checked against clauses 6.2.2 and 5.2.2.4.2 |
 | Rejected | 3,029 | 48 reused-name leads, 200 distinct-path similarity leads, and 2,781 cross-container domain-difference leads did not establish a weakness under the project definitions |
-| Unresolved | 4,076 | 3,967 functional/operational co-use leads and 109 ordering/exception leads need a specific applicability and semantic comparison |
+| Unresolved | 3,901 | 3,792 functional/operational co-use leads and 109 ordering/exception leads need a specific applicability and semantic comparison |
 
 Each table row records the affected parameters, candidate scenario or the
 reason a scenario is not established, source clauses/passages, reasoning,
@@ -54,6 +54,6 @@ counts by status and finding type.
 - Two detected internal citations (`5.3.5.16.1.3` and `5.8.9.1a.3.1`) have no
   target heading in the supplied source snapshot. Their nearest parents and
   source excerpts are recorded in the Week 6 resolver output.
-- The 4,076 unresolved leads remain in the table with evidence chains and
+- The 3,901 unresolved leads remain in the table with evidence chains and
   hypothetical consequences. The current data does not support marking them
   confirmed.

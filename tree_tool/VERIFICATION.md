@@ -25,16 +25,12 @@ To regenerate `tree.json` and `tree.html`, run `python tree_tool/build_tree.py` 
 
 The generated graph contains all 6,968 candidate IDs, 68 with unresolved declarations, and 17,860 source nodes with 22,778 relationship records. The data checks verified target IDs and source ranges and matched the HTML’s embedded data to the JSON. The four existing Week 6 evidence tests passed.
 
-**Rebuild status checked 2026-11-19:** the checked-in graph and viewers are
-available, but the commands above cannot currently regenerate them from this
-checkout. `build_tree.py`, `linked_search.py`, and the evidence exporter import
-`source_index`, which is not present in the repository. In addition,
-`build_tree.py` expects `week6_tool/output/evidence.sqlite`; the Week 6 README
-documents `build_evidence_packs.py`, which creates JSONL/CSV/report outputs
-but not that SQLite database. Restore the missing module and add a documented
-database preparation step before treating the tree build as reproducible.
-The browser and data checks recorded above describe the checked-in artifacts;
-they do not remove this rebuild gap.
+**Rebuild status checked 2026-11-21:** the source index and database builder
+are now included under `week6_tool_local/`. Use the ordered rebuild commands
+in the root README; `week6_tool_local/evidence.py build` creates the SQLite
+input consumed by `tree_tool/build_tree.py`. The graph and viewer checks above
+describe the checked-in artifacts; rerun them after rebuilding if the source
+snapshot or retrieval code changes.
 
 An automated Chrome run with networking disabled verified selection, same-level and linked evidence, citation routes, enclosing conditions, restarting from a linked field, ambiguity, repeated names, depth controls, and stopping expansion when a node repeats on the current branch.
 

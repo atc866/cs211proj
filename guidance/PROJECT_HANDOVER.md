@@ -25,7 +25,7 @@
   comparison outputs.
 - Week 8 assigns a disposition and evidence-chain record to every Week 7
   screening lead. The current review has 1 confirmed example, 3,029 rejected
-  leads that did not meet the project definitions, and 4,076 unresolved
+  leads that did not meet the project definitions, and 3,901 unresolved
   co-use leads requiring a specific semantic/applicability chain.
 - Automated labels and screening rows are reproducible leads, not
   expert-validated ground truth. The broad comparison outputs are meant to be

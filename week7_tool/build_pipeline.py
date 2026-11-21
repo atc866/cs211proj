@@ -290,24 +290,108 @@ def write_csv(path, fieldnames, rows):
         w = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore", lineterminator="\n")
         w.writeheader(); w.writerows(rows)
 
-def quote_window(text, start, end, before=360, after=760):
-    """Keep the closest enclosing numbered procedure step and exact source text."""
-    lo=max(0,start-before); hi=min(len(text),end+after)
-    prefix=text[max(0,start-1800):start]
-    marks=list(re.finditer(r"(?:^|\s)(\d+)>",prefix))
-    if marks:
-        level=int(marks[-1].group(1))
-        lower=[m for m in marks if int(m.group(1))<level]
-        marker=lower[-1] if lower else marks[-1]
-        lo=max(0,start-1800)+marker.start()
-    suffix=text[end:min(len(text),end+2200)]
-    next_marks=list(re.finditer(r"(?:^|\s)(\d+)>",suffix))
-    if next_marks:
-        level_match=re.search(r"(?:^|\s)(\d+)>",text[lo:start])
-        level=int(level_match.group(1)) if level_match else 1
-        closer=next((m for m in next_marks if int(m.group(1))<=level),None)
-        if closer: hi=min(hi,end+closer.end())
-    return text[lo:hi].strip()
+PROCEDURE_STEP = re.compile(r"(?m)^(\d+)>\s*")
+BRANCH_CONDITION = re.compile(r"^(?:if\b|when\b|unless\b|upon\b|in case\b|otherwise\b|else\b)", re.I)
+ELSE_BRANCH = re.compile(r"^(?:otherwise\b|else\b)", re.I)
+JOINED_GUARD = re.compile(r"(?:[,;]\s*)?(?:or|and)\s*$", re.I)
+
+
+def procedure_step_index(text):
+    """Index numbered steps and their indentation parents in one clause."""
+    matches = list(PROCEDURE_STEP.finditer(text))
+    steps = []
+    stack = []
+    children = defaultdict(list)
+    for index, match in enumerate(matches):
+        level = int(match[1])
+        while stack and steps[stack[-1]]["level"] >= level:
+            steps[stack.pop()]["end"] = match.start()
+        parent = stack[-1] if stack and steps[stack[-1]]["level"] == level - 1 else None
+        if parent is None and level > 1:
+            for open_step in stack:
+                steps[open_step]["end"] = match.start()
+            stack.clear()
+        line_end = text.find("\n", match.end())
+        if line_end < 0:
+            line_end = len(text)
+        body = text[match.end():line_end].strip()
+        steps.append({"start": match.start(), "end": len(text), "level": level,
+                      "parent": parent, "body": body,
+                      "condition": bool(BRANCH_CONDITION.match(body))})
+        if parent is not None:
+            children[parent].append(len(steps) - 1)
+        stack.append(len(steps) - 1)
+    return steps, children
+
+
+def alternative_guard(previous, current):
+    if not previous["condition"] or not current["condition"]:
+        return False
+    return bool(ELSE_BRANCH.match(current["body"]) or JOINED_GUARD.search(previous["body"]))
+
+
+def quote_window(text, start, end, steps=None, children=None, before=360, after=760):
+    """Return a complete enclosing condition chain, including its else actions.
+
+    The old character window could end immediately after a numbered marker
+    (for example ``1>``), dropping the following ``else:`` text and its actions.
+    Procedure evidence is now expanded to the full indentation block for the
+    enclosing guard and all directly chained else/else-if alternatives.
+    """
+    if steps:
+        index = next((i for i in range(len(steps) - 1, -1, -1)
+                      if steps[i]["start"] <= start < steps[i]["end"]), None)
+        if index is not None:
+            path = []
+            current = index
+            while current is not None:
+                path.append(current)
+                current = steps[current]["parent"]
+            path.reverse()
+            guards = [i for i in path if steps[i]["condition"]]
+            root = guards[0] if guards else index
+            parent = steps[root]["parent"]
+            siblings = children.get(parent, []) if parent is not None else [
+                i for i, step in enumerate(steps) if step["parent"] is None]
+            position = siblings.index(root)
+            first = position
+            while first > 0 and alternative_guard(steps[siblings[first - 1]], steps[siblings[first]]):
+                first -= 1
+            last = first
+            while last + 1 < len(siblings) and alternative_guard(
+                    steps[siblings[last]], steps[siblings[last + 1]]):
+                last += 1
+            lo = steps[siblings[first]]["start"]
+            hi = steps[siblings[last]]["end"]
+            # Some source clauses encode a branch with a numbered continuation
+            # marker at the boundary (for example ``3> else:\n4>``). Include
+            # that continuation's complete indexed block so excerpts never
+            # present a numbered marker without its instruction.
+            while True:
+                excerpt = text[lo:hi]
+                marker = re.search(r"(?m)^[ \t]*(\d+)>[ \t]*$", excerpt.rstrip())
+                if not marker:
+                    break
+                absolute_line_start = lo + marker.start(1)
+                next_step = next((step for step in steps
+                                  if step["start"] == absolute_line_start), None)
+                if next_step is None or next_step["end"] <= hi:
+                    break
+                hi = next_step["end"]
+            excerpt = text[lo:hi].strip()
+            if re.search(r"(?m)^[ \t]*\d+>[ \t]*$", excerpt):
+                # The source parser can contain unusual nested numbering that
+                # makes a local block boundary ambiguous. Preserve the entire
+                # source clause in that case rather than publish a dangling
+                # step marker or a truncated if/else branch.
+                return text.strip()
+            return excerpt
+
+    # Non-numbered text still gets a bounded exact-source excerpt.
+    lo = max(0, start - before)
+    hi = min(len(text), end + after)
+    excerpt = text[lo:hi].strip()
+    return text.strip() if re.search(r"(?m)^[ \t]*\d+>[ \t]*$", excerpt) else excerpt
 
 def stable_id(prefix, value):
     return prefix.upper()+"-"+hashlib.sha1(value.encode("utf-8")).hexdigest()[:12]
@@ -341,6 +425,11 @@ def main():
     if args.indexed_only:
         candidates = [c for c in candidates if c.get("indexed_candidate")]
     clauses = load_clauses(args.lookup)
+    procedure_steps = {
+        num: procedure_step_index(clause["text"])
+        for num, clause in clauses.items()
+        if str(num).startswith(("5.", "11."))
+    }
 
     # Candidate name aliases and type/path labels are indexed once, then every
     # clause is scanned once with Aho-Corasick rather than per-candidate scans.
@@ -439,7 +528,9 @@ def main():
                         rank += 1.5; break
                 for start,end in spans[:3]:
                     lo=max(0,start-300); hi=min(len(text),end+500)
-                    snippet=text[lo:hi].strip()
+                    indexed_steps=procedure_steps.get(num)
+                    snippet=(quote_window(text,start,end,steps=indexed_steps[0],children=indexed_steps[1])
+                             if indexed_steps else text[lo:hi].strip())
                     evidence_by_candidate[cid].append({"clause": num, "clause_title": clauses[num]["title"],
                         "kind": kind, "matched_term": term, "match_start": start,
                         "score": round(rank,2), "quote": snippet})
@@ -467,14 +558,20 @@ def main():
             if any(x["clause"]==pnum and x["matched_term"]==term for x in evidence_by_candidate[cid]): continue
             ptext=clauses[pnum]["text"]
             start,end=spans[0]
+            indexed_steps=procedure_steps.get(pnum)
             evidence_by_candidate[cid].append({"clause":pnum,"clause_title":clauses[pnum]["title"],"kind":"parent_branch_context",
-                "matched_term":term,"match_start":start,"score":score,"quote":ptext[max(0,start-350):min(len(ptext),end+500)].strip()})
+                "matched_term":term,"match_start":start,"score":score,
+                "quote":quote_window(ptext,start,end,steps=indexed_steps[0],children=indexed_steps[1]) if indexed_steps
+                        else ptext[max(0,start-350):min(len(ptext),end+500)].strip()})
             added+=1
         if num in clauses and not any(x["clause"]==num and x["kind"] in ("definition_or_direct_usage","direct_field_usage") for x in evidence_by_candidate[cid]):
             text=clauses[num]["text"]; term=c.get("structure") or c.get("field", ""); pos=text.find(term) if term else -1
             if pos>=0:
+                indexed_steps=procedure_steps.get(num)
                 evidence_by_candidate[cid].append({"clause":num,"clause_title":clauses[num]["title"],"kind":"declared_definition_clause",
-                    "matched_term":term,"match_start":pos,"score":7,"quote":text[max(0,pos-250):pos+700].strip()})
+                    "matched_term":term,"match_start":pos,"score":7,
+                    "quote":quote_window(text,pos,pos+len(term),steps=indexed_steps[0],children=indexed_steps[1]) if indexed_steps
+                            else text[max(0,pos-250):pos+700].strip()})
     evidence_path = args.out / "evidence_packs.jsonl"
     topk_map = {}
     with evidence_path.open("w", encoding="utf-8") as f:
@@ -518,7 +615,8 @@ def main():
                 for cid in term_to_candidates[term]:
                     clause_direct_ids.add(cid)
                     for start,end in spans[:3]:
-                        quote=quote_window(text,start,end)
+                        indexed_steps=procedure_steps.get(num)
+                        quote=quote_window(text,start,end,steps=indexed_steps[0],children=indexed_steps[1]) if indexed_steps else quote_window(text,start,end)
                         item={"clause":num,"clause_title":clause["title"],"context_type":"direct_field_use",
                               "matched_term":term,"quote":quote}
                         if not any(x["matched_term"]==term and x["quote"]==quote for x in direct_proc[cid][num]):
@@ -541,8 +639,11 @@ def main():
         parents=[]
         for num,(score,term,start,end,depth) in sorted(parent_proc[cid].items(),key=lambda x:(-x[1][0],x[0])):
             text=clauses[num]["text"]
+            indexed_steps=procedure_steps.get(num)
             parents.append({"clause":num,"clause_title":clauses[num]["title"],"context_type":"inherited_parent_procedure",
-                "matched_term":term,"path_depth":depth,"quote":quote_window(text,start,end)})
+                "matched_term":term,"path_depth":depth,
+                "quote":quote_window(text,start,end,steps=indexed_steps[0],children=indexed_steps[1])
+                       if indexed_steps else quote_window(text,start,end)})
         status="direct_field_procedure_evidence" if direct else "inherited_container_procedure_evidence" if parents else "no_procedure_match_in_indexed_clause_text"
         parts=[]
         for x in direct:
@@ -656,10 +757,19 @@ def main():
                 bucket=(min(left[0],right[0])//800,left[2],right[2])
                 if bucket in seen_windows: continue
                 seen_windows.add(bucket)
-                lo=max(0,left[0]-280); hi=min(len(text),right[1]+280)
+                indexed_steps=procedure_steps.get(num)
+                if indexed_steps:
+                    contexts=[]
+                    for mention in (left,right):
+                        excerpt=quote_window(text,mention[0],mention[1],
+                                             steps=indexed_steps[0],children=indexed_steps[1])
+                        if excerpt not in contexts: contexts.append(excerpt)
+                    ctx="\n---\n".join(contexts)
+                else:
+                    lo=max(0,left[0]-280); hi=min(len(text),right[1]+280)
+                    ctx=text[lo:hi].strip()
                 between=text[left[1]:right[0]] if left[1] <= right[0] else text[right[1]:left[0]]
                 influence_terms=[m.group(0).lower() for m in INFLUENCE.finditer(between)]
-                ctx=text[lo:hi].strip()
                 for left_id in left[3]:
                     for right_id in right[3]:
                         if left_id==right_id: continue
@@ -927,6 +1037,7 @@ def main():
         "Co-use is detected from local textual co-occurrence and does not prove simultaneous applicability.",
         "Bare generic field aliases such as one, start, and time are excluded from procedure/co-use links to reduce accidental word matches; their exact versioned names remain searchable.",
         "TF-IDF is lexical sparse similarity, not semantic equivalence; redundancy rows are candidates only.",
+        "Numbered procedure excerpts include the complete enclosing condition block and directly chained else/else-if alternatives with their actions; non-numbered contexts use a bounded text excerpt.",
         "Procedure descriptions retain all direct 5.x/11.x excerpts and the best available inherited parent/container excerpt per clause; if no procedure context exists, that absence is stated and a definition fallback is given where available.",
         "The deck's known eRedCap conflict is emitted only when its candidate records are in scope; full-inventory mode includes the example when present."]}
     (args.out/"build_report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")

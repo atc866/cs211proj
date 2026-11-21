@@ -43,7 +43,7 @@
   "cross_track_checks": 4516,
   "interaction_pairs": 26214,
   "all_textual_co_use_pairs_before_screen": 77940,
-  "weakness_candidates": 7106,
+  "weakness_candidates": 6931,
   "potential_redundancy_pairs": 1963,
   "possible_name_ambiguity_pairs": 48,
   "automated_conflict_candidates": 0,
@@ -70,6 +70,7 @@
     "Co-use is detected from local textual co-occurrence and does not prove simultaneous applicability.",
     "Bare generic field aliases such as one, start, and time are excluded from procedure/co-use links to reduce accidental word matches; their exact versioned names remain searchable.",
     "TF-IDF is lexical sparse similarity, not semantic equivalence; redundancy rows are candidates only.",
+    "Numbered procedure excerpts include the complete enclosing condition block and directly chained else/else-if alternatives with their actions; non-numbered contexts use a bounded text excerpt.",
     "Procedure descriptions retain all direct 5.x/11.x excerpts and the best available inherited parent/container excerpt per clause; if no procedure context exists, that absence is stated and a definition fallback is given where available.",
     "The deck's known eRedCap conflict is emitted only when its candidate records are in scope; full-inventory mode includes the example when present."
   ]

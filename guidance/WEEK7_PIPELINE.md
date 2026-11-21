@@ -39,6 +39,12 @@ context excerpt as a fallback when available. `procedure_status` makes the
 evidence level explicit. These descriptions are bounded by the indexed
 TS 38.331 v19.3.0 clause text.
 
+For numbered procedure text, the excerpt keeps the full enclosing condition
+block and chained `else` / `else if` alternatives with their nested actions.
+This prevents a clipped excerpt from ending at a bare step marker such as
+`1>` or separating a condition from its alternative. Non-numbered context
+uses a bounded excerpt. The complete clause remains the source of truth.
+
 ## Comparison groups and analysis tracks
 
 Every record can belong to multiple reproducible groups: containing ASN.1 IE,
