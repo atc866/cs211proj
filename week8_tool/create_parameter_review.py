@@ -1,5 +1,8 @@
+import base64
 import csv
+import gzip
 import json
+import re
 from pathlib import Path
 
 csv.field_size_limit(100_000_000)
@@ -10,7 +13,10 @@ ROOT = SCRIPT_DIR.parent
 CLASSIFICATIONS = ROOT / "week7_tool" / "output" / "candidate_classifications.csv"
 PROCEDURES = ROOT / "week7_tool" / "output" / "procedure_descriptions.csv"
 EVIDENCE = ROOT / "tree_tool" / "output" / "field_evidence.jsonl"
+V5_REVIEW = ROOT / "guidance" / "CS211_V5_Evidence_Review.html"
 DESTINATION = SCRIPT_DIR / "output" / "parameter_review.csv"
+
+TARGET_V5_STATUS = "Direct support found"
 
 
 def require_files(*paths):
@@ -22,11 +28,14 @@ def require_files(*paths):
 
 
 def read_csv_by_id(path):
+    records = {}
     with path.open(encoding="utf-8-sig", newline="") as stream:
-        return {
-            row["candidate_id"]: row
-            for row in csv.DictReader(stream)
-        }
+        for row in csv.DictReader(stream):
+            candidate_id = row["candidate_id"]
+            if candidate_id in records:
+                raise ValueError(f"{path}: duplicate candidate ID {candidate_id}")
+            records[candidate_id] = row
+    return records
 
 
 def read_evidence(path):
@@ -39,8 +48,35 @@ def read_evidence(path):
             candidate_id = record.get("candidate_id")
             if not candidate_id:
                 raise ValueError(f"{path}:{line_number}: missing candidate_id")
+            if candidate_id in records:
+                raise ValueError(f"{path}:{line_number}: duplicate candidate ID {candidate_id}")
             records[candidate_id] = record
     return records
+
+
+def read_v5_review_statuses(path):
+    page = path.read_text(encoding="utf-8")
+    match = re.search(
+        r'<script type="application/octet-stream" id="data">(.*?)</script>',
+        page,
+        re.DOTALL,
+    )
+    if not match:
+        raise ValueError(f"Could not find embedded review data in {path}")
+
+    content = gzip.decompress(base64.b64decode(match.group(1))).decode("utf-8")
+    statuses = {}
+    for line_number, line in enumerate(content.splitlines(), start=1):
+        if not line.strip():
+            continue
+        record = json.loads(line)
+        candidate_id = record.get("candidate_id")
+        if not candidate_id:
+            raise ValueError(f"{path}: embedded record {line_number} has no candidate_id")
+        if candidate_id in statuses:
+            raise ValueError(f"{path}: duplicate embedded candidate ID {candidate_id}")
+        statuses[candidate_id] = record.get("status", "")
+    return statuses
 
 
 def source_sort_key(source_id):
@@ -97,25 +133,34 @@ def render_all_sources(packet):
     )
 
 
+def require_same_ids(reference_ids, name, records):
+    if set(records) != reference_ids:
+        missing = len(reference_ids - set(records))
+        extra = len(set(records) - reference_ids)
+        raise SystemExit(
+            f"{name} do not match classifications: "
+            f"{missing} missing, {extra} unexpected candidate IDs"
+        )
+
+
 def main():
-    require_files(CLASSIFICATIONS, PROCEDURES, EVIDENCE)
+    require_files(CLASSIFICATIONS, PROCEDURES, EVIDENCE, V5_REVIEW)
 
     classifications = read_csv_by_id(CLASSIFICATIONS)
     procedures = read_csv_by_id(PROCEDURES)
     evidence = read_evidence(EVIDENCE)
+    v5_statuses = read_v5_review_statuses(V5_REVIEW)
 
     candidate_ids = set(classifications)
-    for name, records in (
-        ("procedure descriptions", procedures),
-        ("field evidence packets", evidence),
-    ):
-        if set(records) != candidate_ids:
-            missing = len(candidate_ids - set(records))
-            extra = len(set(records) - candidate_ids)
-            raise SystemExit(
-                f"{name} do not match classifications: "
-                f"{missing} missing, {extra} unexpected candidate IDs"
-            )
+    require_same_ids(candidate_ids, "procedure descriptions", procedures)
+    require_same_ids(candidate_ids, "field evidence packets", evidence)
+    require_same_ids(candidate_ids, "V5 review records", v5_statuses)
+
+    selected_ids = {
+        candidate_id
+        for candidate_id, status in v5_statuses.items()
+        if status == TARGET_V5_STATUS
+    }
 
     field_description_roles = {
         "direct field description",
@@ -130,6 +175,9 @@ def main():
 
     rows = []
     for candidate_id, classification in classifications.items():
+        if candidate_id not in selected_ids:
+            continue
+
         packet = evidence[candidate_id]
         procedure = procedures[candidate_id]
 
@@ -140,6 +188,7 @@ def main():
             "field_path": classification.get("field_path", ""),
             "datatype": classification.get("datatype", ""),
             "scope_status": classification.get("scope_status", ""),
+            "v5_review_status": v5_statuses[candidate_id],
             "primary_category": classification.get("primary_category", ""),
             "classification_confidence": classification.get("confidence", ""),
             "classification_basis": classification.get("classification_basis", ""),
@@ -176,7 +225,10 @@ def main():
         writer.writeheader()
         writer.writerows(rows)
 
-    print(f"Wrote {len(rows):,} parameter rows to {DESTINATION}")
+    print(
+        f"Wrote {len(rows):,} parameters with V5 status "
+        f"{TARGET_V5_STATUS!r} to {DESTINATION}"
+    )
 
 
 if __name__ == "__main__":
