@@ -1,0 +1,30 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-694bc1340fe60e4a,AttemptedBWP-Info-r18,subcarrierSpacing-r18,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,shared_field_name,subcarrierSpacing
+W4-34cdc88d90b7e1a2,BWP,subcarrierSpacing,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,shared_field_name,subcarrierSpacing
+W4-31f973429261205d,CSI-RS-ResourceConfigMobility,subcarrierSpacing,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,shared_field_name,subcarrierSpacing
+W4-ca50c6bfea695713,MBSInterestIndication-r17-IEs,mbs-Priority-r17,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,MBSInterestIndication
+W4-f6204b562eafd0a4,MBSInterestIndication-v1800,mbs-NonServingInfoList-r18,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,MBSInterestIndication
+W4-9d93e05d6750a139,MCCH-Config-r17,mcch-ModificationPeriod-r17,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,SIB20
+W4-9d93e05d6750a139,MCCH-Config-r17,mcch-ModificationPeriod-r17,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,container,SIB20
+W4-5a162b11db75dc8a,MCCH-Config-r17,mcch-RepetitionPeriodAndOffset-r17,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,SIB20
+W4-5a162b11db75dc8a,MCCH-Config-r17,mcch-RepetitionPeriodAndOffset-r17,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,container,SIB20
+W4-7f70024f09a850ae,MCCH-Config-r17,mcch-WindowDuration-r17,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,SIB20
+W4-7f70024f09a850ae,MCCH-Config-r17,mcch-WindowDuration-r17,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,container,SIB20
+W4-055ea0053e1ad587,MCCH-Config-r17,mcch-WindowStartSlot-r17,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,SIB20
+W4-055ea0053e1ad587,MCCH-Config-r17,mcch-WindowStartSlot-r17,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,container,SIB20
+W4-4170cf34ad78aeb5,NonServingInfo-r18,subcarrierSpacing-r18,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,shared_field_name,subcarrierSpacing
+W4-92e2bde385b95f41,NZP-CSI-RS-Resource,subcarrierSpacing-r18,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,shared_field_name,subcarrierSpacing
+W4-c9b511fe32472fff,RA-InformationCommon-r16,subcarrierSpacing-r16,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,shared_field_name,subcarrierSpacing
+W4-06fb6de2393e670b,SCS-SpecificCarrier,subcarrierSpacing,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,shared_field_name,subcarrierSpacing
+W4-9e7256f4d78b274f,SIB20-r17,cfr-ConfigMCCH-MTCH-r17,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,SIB20
+W4-9e7256f4d78b274f,SIB20-r17,cfr-ConfigMCCH-MTCH-r17,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,container,SIB20
+W4-19f051c703e24232,SIB20-r17,cfr-ConfigMCCH-MTCH-RedCap-r18,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,SIB20
+W4-19f051c703e24232,SIB20-r17,cfr-ConfigMCCH-MTCH-RedCap-r18,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,container,SIB20
+W4-2d75bccea0d65327,SIB21-r17,mbs-FSAI-InterFreqList-r17,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,SIB21
+W4-2d75bccea0d65327,SIB21-r17,mbs-FSAI-InterFreqList-r17,5.9.4,MBS Interest Indication,5.9.4.3,MBS frequencies of interest determination,needs_context,container,SIB21
+W4-2d75bccea0d65327,SIB21-r17,mbs-FSAI-InterFreqList-r17,5.9.4,MBS Interest Indication,5.9.4.4,MBS services of interest determination,needs_context,container,SIB21
+W4-2d75bccea0d65327,SIB21-r17,mbs-FSAI-InterFreqList-r17,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,container,SIB21
+W4-30796b4c14b2e06f,SIB21-r17,mbs-FSAI-IntraFreq-r17,5.9.4,MBS Interest Indication,5.9.4.2,Initiation,needs_context,container,SIB21
+W4-30796b4c14b2e06f,SIB21-r17,mbs-FSAI-IntraFreq-r17,5.9.4,MBS Interest Indication,5.9.4.3,MBS frequencies of interest determination,needs_context,container,SIB21
+W4-30796b4c14b2e06f,SIB21-r17,mbs-FSAI-IntraFreq-r17,5.9.4,MBS Interest Indication,5.9.4.4,MBS services of interest determination,needs_context,container,SIB21
+W4-30796b4c14b2e06f,SIB21-r17,mbs-FSAI-IntraFreq-r17,5.9.4,MBS Interest Indication,5.9.4.5,Setting of the contents of MBS Interest Indication,needs_context,container,SIB21

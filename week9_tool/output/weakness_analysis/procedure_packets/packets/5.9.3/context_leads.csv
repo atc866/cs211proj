@@ -1,0 +1,10 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.9.3,Broadcast MRB configuration,5.9.3.3,Broadcast MRB establishment,needs_context,container,resources
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.9.3,Broadcast MRB configuration,5.9.3.4,Broadcast MRB release,needs_context,container,resources
+W4-e78a09626c9712e8,IntendedServiceAreaInfo-r19,areaCoordinates-r19.circleArea-r19.radius-r19,5.9.3,Broadcast MRB configuration,5.9.3.1,General,needs_context,container,SIB27
+W4-810b29153fd1506d,IntendedServiceAreaInfo-r19,areaCoordinates-r19.polygonArea-r19,5.9.3,Broadcast MRB configuration,5.9.3.1,General,needs_context,container,SIB27
+W4-d68f522881af7662,MBS-SessionInfoMulticast-r18,mbs-SessionId-r18,5.9.3,Broadcast MRB configuration,5.9.3.3,Broadcast MRB establishment,needs_context,shared_field_name,mbs-SessionId
+W4-d68f522881af7662,MBS-SessionInfoMulticast-r18,mbs-SessionId-r18,5.9.3,Broadcast MRB configuration,5.9.3.4,Broadcast MRB release,needs_context,shared_field_name,mbs-SessionId
+W4-e5f36df1360b371a,MRB-ToAddMod-r17,mbs-SessionId-r17,5.9.3,Broadcast MRB configuration,5.9.3.3,Broadcast MRB establishment,needs_context,shared_field_name,mbs-SessionId
+W4-e5f36df1360b371a,MRB-ToAddMod-r17,mbs-SessionId-r17,5.9.3,Broadcast MRB configuration,5.9.3.4,Broadcast MRB release,needs_context,shared_field_name,mbs-SessionId
+W4-f9e83f55cb92c120,SIB27-r19,intendedServiceAreaList-r19,5.9.3,Broadcast MRB configuration,5.9.3.1,General,needs_context,container,SIB27

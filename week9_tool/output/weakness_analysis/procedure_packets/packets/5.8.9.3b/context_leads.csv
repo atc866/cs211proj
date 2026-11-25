@@ -1,0 +1,2 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.8.9.3b,End-to-end PC5 connection failure/release related actions performed by L2 U2U Relay UE,5.8.9.3b,End-to-end PC5 connection failure/release related actions performed by L2 U2U Relay UE,needs_context,container,resources

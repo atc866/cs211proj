@@ -1,0 +1,134 @@
+[
+  {
+    "candidate_id": "W4-f94d26ba1e91d69e",
+    "primary_category": "functional",
+    "primary_rationale": "The field reports the UE's preferred K2 value for cross-slot scheduling at 120 kHz SCS. It supplies information to the network; the excerpt does not make this preference itself execute or control a scheduling action.",
+    "primary_source": "TS 38.331 §5.7.4.3, lines 126–146",
+    "primary_quote": "include preferredK2-SCS-120kHz in the MinSchedulingOffsetPreference IE and set it to the desired value of K2;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-33c5387e2ba894f0",
+    "primary_category": "functional",
+    "primary_rationale": "This field communicates which serving cells the UE prefers to have released under its temporary MUSIM capability restriction. The procedure explicitly describes it as the UE's preference; it does not itself direct the network to perform the release.",
+    "primary_source": "TS 38.331 §5.7.4.3, lines 161–197",
+    "primary_quote": "set musim-CellToRelease to include the serving cell(s) the UE prefers to be released;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-2ae29248aa7f8936",
+    "primary_category": "functional",
+    "primary_rationale": "The field provides measurement-gap requirement information for intra-frequency measurement, organized for each NR serving cell. It reports information rather than executing a gap configuration action.",
+    "primary_source": "TS 38.331 §5.3.13.4, lines 182–199",
+    "primary_quote": "include intraFreq-needForGap and set the gap requirement information of intra-frequency measurement for each NR serving cell;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-d2d3d020eade6727",
+    "primary_category": "operational",
+    "primary_rationale": "On receipt, this configuration is used to perform the L2 U2N Remote UE configuration procedure. That procedure creates, configures, or releases relay-operation state according to whether the configuration is setup or release.",
+    "primary_source": "TS 38.331 §5.3.7.5, lines 14–17",
+    "primary_quote": "perform the L2 U2N Remote UE configuration procedure in accordance with the received sl-L2RemoteUE-Config as specified in 5.3.5.16;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-42e613f393164f07",
+    "primary_category": "functional",
+    "primary_rationale": "The list contains sets of prediction-related parameters configured for UE applicability reporting in a serving cell. The procedure uses that configuration as information to produce applicability reports; the field itself does not carry out an operational state change.",
+    "primary_source": "field_specific_evidence",
+    "primary_quote": "Indicates the list of sets of prediction related parameters configured for UE applicability reporting in the serving cell.",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-74b5959102563a72",
+    "primary_category": "operational",
+    "primary_rationale": "The list is an explicit trigger for SRB addition or reconfiguration, with the applicable procedure establishing the bearer and configuring its PDCP entity. Its direct role is controlling bearer setup or reconfiguration.",
+    "primary_source": "TS 38.331 §5.3.5.6.1, lines 1–6",
+    "primary_quote": "if the RadioBearerConfig includes the srb-ToAddModList, srb4-ToAddMod, srb5-ToAddMod or srb6-ToAddMod or if any DAPS bearer is configured:\n2> perform the SRB addition or reconfiguration as specified in 5.3.5.6.3;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-d3b215b3561b17dd",
+    "primary_category": "operational",
+    "primary_rationale": "The A5 thresholds, hysteresis, and time-to-trigger define the event conditions evaluated for conditional reconfiguration. When the configured A5 entry conditions are fulfilled, the procedure marks the event fulfilled and may initiate execution, so the event parameters control triggering and timing.",
+    "primary_source": "TS 38.331 §5.3.5.13.4, lines 26–57",
+    "primary_quote": "if the condEventId is associated with condEventA3, condEventA4, condEventA5, condEventA3H1, condEventA3H2, condEventA5H1 or condEventA5H2, and if the entry condition(s) applicable for this event associated with the condReconfigId, i.e. the event corresponding with the condEventId(s) of the corresponding condTriggerConfig within VarConditionalReconfig, is fulfilled for the applicable cells for all measurements after layer 3 filtering taken during the corresponding timeToTrigger defined for this event within the VarConditionalReconfig:\n5> consider the event associated to that measId to be fulfilled;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-293b1d476ca5e1c7",
+    "primary_category": "functional",
+    "primary_rationale": "The field identifies the serving cells designated for monitoring the specified PDCCH. It supplies the object set for that capability; identifying cells does not itself establish a separate operational role.",
+    "primary_source": "field_specific_evidence",
+    "primary_quote": "A set of serving cells for monitoring PDCCH conveying SRS DCI format with CRC scrambled by TPC-SRS-RNTI (see TS 38.212 [17], TS 38.213 [13], clause 7.3.1, 11.4).",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-5e58e000894a1c4e",
+    "primary_category": "operational",
+    "primary_rationale": "The field supplies the timer value used to start T304 for the corresponding SpCell during reconfiguration with sync, directly controlling procedure timing.",
+    "primary_source": "TS 38.331 §5.3.5.5.2, lines 27–31",
+    "primary_quote": "start timer T304 for the corresponding SpCell with the timer value set to t304, as included in the reconfigurationWithSync;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-3beb2c032d92ebde",
+    "primary_category": "functional",
+    "primary_rationale": "The field carries measured RSRP, RSRQ, and available SINR for the target PCell as part of the successful handover report. These are reported measurement information.",
+    "primary_source": "TS 38.331 §5.7.10.6, lines 26–33",
+    "primary_quote": "set the targetCellMeas in targetCellInfo to include the cell level RSRP, RSRQ and the available SINR, of the target PCell based on the available SSB and CSI-RS measurements collected up to the moment the UE sends RRCReconfigurationComplete message;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-72344aa04f126d43",
+    "primary_category": "functional",
+    "primary_rationale": "The field identifies the physical cell identity (PCI) for the serving cell configuration. The provided applicability evidence shows when the identifier is present, but no procedure excerpt establishes an action controlled by this field.",
+    "primary_source": "field_specific_evidence",
+    "primary_quote": "The PhysCellId identifies the physical cell identity (PCI).",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-b8b70c8cd2ae53f3",
+    "primary_category": "operational",
+    "primary_rationale": "In event D2, hysteresisLocation is the hysteresis parameter in the entering and leaving condition formulas. It therefore controls the event-condition evaluation that governs whether the event enters or leaves.",
+    "primary_source": "TS 38.331 §5.5.4.15a, lines 1–16",
+    "primary_quote": "Hys is the hysteresis parameter for this event (i.e. hysteresisLocation as defined within reportConfigNR for this event).",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  }
+]

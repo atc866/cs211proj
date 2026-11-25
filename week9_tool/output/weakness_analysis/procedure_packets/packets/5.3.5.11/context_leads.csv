@@ -1,0 +1,11 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,container,resources
+W4-d68f522881af7662,MBS-SessionInfoMulticast-r18,mbs-SessionId-r18,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,shared_field_name,mbs-SessionId
+W4-e5f36df1360b371a,MRB-ToAddMod-r17,mbs-SessionId-r17,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,shared_field_name,mbs-SessionId
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,container,setup
+W4-425849584574d0d5,RLC-BearerConfig,reestablishRLC,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,container,RLC-BearerConfig
+W4-03613c81ba248707,RLC-BearerConfig,servedRadioBearer,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,container,RLC-BearerConfig
+W4-570393035e65e970,RRCReconfiguration-IEs,radioBearerConfig,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,shared_field_name,radioBearerConfig
+W4-fd17b42df0dd767f,RRCResume-IEs,fullConfig,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,shared_field_name,fullConfig
+W4-61f26a3a0576c8d3,RRCResume-IEs,radioBearerConfig,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,shared_field_name,radioBearerConfig
+W4-0f47e0572429eca2,Uu-RelayRLC-ChannelConfig-r17,reestablishRLC-r17,5.3.5.11,Full configuration,5.3.5.11,Full configuration,needs_context,container,Uu-RelayRLC-ChannelConfig

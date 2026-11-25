@@ -1,0 +1,68 @@
+[
+  {
+    "candidate_id": "W4-33c5387e2ba894f0",
+    "primary_category": "functional",
+    "primary_rationale": "In the UEAssistanceInformation transmission procedure, the UE supplies its preference for which serving cells it wants released. The field identifies the affected cells while reporting that preference; it does not itself control an action in this reporting procedure.",
+    "primary_source": "TS 38.331 §5.7.4.3, lines 161–197",
+    "primary_quote": "set musim-CellToRelease to include the serving cell(s) the UE prefers to be released;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-2ae29248aa7f8936",
+    "primary_category": "functional",
+    "primary_rationale": "In RRCResumeComplete, the UE reports its intra-frequency measurement gap requirement information for each NR serving cell.",
+    "primary_source": "TS 38.331 §5.3.13.4, lines 182–199",
+    "primary_quote": "include intraFreq-needForGap and set the gap requirement information of intra-frequency measurement for each NR serving cell;",
+    "secondary_category": "operational",
+    "secondary_rationale": "The reported no-gap value also gates whether the UE includes interruptionIndication for the corresponding intra-frequency entry.",
+    "secondary_source": "TS 38.331 §5.3.13.4, lines 182–199",
+    "secondary_quote": "for each entry in intraFreq-needForInterruption:\n6> include interruptionIndication and set the interruption requirement information if the corresponding entry in intraFreq-needForGap is set to no-gap;"
+  },
+  {
+    "candidate_id": "W4-42e613f393164f07",
+    "primary_category": "operational",
+    "primary_rationale": "In the UE receiving RRCReconfiguration, the presence of an entry in this incoming list triggers the applicability reporting action. The condition is the configured field and the following action is to include applicabilityReportList.",
+    "primary_source": "TS 38.331 §5.3.5.3, lines 279–298",
+    "primary_quote": "2> if the RRCReconfiguration message includes at least one entry in applicabilityConfigToAddModList within applicabilityReportConfig; or\n2> if, for at least one serving cell, the UE is configured with at least one reportConfigId associated to a CSI-ReportConfig including csi-InferencePrediction, or, if disableApplicabilityCSI-ReportConfig in applicabilityReportConfig is not configured, including configurationForBM-PredictionAndDataCollection with reportQuantity-r19 set to p-CRI or p-SSB-Index or p-CRI-RSRP or p-SSB-Index-RSRP, for which the applicability status has changed since the last transmission of a message containing applicabilityReportList (in RRCReconfigurationComplete or in UEAssistanceInformation or in RRCResumeComplete); or\n2> if the UE is configured with at least one ApplicabilitySetConfigCSI configuration for which the applicability status has changed since the last transmission of a message containing applicabilityReportList (either in RRCReconfigurationComplete or in UEAssistanceInformation):\n3> for each serving cell associated with any of the configurations above, include an entry in the applicabilityReportList and set the content as follows:",
+    "secondary_category": "functional",
+    "secondary_rationale": "The list also carries the prediction-related parameter sets configured for applicability reporting, as described by the field itself.",
+    "secondary_source": "field_specific_evidence",
+    "secondary_quote": "Indicates the list of sets of prediction related parameters configured for UE applicability reporting in the serving cell."
+  },
+  {
+    "candidate_id": "W4-293b1d476ca5e1c7",
+    "primary_category": "functional",
+    "primary_rationale": "The field names the serving cells on which the configured monitoring activity applies. That selects the resources for an existing action; the supplied material does not show this field itself choosing whether, when, or how the action is performed.",
+    "primary_source": "field_specific_evidence",
+    "primary_quote": "A set of serving cells for monitoring PDCCH conveying SRS DCI format with CRC scrambled by TPC-SRS-RNTI (see TS 38.212 [17], TS 38.213 [13], clause 7.3.1, 11.4).",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-afa8a65e372c6aa0",
+    "primary_category": "functional",
+    "primary_rationale": "When the UE sends UEAssistanceInformation, this field communicates the UE preference that the SCG be released. It reports a preference rather than controlling the sender procedure.",
+    "primary_source": "TS 38.331 §5.7.4.3, lines 188–197",
+    "primary_quote": "set scg-ReleasePreference to scgReleasePreferred if the UE prefers the SCG to be released;",
+    "secondary_category": null,
+    "secondary_rationale": null,
+    "secondary_source": null,
+    "secondary_quote": null
+  },
+  {
+    "candidate_id": "W4-944225e5b1f92024",
+    "primary_category": "functional",
+    "primary_rationale": "In RRCResumeComplete, the UE reports measurement gap requirement information for supported NR target bands (subject to the configured filter).",
+    "primary_source": "TS 38.331 §5.3.13.4, lines 189–200",
+    "primary_quote": "include an entry in interFreq-needForGap and set the corresponding gap requirement information for each supported NR band;",
+    "secondary_category": "operational",
+    "secondary_rationale": "For the corresponding inter-frequency entry, a no-gap report explicitly gates inclusion of interruptionIndication in interFreq-needForInterruption.",
+    "secondary_source": "TS 38.331 §5.3.13.4, lines 189–200",
+    "secondary_quote": "for each entry in interFreq-needForInterruption:\n6> include interruptionIndication and set the interruption requirement information if the corresponding entry in interFreq-needForGap is set to no-gap;"
+  }
+]
