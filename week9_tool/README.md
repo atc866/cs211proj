@@ -31,7 +31,7 @@ specification shows two distinct uses.
   run of 2,617 fields across 105 batches. Each input batch has a matching
   results file. The audit CSV lists classifications flagged for follow-up.
 
-## What the weakness pilot reviewed
+## What the weakness pilot reviewed/Results of weakness analysis on two procedures
 
 **Measurement reporting** is how a phone or other device tells the network
 what radio signals it can see and how strong or clear they are. The network
@@ -62,3 +62,10 @@ If you start with a clause instead of a field, use the
 Each packet brings together the clause text, directly linked fields, and
 possible connections that need checking. This is the same evidence organized
 around the procedure so you can read the fields alongside the rules that use them.
+
+
+# Link for complete folder
+github cant store all the large files so heres the complete folder
+https://drive.google.com/drive/folders/1CPo50trspBL8f7Nopnx9MRrcFcjIxyzo?usp=sharing
+
+
