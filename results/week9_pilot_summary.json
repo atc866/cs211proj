@@ -1,0 +1,56 @@
+{
+  "source_branch": "atc866/cs211proj:add-week9-output",
+  "source_commit": "9892575b47423bd9bd021f977c69493fd3b4ac31",
+  "source_snapshot": "TS 38.331 v19.3.0",
+  "procedure_pilot_input_field_records": {
+    "measurement_reporting": 473,
+    "beam_failure_recovery": 95
+  },
+  "reviewer_findings_received": 33,
+  "reviewer_findings_by_verdict": {
+    "supported": 12,
+    "resolved_by_spec": 13,
+    "insufficient_evidence": 6,
+    "data_or_classification_issue": 2
+  },
+  "reviewer_findings_by_project_status": {
+    "confirmed": 9,
+    "rejected": 20,
+    "unresolved": 4
+  },
+  "unique_confirmed_issue_groups": 7,
+  "new_confirmed_issue_groups_outside_generated_leads": 6,
+  "confirmed_issue_group_also_present_in_generated_leads": 1,
+  "unique_unresolved_issue_groups": 3,
+  "classification_run": {
+    "fields_classified": 2617,
+    "batch_count": 105,
+    "primary_category_counts": {
+      "functional": 1276,
+      "operational": 1331,
+      "insufficient_evidence": 10
+    },
+    "secondary_role_count": 279,
+    "audit_flags": 36,
+    "audit_actions": {
+      "Add secondary": 2,
+      "Change primary": 7,
+      "Review secondary": 2,
+      "Align primary": 2,
+      "Review wording and message context": 18,
+      "Review release-list rationale": 1,
+      "Change primary and add secondary": 4
+    },
+    "audit_file": "pipeline/review/week9_pilot/source/classification_audit_findings.csv"
+  },
+  "notes": [
+    "The 473 and 95 counts are scoped procedure input records, not weakness findings or whole-spec coverage.",
+    "The two reviewer output files overlap. Confirmed totals count canonical issue groups, not reviewer rows.",
+    "Six source-supported pilot issue groups are additional to the 6,931 generated leads; the T312 group is linked to one generated lead.",
+    "Three unique pilot issue groups remain unresolved after the cross-spec checks; duplicate reviewer rows are grouped together.",
+    "The classification run covers 2,617 fields, not the full 6,968-record inventory. Its 36 audit flags remain open."
+  ],
+  "outputs": {
+    "findings": "week9_pilot_findings.csv"
+  }
+}

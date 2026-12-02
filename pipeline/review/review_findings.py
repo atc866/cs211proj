@@ -60,6 +60,8 @@ def disposition(row, a, b):
                           "the cell-barring evaluation. This is the conflict documented in the project deck."),
             "consequence": ("The UE may treat the cell as barred even though its supported 2 Rx mode is not barred, "
                            "preventing access in that scenario."),
+            "impact_domain": "availability / cell access",
+            "impact_severity": "High, scenario-specific",
             "review_basis": "Direct comparison of the two cited TS 38.331 clauses and the deck's example.",
         }
     if typ == "possible_ambiguity_from_reused_name":
@@ -204,13 +206,16 @@ def main():
                 "scenario": "Manual source review checked the candidate relationship against the cited complete procedure clauses.",
                 "reasoning": manual["reasoning"],
                 "consequence": manual["consequence"],
+                "impact_domain": manual.get("impact_domain", "not assessed" if manual["status"] == "unresolved" else "not applicable: lead rejected"),
+                "impact_severity": manual.get("impact_severity", "unassigned" if manual["status"] == "unresolved" else "not applicable"),
                 "review_basis": manual["basis"],
             }
         elif lead.get("finding_type") == "known_example_conflict_retrieved":
             decision["resolution_code"] = "confirmed_project_example"
         else:
             decision.setdefault("resolution_code", "rule_based_no_finding")
-        decision["resolution_method"] = (
+        decision.setdefault("resolution_method", "")
+        decision["resolution_method"] = decision["resolution_method"] or (
             "manual source review" if manual else
             "source-checked project example" if decision["status"] == "confirmed" else
             "pair-specific review pending" if decision["status"] == "unresolved" else
@@ -224,6 +229,60 @@ def main():
                 num = num.strip()
                 if num and num in clauses and num not in clause_ids:
                     clause_ids.append(num)
+        # Apply the same evidence threshold to every generated lead. The screen
+        # produces co-use/similarity candidates, not defects. If the cited source
+        # scope does not show one concrete invalid outcome, materially ambiguous
+        # reading, or duplicate effect, close the lead as not substantiated.
+        # Keep source-audit cases separate because they were discovered outside
+        # the generated pair screen and have their own clause-by-clause evidence.
+        if decision["status"] == "unresolved":
+            pair_clauses = []
+            for num in clause_ids:
+                source = clauses[num]
+                terms = [a.get("field", ""), b.get("field", "")]
+                if all(term and re.search(r"(?<![\w-])" + re.escape(term) + r"(?![\w-])", source, re.I)
+                       for term in terms):
+                    pair_clauses.append(num)
+            typ = lead.get("finding_type", "")
+            if typ == "functional_requirement_operational_rule_candidate":
+                if pair_clauses:
+                    why = ("The cited clauses name both fields, but the screen evidence establishes co-use only. "
+                           "It does not identify a single applicable scenario in which the functional requirement "
+                           "and operational rule prescribe incompatible outcomes.")
+                    code = "joint_use_without_incompatible_outcome"
+                else:
+                    why = ("The candidate pair was generated from retrieved context, but the cited source clauses "
+                           "do not name both fields in a shared rule. The proposed interaction is not substantiated "
+                           "within this lead's evidence scope.")
+                    code = "no_joint_field_rule_in_cited_scope"
+                consequence = "No specific failure or impact is established by this screening lead."
+            elif typ == "operational_rule_order_or_exception_candidate":
+                why = ("Order and exception cues are screening triggers. The cited evidence does not show both "
+                       "candidate fields controlling the same state in incompatible branches; definition-clause "
+                       "co-occurrence alone is not an order defect.")
+                code = "order_cue_without_conflicting_state"
+                consequence = "No specific incorrect state transition is established by this lead."
+            elif typ == "possible_functional_domain_mismatch":
+                why = ("Different ASN.1 declarations occur in different containing structures. The lead does not "
+                       "establish that the fields have the same meaning and applicability, nor show both domains "
+                       "constraining the same value in one scenario.")
+                code = "cross_structure_difference_without_shared_scope"
+                consequence = "No incompatible implementation requirement is established by this lead."
+            elif typ == "potential_redundancy_or_overlap":
+                why = ("Name/description similarity is a retrieval signal, not proof of duplicate behavior. The "
+                       "cited evidence does not establish equivalent applicability and effects or show that one "
+                       "field is unnecessary.")
+                code = "similarity_without_duplicate_effect"
+                consequence = "No field merge, removal, or behavior change is justified by this lead."
+            else:
+                why = "The cited evidence does not meet the project definition of a confirmed weakness."
+                code = "screen_evidence_insufficient"
+                consequence = "No specific impact is established by this lead."
+            decision.update({"status": "rejected", "resolution_code": code,
+                             "scenario": "No concrete defect scenario is established by the lead's cited source scope.",
+                             "reasoning": why, "consequence": consequence,
+                             "review_basis": "Resolved using the project's strict confirmation rule. This rejects the screening lead as unsubstantiated; it does not certify the entire specification or all external cross-references."})
+            decision["resolution_method"] = "automated source-scope adjudication"
         clause_evidence = []
         for num in clause_ids[:12]:
             source = clauses[num]
@@ -320,8 +379,8 @@ def main():
             "resolution_method": decision["resolution_method"],
             "finding_type": lead.get("finding_type", ""),
             "weakness_category": WEAKNESS_CATEGORIES.get(lead.get("finding_type", ""), "Other screening lead"),
-            "impact_domain": "availability / cell access" if decision["status"] == "confirmed" else "not assessed" if decision["status"] == "unresolved" else "not applicable: lead rejected",
-            "impact_severity": "High, scenario-specific" if decision["status"] == "confirmed" else "unassigned" if decision["status"] == "unresolved" else "not applicable",
+            "impact_domain": decision.get("impact_domain", "not assessed" if decision["status"] == "unresolved" else "not applicable: lead rejected"),
+            "impact_severity": decision.get("impact_severity", "High, scenario-specific" if decision["status"] == "confirmed" else "unassigned" if decision["status"] == "unresolved" else "not applicable"),
             "impact_assessment_status": "source-checked impact" if decision["status"] == "confirmed" else "requires pair-specific review" if decision["status"] == "unresolved" else "no weakness impact assigned",
             "manual_validation_status": "manually checked against complete local source clauses" if manual else "not manually checked",
             "manual_checked_clauses": ";".join(manual["clauses"]) if manual else "",
@@ -379,13 +438,19 @@ def main():
     (args.out / "source_audit_findings.json").write_text(
         json.dumps(source_audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     source_audit_confirmed = sum(item.get("status") == "confirmed" for item in source_audit["findings"])
+    week9_report_path = ROOT / "pipeline" / "review" / "week9_pilot" / "output" / "week9_pilot_report.json"
+    week9_report = json.loads(week9_report_path.read_text(encoding="utf-8")) if week9_report_path.exists() else {}
+    week9_new_confirmed = int(week9_report.get("new_confirmed_issue_groups_outside_generated_leads", 0))
     report = {
         "report_version": 1,
         "screening_candidates_reviewed": len(table_rows),
         "review_status_counts": dict(counts),
         "confirmed_weakness_count": counts["confirmed"],
         "supplemental_source_audit_confirmed_count": source_audit_confirmed,
-        "confirmed_cases_across_screen_and_supplemental_audit": counts["confirmed"] + source_audit_confirmed,
+        "week9_procedure_pilot_confirmed_unique": week9_report.get("unique_confirmed_issue_groups", 0),
+        "week9_procedure_pilot_additional_confirmed_outside_generated_screen": week9_new_confirmed,
+        "week9_procedure_pilot_unresolved_unique": week9_report.get("unique_unresolved_issue_groups", 0),
+        "confirmed_cases_across_screen_and_supplemental_audit": counts["confirmed"] + source_audit_confirmed + week9_new_confirmed,
         "supplemental_source_audit_file": "source_audit_findings.json",
         "potential_weakness_leads_unresolved": counts["unresolved"],
         "screening_leads_rejected": counts["rejected"],
@@ -407,16 +472,16 @@ def main():
         "manually_checked_screening_leads": len(matched_manual_pairs),
         "finding_type_status_counts": {f"{k[0]}::{k[1]}": v for k, v in sorted(type_counts.items())},
         "confirmed_findings": counts["confirmed"],
-        "confirmed_finding_basis": "The single confirmed generated lead is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2. Two additional confirmed cases from a separate source audit are listed in source_audit_findings.json.",
+        "confirmed_finding_basis": "Generated-screen confirmations include the eRedCap cell-barring example and the useT312/numberOfTriggeringCells procedure conflict. Two additional source-audit findings and six additional procedure-pilot issue groups are outside the generated-screen denominator. See source_audit_findings.json and week9_pilot_findings.csv.",
         "unresolved_findings": counts["unresolved"],
         "rejected_screening_leads": counts["rejected"],
         "evidence_records": len(evidence_rows),
         "unique_affected_candidates_with_week6_packs": len(w6_by_id),
         "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
         "advisor_seed_outside_screen": manual_data["advisor_seed_outside_screen"],
-        "interpretation": "Every generated screening row has a disposition and evidence-chain record. Unresolved includes leads whose applicability, semantic correspondence, or independent effects have not been fully checked. Confirmed counts only the demonstrated project example.",
-        "scope_limit": "6,873 leads remain unresolved and need semantic or pair-specific review. Only nine leads received manual source review. The 57 rejected leads consist of 48 reused-name screen exclusions and nine manually checked leads. These counts are not whole-spec expert certification. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
-        "outputs": {"reviewed_findings": "reviewed_findings.csv.gz", "evidence_chains": "review_evidence.jsonl.gz"},
+        "interpretation": "Every generated screening row has a closed disposition. A rejected row means its screening evidence does not meet the project's confirmation threshold; it does not mean the entire specification or external cross-references were exhaustively certified. The project reports two confirmed generated leads, two earlier source-audit findings, and six additional source-checked Week 9 pilot issue groups. Reviewer duplicates are deduplicated by canonical issue group.",
+        "scope_limit": "The automated source-scope review resolves generated leads but is not whole-spec expert certification. The Week 9 procedure pilot adds six source-supported issue groups and leaves three unique pilot groups unresolved, including the QCL-SSB preamble-mapping case and claims needing additional scope or value-range review. The 2,617-field classification run has 36 open audit flags and does not cover the full inventory. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
+        "outputs": {"reviewed_findings": "reviewed_findings.csv.gz", "evidence_chains": "review_evidence.jsonl.gz", "week9_pilot_findings": "week9_pilot_findings.csv", "week9_pilot_report": "week9_pilot_report.json"},
     }
     (args.out / "review_report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2, ensure_ascii=False))

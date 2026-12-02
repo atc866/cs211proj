@@ -2,12 +2,13 @@
 
 The pipeline turns the specification and parameter inventory into a shortlist of possible issues. The automated steps organize and retrieve evidence; a lead is only a weakness when its actual conditions and effects are supported by the source.
 
-## Four stages
+## Main analysis and Week 9 procedure review
 
 1. **Prepare:** read the parameter inventory and build a searchable index of the local TS 38.331 clauses.
 2. **Retrieve:** gather each parameter's definition, likely usage clauses, parent/child path, procedure branches, and explicit cross-references. Retrieval is sparse and capped at the top eight clauses per record for the main comparisons.
 3. **Analyze:** assign one project label, Functional or Operational, to each record. Compare related records within and across those labels. Shared words or containers produce review leads, not proof that two rules apply at the same time.
-4. **Review:** attach evidence to each lead and resolve its status. Confirm only when cited rules create incompatible outcomes in one valid scenario, a materially ambiguous reading, or unsupported duplicate behavior. Generic co-use, order, branch, or exception cues alone do not establish a weakness. Current rejected statuses mean the cited evidence did not substantiate a weakness; they are not whole-spec expert certification.
+4. **Review:** attach source references and a reason to every lead. Confirm only when the source supports a valid scenario with incompatible outcomes, a materially ambiguous instruction, or duplicate behavior with no independent effect. The automated review closes screen-only leads as rejected when their cited evidence shows only co-use, similarity, name reuse, or cross-container domain differences without a demonstrated defect. Rejection means the lead did not meet the confirmation threshold; it is not whole-spec certification.
+5. **Procedure pilot:** carry forward the Week 9 measurement-reporting and beam-failure candidate sets, compare two reviewer result files, merge duplicate claims, and check the strongest claims against complete local TS 38.331 clauses. Keep claims unresolved when their validity depends on external procedures that have not been checked. The pilot is a targeted sample, separate from the 6,931-row generated screen.
 
 ## What counts as a weakness
 
@@ -20,6 +21,8 @@ Different names, similar names, close-by text, or two parameters inside the same
 ## Reading the outputs
 
 `results/findings.csv.gz` contains the complete reviewed lead list. The `status` column is the decision; category describes why the screen produced a lead; impact and severity are assigned only when the scenario and consequence have support. `results/summary.json` provides totals. The full evidence chains and rebuildable intermediate files remain under `pipeline/`.
+
+`results/week9_pilot_findings.csv` contains each branch reviewer row, its source verdict, the project's adjudicated status, the canonical issue group used for deduplication, the scenario, citations, and impact assessment. `pipeline/review/week9_pilot/source/` preserves the imported branch outputs at a pinned commit. `classification_audit_findings.csv` lists the 36 open flags from the branch's 2,617-field classification run.
 
 ## Limits
 

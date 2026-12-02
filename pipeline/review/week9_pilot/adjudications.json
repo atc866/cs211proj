@@ -1,0 +1,303 @@
+{
+  "source_snapshot": "TS 38.331 v19.3.0",
+  "adjudication_rule": "Confirm only where one applicable scenario creates incompatible rules, material ambiguity, or duplicate behavior. Keep claims unresolved where external procedures or unverified scope rules determine the result.",
+  "findings": {
+    "MR-01": {
+      "status": "confirmed",
+      "group": "W9-MR-SCELL-BEAM-SORT",
+      "category": "Conflict",
+      "impact_domain": "Measurement reporting / SCell beam selection",
+      "impact_severity": "Moderate, scenario-specific",
+      "review": "Clause 5.5.5.2 selects RSRP for reportOnScellActivation when it is available, before RSRQ. The ReportOnScellActivation field description says reportQuantityRS-Indexes selects the quantity used to sort. With only RSRQ requested but both measurements available and opposite beam rankings, the two instructions select different beam indices.",
+      "impact": "The reported SCell beam index can identify a different beam from the configured RSRQ ranking, which can mislead the network's serving-cell assessment. No service interruption is established."
+    },
+    "MR-02": {
+      "status": "confirmed",
+      "group": "W9-MR-ALTITUDE-RANGE-OVERLAP",
+      "category": "Ambiguity",
+      "impact_domain": "Measurement coverage / mobility",
+      "impact_severity": "Moderate, scenario-specific",
+      "review": "Clause 6.3.2 says each altitude range can retain membership beyond its nominal bounds by its configured hysteresis and applies the corresponding bitmap. The adjacent ranges in the supplied scenario can both be active after a transition. The cited text gives no selection rule for two simultaneously active bitmaps.",
+      "impact": "Different UEs could measure different SSB sets while in the overlap, changing the measurements available for mobility reporting. The network's alternate measurement paths were not assessed."
+    },
+    "MR-03": {
+      "status": "confirmed",
+      "group": "W9-MR-D2-REFERENCE-SELECTOR",
+      "category": "Ambiguity",
+      "impact_domain": "NTN mobility event triggering",
+      "impact_severity": "Moderate, scenario-specific",
+      "review": "Clause 5.5.4.15a derives the neighbour moving-reference distance from eventD2PhysCellId when present. Clause 6.3.2 makes that selector optional even though its description assigns it the role of identifying a neighbour when multiple moving reference locations are configured. The cited clauses do not resolve which reference applies when it is absent and multiple locations exist.",
+      "impact": "The UE can evaluate Event D2 against different reference locations, causing inconsistent event entry or leaving and delaying a measurement report."
+    },
+    "MR-04": {
+      "status": "rejected",
+      "group": "W9-MR-RELAY-REPORT-CEILING",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The configured maxReportCells is a direct reporting ceiling. The relay list's larger ASN.1 ceiling does not require the UE to exceed the tighter configured maximum.",
+      "impact": "No incompatible reporting requirement established."
+    },
+    "MR-05": {
+      "status": "confirmed",
+      "group": "W9-MR-N2-HISTORY-CEILING",
+      "category": "Conflict",
+      "impact_domain": "Measurement reporting / mobility decisions",
+      "impact_severity": "Moderate, scenario-specific",
+      "review": "With reportOnBestCellChange=n2, clause 5.5.4.1 compares the best two triggered cells against the prior reportedBestNeighbourCell pair. Clause 5.5.5.1 records the second prior cell only if available, while maxReportCells=1 permits only one reported neighbour. The configuration is allowed and leaves the second comparison value absent.",
+      "impact": "The n2 suppression test cannot establish whether both best cells changed, so periodic reports can be suppressed or repeated inconsistently. Exact network-level effect depends on the subsequent timer branch."
+    },
+    "MR-06": {
+      "status": "confirmed",
+      "group": "W9-MR-T312-COUNT-BRANCH",
+      "category": "Conflict",
+      "impact_domain": "Radio-link recovery / reporting timer behavior",
+      "impact_severity": "Moderate, scenario-specific",
+      "review": "The full numberOfTriggeringCells branch in clause 5.5.4.1 initiates reporting without the useT312 timer action found in the ordinary first/subsequent-cell branches. Clause 6.3.2 says useT312=TRUE requires use of T312. With T310 running and the count threshold reached, the pair of instructions gives incompatible behavior.",
+      "impact": "The UE may omit configured T312 protection in the count-triggered case. The exact connection-recovery consequence needs a timer-state scenario review."
+    },
+    "MR-07": {
+      "status": "rejected",
+      "group": "W9-MR-EUTRA-CELL-INDEX-REMOVE",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The E-UTRA cell-index removal list identifies the entries to remove. The cited full list-management rules apply the delta to the identified entry, so the generic NR-flavoured wording does not leave the E-UTRA removal ambiguous.",
+      "impact": "No incorrect cell-list update established."
+    },
+    "MR-09": {
+      "status": "confirmed",
+      "group": "W9-MR-H1-TIED-TRIGGERS",
+      "category": "Ambiguity",
+      "impact_domain": "Altitude-triggered measurement reporting",
+      "impact_severity": "Low to moderate, scenario-specific",
+      "review": "Clause 5.5.5.1 removes all same-event measurement-report entries except the entry whose altitude-threshold difference is smallest. Equal thresholds and equal timeToTrigger values are permitted. The clause gives no tie-break rule for multiple entries that share the smallest difference.",
+      "impact": "A UE may retain a different measurement identity and timer state on a tie, changing which altitude-triggered report it sends."
+    },
+    "MR-10": {
+      "status": "confirmed",
+      "group": "W9-MR-BEST-CELL-N1-BYPASS",
+      "category": "Conflict",
+      "impact_domain": "Measurement reporting / mobility decisions",
+      "impact_severity": "Low to moderate, scenario-specific",
+      "review": "The reportOnBestCellChange description says reports are sent only when the best cell changes. In clause 5.5.4.1, the subsequent-cell-trigger branch resets the report counter, adds the cell, and initiates reporting without testing reportOnBestCellChange. The best-cell check appears in the periodical-timer-expiry branch instead.",
+      "impact": "The UE may send a report when a new cell triggers the event even though the best cell did not change, increasing signaling and bypassing the configured suppression condition."
+    },
+    "MR-08": {
+      "status": "rejected",
+      "group": "W9-MR-SL-PERIODIC-INITIATION",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The generic periodical branch applies to a reportConfig with the ordinary reportType choice, while NR sidelink uses the separate ReportConfigNR-SL CHOICE and its periodical-r16 alternative. The same measId cannot select both choices, so the sibling tests do not initialize the same report entry twice.",
+      "impact": "No duplicate initiation established."
+    },
+    "MR-11": {
+      "status": "rejected",
+      "group": "W9-MR-RSTYPE-FIXED",
+      "category": "Redundancy lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "Only ssb is currently permitted for this field, but a single allowed enum value in this release does not establish harmful duplicate behavior or an unnecessary step. The available evidence does not show an implementation defect.",
+      "impact": "No weakness impact established."
+    },
+    "VER-MR-01": {
+      "status": "confirmed",
+      "group": "W9-MR-T312-COUNT-BRANCH",
+      "category": "Conflict",
+      "impact_domain": "Radio-link recovery / reporting timer behavior",
+      "impact_severity": "Moderate, scenario-specific",
+      "review": "Same source finding as MR-06. Added as corroboration, not a separate case.",
+      "impact": "Same scenario as MR-06."
+    },
+    "VER-MR-02": {
+      "status": "confirmed",
+      "group": "W9-MR-N2-HISTORY-CEILING",
+      "category": "Conflict",
+      "impact_domain": "Measurement reporting / mobility decisions",
+      "impact_severity": "Moderate, scenario-specific",
+      "review": "Same n2 and maxReportCells=1 source finding as MR-05. Added as corroboration, not a separate case.",
+      "impact": "Same scenario as MR-05."
+    },
+    "VER-MR-03": {
+      "status": "rejected",
+      "group": "W9-MR-TRIGGER-REPORT-COUNT",
+      "category": "Conflict lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "A higher event threshold and a lower reporting-list cap can intentionally be configured independently. Clause 5.5.5.1 expressly limits the reported list to maxReportCells; the cited text does not require every triggering cell to be reported.",
+      "impact": "No incompatible requirement established."
+    },
+    "VER-MR-04": {
+      "status": "rejected",
+      "group": "W9-MR-SUBSEQUENT-CELL-COUNT",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The count-based event branch explicitly adds the subsequent cell and initiates reporting only when the configured threshold is met. The branch states the threshold-crossing behavior.",
+      "impact": "No ambiguous threshold behavior established."
+    },
+    "VER-MR-05": {
+      "status": "rejected",
+      "group": "W9-MR-REPORT-ON-LEAVE",
+      "category": "Redundancy lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "When reportOnLeave is false the procedure does not require a leaving report. The observed removal of the leaving cell therefore follows the configured behavior and does not establish a redundant report step.",
+      "impact": "No weakness established."
+    },
+    "VER-MR-06": {
+      "status": "unresolved",
+      "group": "W9-MR-BEST-CELL-APPLICABILITY",
+      "category": "Potential ambiguity",
+      "impact_domain": "Measurement reporting",
+      "impact_severity": "unassigned",
+      "review": "The phrase 'events concerning neighbor cells' may be broader than the explicit event list attached to numberOfTriggeringCells. The field-specific applicability of A6 and D1/D2 requires a complete event-configuration trace before deciding whether this is material ambiguity.",
+      "impact": "Not assigned pending scope check."
+    },
+    "VER-MR-07": {
+      "status": "unresolved",
+      "group": "W9-MR-DISTANCE-RANGE",
+      "category": "Potential domain inconsistency",
+      "impact_domain": "NTN measurement configuration",
+      "impact_severity": "unassigned",
+      "review": "The ASN.1 threshold ranges differ, but the pilot does not establish that the fields have the same semantics or why the endpoints differ. Need the complete field definitions and value semantics before calling it a weakness.",
+      "impact": "Not assigned pending semantic check."
+    },
+    "VER-MR-08": {
+      "status": "rejected",
+      "group": "W9-MR-CELL-OFFSET-SCOPE",
+      "category": "Redundancy lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The per-event cell offset explicitly overrides the per-object offset for the same cell. They have distinct scope and precedence, so they are not duplicate controls.",
+      "impact": "No redundancy established."
+    },
+    "VER-MR-09": {
+      "status": "rejected",
+      "group": "W9-MR-SFTD-CONTEXT",
+      "category": "Redundancy lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The two SFTD result fields serve distinct NR-DC and NR standalone branches. The procedure uses mutually exclusive contexts.",
+      "impact": "No redundant result established."
+    },
+    "VER-MR-10": {
+      "status": "rejected",
+      "group": "W9-MR-MEAS-CYCLE-UNITS",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The fields refer to different cell roles and the listed subframe and millisecond intervals correspond for NR timing. No behavior difference is shown.",
+      "impact": "No ambiguity established."
+    },
+    "VER-MR-11": {
+      "status": "rejected",
+      "group": "W9-MR-D2-EXTRACTION-GAP",
+      "category": "Data/extraction issue",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The extracted procedure description omitted clause 5.5.4.15a, but that clause directly uses eventD2PhysCellId. This is a retrieval gap, not a specification weakness.",
+      "impact": "No specification weakness established."
+    },
+    "BFR-01": {
+      "status": "unresolved",
+      "group": "W9-BFR-RESOURCE-MAPPING",
+      "category": "Potential ambiguity",
+      "impact_domain": "Beam failure recovery",
+      "impact_severity": "unassigned",
+      "review": "Whether the described QCL-SSB mapping is a valid configuration depends on MAC/physical-layer resource mapping rules in TS 38.321 and TS 38.213. The branch result itself flags that provisioning validity is not established.",
+      "impact": "Not assigned pending external-spec check."
+    },
+    "BFR-02": {
+      "status": "rejected",
+      "group": "W9-BFR-LIST-PRIORITY",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "TS 38.321 §5.1.2 selects a preamble corresponding to the selected SSB or CSI-RS from the set of BFR request preambles. Both active lists contribute to that configured resource set; the procedure does not establish list precedence as necessary for selecting a corresponding preamble. The proposed conflict depends on demanding a unique winner that the procedure does not require.",
+      "impact": "No incompatible resource-selection rule established."
+    },
+    "BFR-03": {
+      "status": "rejected",
+      "group": "W9-BFR-CFRA-FALLBACK",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "TS 38.321 §5.1.2 enters the SpCell BFR contention-free branch only when CFRA resources for BFR are explicitly provided and an above-threshold candidate is available. With only a bare CSI-RS and ordinary SSB PRACH, that guard is false and MAC reaches the contention-based preamble selection branch. The proposed lack of fallback is therefore not present in this scenario.",
+      "impact": "No missing fallback established for the stated no-dedicated-resource scenario."
+    },
+    "BFR-04": {
+      "status": "rejected",
+      "group": "W9-BFR-TWO-SET-LIMIT",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "TS 38.213 §6 defines paired detection and candidate-beam sets, and TS 38.331 applies the configured-resource predicate to each set. If set 2 exceeds the per-set capability limit, the stated activation predicate is false for it; the capability limit does not independently activate one set or override the explicit predicate.",
+      "impact": "No contradictory activation behavior established."
+    },
+    "BFR-05": {
+      "status": "rejected",
+      "group": "W9-BFR-DUMMY-PAYLOAD",
+      "category": "Data/classification issue",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The cited fields are unused/ignored inter-node dummy payloads or placeholders, not active beam-failure-recovery behavior. Dataset inclusion does not establish a weakness.",
+      "impact": "No weakness established."
+    },
+    "VER-BFR-01": {
+      "status": "rejected",
+      "group": "W9-BFR-SET-DEPENDENCY",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The two-set presence rule uses iff semantics that already require the second list when the coupled set is present. The secondary wording does not create a conflicting condition.",
+      "impact": "No ambiguity established."
+    },
+    "VER-BFR-02": {
+      "status": "rejected",
+      "group": "W9-BFR-CSI-RS-ID-SCOPE",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The two CSI-RS identifiers belong to different resource pools and procedures in their enclosing structures. The different names do not create an ambiguous reference.",
+      "impact": "No ambiguity established."
+    },
+    "VER-BFR-03": {
+      "status": "unresolved",
+      "group": "W9-BFR-RESOURCE-MAPPING",
+      "category": "Potential ambiguity",
+      "impact_domain": "Beam failure recovery",
+      "impact_severity": "unassigned",
+      "review": "Same QCL-SSB preamble-mapping premise as BFR-01. MAC §5.1.2 requires the inherited preamble to correspond to an SSB in candidateBeamRSList; the available cited clauses do not establish whether RRC may configure the stated dangling association when another candidate supplies the CFRA guard. Count with BFR-01 as one unresolved group.",
+      "impact": "Same unresolved scenario as BFR-01."
+    },
+    "VER-BFR-04": {
+      "status": "rejected",
+      "group": "W9-BFR-EXT-MAINTENANCE",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The extension field uses separate SetupRelease maintenance semantics. The base list's presence/removal and the extension's maintenance do not show conflicting actions in the cited context.",
+      "impact": "No ambiguity established."
+    },
+    "VER-BFR-05": {
+      "status": "rejected",
+      "group": "W9-BFR-CSI-RS-THRESHOLD",
+      "category": "Ambiguity lead",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "TS 38.321 §5.1.1 defines rsrp-ThresholdCSI-RS for 4-step RA and explicitly states that for SpCell BFR it equals rsrp-ThresholdSSB in BeamFailureRecoveryConfig. §5.1.2 then uses the corresponding CSI-RS threshold for candidate selection. The cross-spec rule fills the apparent gap.",
+      "impact": "No missing CSI-RS threshold established."
+    },
+    "VER-BFR-06": {
+      "status": "rejected",
+      "group": "W9-BFR-DUMMY-DATA",
+      "category": "Data/classification issue",
+      "impact_domain": "not applicable",
+      "impact_severity": "not applicable",
+      "review": "The dummy1 fields are placeholders and do not describe active beam-failure-recovery behavior. Their appearance in the dataset is a classification/data issue.",
+      "impact": "No specification weakness established."
+    }
+  }
+}

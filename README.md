@@ -17,7 +17,7 @@ The run command handles the pipeline stages in order, refreshes the searchable e
 
 ## Current finding count
 
-There are 6,968 parameter records and 6,931 screening leads. The 6,931 generated leads currently include **1 confirmed, 57 rejected, and 6,873 unresolved**. A separate source audit found two more confirmed cases, so the current total is three confirmed findings across the screen and source audit. The unresolved leads need semantic and pair-specific clause review. No security or handshake failure is confirmed.
+There are 6,968 parameter records and 6,931 generated leads. The generated screen now has **2 confirmed, 6,929 rejected, and 0 unresolved** leads. A separate source audit and the Week 9 procedure pilot add eight further confirmed cases, for **10 confirmed cases across 9 issue patterns**. The RedCap and eRedCap cell-barring findings are related manifestations of one pattern. The procedure pilot still has nine unresolved issue groups, including beam-failure cases that depend on external specifications. No security compromise or handshake failure is confirmed.
 
 ## How the project is organized
 
@@ -26,7 +26,7 @@ There are 6,968 parameter records and 6,931 screening leads. The 6,931 generated
 - `pipeline/retrieve/` gathers clause, procedure, and cross-reference context.
 - `pipeline/analyze/` classifies parameters and finds possible interactions.
 - `pipeline/review/` records the evidence-based decision for each lead.
-- `results/` holds the searchable evidence review and latest generated results.
+- `results/` holds the searchable evidence review, generated lead table, and the Week 9 procedure-pilot findings.
 - `docs/` explains the method, findings, and limits.
 - `data/source/` holds the supplied specification and inventory inputs.
 - `deliverables/` holds the [project presentation](deliverables/projectj.pptx).

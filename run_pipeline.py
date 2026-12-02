@@ -43,6 +43,7 @@ def main() -> None:
     run("Retrieve field and reference context", "pipeline/retrieve/evidence/build_evidence_packs.py")
     run("Classify and compare parameters", "pipeline/analyze/build_pipeline.py", "--top-k", "8")
     run("Check generated coverage", "pipeline/analyze/audit_outputs.py")
+    run("Review Week 9 procedure pilot results", "pipeline/review/build_week9_pilot_review.py")
     run("Review potential weaknesses", "pipeline/review/review_findings.py")
     run("Refresh searchable evidence review", "pipeline/review/build_evidence_review.py")
 
@@ -54,10 +55,13 @@ def main() -> None:
             "--viewer", "pipeline/retrieve/browser/output/field_evidence.html")
 
     review_output = ROOT / "pipeline" / "review" / "output"
+    week9_output = ROOT / "pipeline" / "review" / "week9_pilot" / "output"
     for source, target in (
         (review_output / "reviewed_findings.csv.gz", RESULTS / "findings.csv.gz"),
         (review_output / "review_report.json", RESULTS / "summary.json"),
         (review_output / "source_audit_findings.json", RESULTS / "source_audit_findings.json"),
+        (week9_output / "week9_pilot_findings.csv", RESULTS / "week9_pilot_findings.csv"),
+        (week9_output / "week9_pilot_report.json", RESULTS / "week9_pilot_summary.json"),
     ):
         shutil.copy2(source, target)
     print("\nDone. Open results/README.md for the findings; details are in results/run.log.", flush=True)
