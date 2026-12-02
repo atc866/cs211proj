@@ -3,24 +3,84 @@
   "screening_candidates_reviewed": 6931,
   "review_status_counts": {
     "confirmed": 1,
-    "unresolved": 3901,
-    "rejected": 3029
+    "unresolved": 3892,
+    "rejected": 3038
   },
+  "confirmed_weakness_count": 1,
+  "potential_weakness_leads_unresolved": 3892,
+  "screening_leads_rejected": 3038,
+  "weakness_categories": [
+    "Ambiguity from reused name",
+    "Conflict",
+    "Functional domain mismatch",
+    "Functional-operational compatibility",
+    "Operational order or exception",
+    "Redundancy or overlap"
+  ],
+  "weakness_category_status_counts": {
+    "Ambiguity from reused name::rejected": 48,
+    "Conflict::confirmed": 1,
+    "Functional domain mismatch::rejected": 2781,
+    "Functional-operational compatibility::rejected": 3,
+    "Functional-operational compatibility::unresolved": 3789,
+    "Operational order or exception::rejected": 6,
+    "Operational order or exception::unresolved": 103,
+    "Redundancy or overlap::rejected": 200
+  },
+  "impact_severity_counts": {
+    "High, scenario-specific": 1,
+    "unassigned": 3892,
+    "not applicable": 3038
+  },
+  "manually_checked_screening_leads": 9,
   "finding_type_status_counts": {
-    "functional_requirement_operational_rule_candidate::unresolved": 3792,
+    "functional_requirement_operational_rule_candidate::rejected": 3,
+    "functional_requirement_operational_rule_candidate::unresolved": 3789,
     "known_example_conflict_retrieved::confirmed": 1,
-    "operational_rule_order_or_exception_candidate::unresolved": 109,
+    "operational_rule_order_or_exception_candidate::rejected": 6,
+    "operational_rule_order_or_exception_candidate::unresolved": 103,
     "possible_ambiguity_from_reused_name::rejected": 48,
     "possible_functional_domain_mismatch::rejected": 2781,
     "potential_redundancy_or_overlap::rejected": 200
   },
   "confirmed_findings": 1,
   "confirmed_finding_basis": "The single confirmed finding is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2.",
-  "unresolved_findings": 3901,
-  "rejected_screening_leads": 3029,
+  "unresolved_findings": 3892,
+  "rejected_screening_leads": 3038,
   "evidence_records": 6931,
   "unique_affected_candidates_with_week6_packs": 2311,
   "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
+  "advisor_seed_outside_screen": {
+    "seed_id": "TA-BEAM-001",
+    "status": "unvalidated, outside the 6,931 generated leads",
+    "fields_to_check": [
+      "ssb-ToMeasure",
+      "includeBeamMeasurements",
+      "reportQuantityRS-Indexes",
+      "ssb-PositionsInBurst"
+    ],
+    "clauses_to_check": [
+      "5.5.3.1",
+      "5.5.3.2",
+      "5.5.3.3",
+      "5.5.3.3a",
+      "5.5.5.1",
+      "5.5.5.2",
+      "5.7.8.2a",
+      "6.3.2"
+    ],
+    "category": "possible measurement/reporting coverage or cross-track compatibility issue",
+    "impact_domain": "mobility continuity / availability",
+    "potential_severity": "high if the stated causal chain is demonstrated; unassigned pending validation",
+    "scenario": "A configured SSB bitmap omits a viable neighbor's SSB, no configured CSI-RS or other measurement path supplies equivalent results, a required measurement report is delayed, and the serving link fails before handover.",
+    "current_spec_check": "TS 38.331 v19.3.0 clause 6.3.2 describes ssb-ToMeasure as the set of SS blocks to measure and says absent configuration means measure all. The same clause describes includeBeamMeasurements as controlling whether per-beam measurements are included in results. Clauses 5.5.3.1 and 5.5.5.2 distinguish cell measurement derivation from optional per-beam report content. This does not yet establish that the UE lacks valid SSB1 measurements or that the network has no alternate path.",
+    "external_checks_needed": [
+      "TS 38.215 measurement definitions",
+      "TS 38.133 performance requirements",
+      "full applicable MeasurementReport configuration and network reporting criteria"
+    ],
+    "reason_not_counted": "The current automated screen emitted no lead containing includeBeamMeasurements. The scenario was supplied as an advisor review hypothesis and is tracked separately until its fields, bitmap semantics, applicability, and alternative measurement/report paths are checked."
+  },
   "interpretation": "Every Week 7 screening row received a disposition and an evidence-chain record. Rejected means the specific weakness claim is not supported by the lead evidence under the Project J definition; unresolved means additional semantic or scope evidence is needed. Confirmed counts only the demonstrated project example.",
   "outputs": {
     "reviewed_findings": "reviewed_findings.csv.gz",

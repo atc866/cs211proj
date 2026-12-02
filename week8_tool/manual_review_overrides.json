@@ -1,0 +1,99 @@
+{
+  "source_snapshot": "TS 38.331 v19.3.0 local clause index",
+  "reviewed_pairs": [
+    {
+      "candidate_ids": ["W4-1185786e57fd4f59", "W4-2efb978aa5e03c99"],
+      "status": "rejected",
+      "category": "operational order / scope lead",
+      "clauses": ["5.3.5.6.5", "5.3.5.6.7"],
+      "reasoning": "The DRB re-establishment and MRB recovery fields belong to different bearer types. Their co-occurrence across a broad procedure clause does not establish two rules acting on the same bearer.",
+      "consequence": "No conflicting state or security effect is established for one bearer by this pair.",
+      "basis": "Manually checked the complete bearer-specific procedure branches and candidate field paths."
+    },
+    {
+      "candidate_ids": ["W4-1185786e57fd4f59", "W4-9163686d7bc3cae1"],
+      "status": "rejected",
+      "category": "operational order / exception lead",
+      "clauses": ["5.3.5.6.5", "5.3.5.6.7"],
+      "reasoning": "For a DRB, clause 5.3.5.6.5 explicitly tests `reestablishPDCP` and then uses `else, if recoverPDCP is set`. The procedure states which action applies when both flags are present; it does not leave an unresolved order or conflicting action.",
+      "consequence": "The evidence does not establish a PDCP continuity, data integrity, or security weakness.",
+      "basis": "Manually checked the full DRB procedure branch, its `else, if` precedence, and the two DRB field paths."
+    },
+    {
+      "candidate_ids": ["W4-2cad21c2c224364b", "W4-2efb978aa5e03c99"],
+      "status": "rejected",
+      "category": "operational order / scope lead",
+      "clauses": ["5.3.5.6.3", "5.3.5.6.7"],
+      "reasoning": "The SRB re-establishment field and MRB recovery field govern different bearer types. The shared procedure retrieval does not show both rules applying to the same bearer.",
+      "consequence": "No same-bearer conflict is established by this pair.",
+      "basis": "Manually checked the complete SRB and MRB procedure branches and candidate field paths."
+    },
+    {
+      "candidate_ids": ["W4-2cad21c2c224364b", "W4-9163686d7bc3cae1"],
+      "status": "rejected",
+      "category": "operational order / scope lead",
+      "clauses": ["5.3.5.6.3", "5.3.5.6.5"],
+      "reasoning": "The SRB re-establishment field and DRB recovery field govern different bearer types. The shared procedure retrieval does not show both rules applying to the same bearer.",
+      "consequence": "No same-bearer conflict is established by this pair.",
+      "basis": "Manually checked the complete SRB and DRB procedure branches and candidate field paths."
+    },
+    {
+      "candidate_ids": ["W4-2efb978aa5e03c99", "W4-5fd8a71964c2c6c0"],
+      "status": "rejected",
+      "category": "operational order / scope lead",
+      "clauses": ["5.3.5.6.7"],
+      "reasoning": "The two fields are the MRB re-establishment and recovery controls in the same bearer-specific procedure. The procedure explicitly selects re-establishment first and checks recovery in an `else, if` branch.",
+      "consequence": "The retrieved rule does not show an ambiguous or contradictory action for the MRB.",
+      "basis": "Manually checked the full MRB procedure branch, its `else, if` precedence, and the MRB field paths."
+    },
+    {
+      "candidate_ids": ["W4-5fd8a71964c2c6c0", "W4-9163686d7bc3cae1"],
+      "status": "rejected",
+      "category": "operational order / scope lead",
+      "clauses": ["5.3.5.6.5", "5.3.5.6.7"],
+      "reasoning": "The MRB re-establishment field and DRB recovery field govern different bearer types. The shared procedure retrieval does not show both rules applying to the same bearer.",
+      "consequence": "No same-bearer conflict is established by this pair.",
+      "basis": "Manually checked the complete MRB and DRB procedure branches and candidate field paths."
+    },
+    {
+      "candidate_ids": ["W4-00cb42d89bc1224e", "W4-5f360b8d895924d8"],
+      "status": "rejected",
+      "category": "cross-track compatibility lead",
+      "clauses": ["5.3.5.5.6", "5.3.5.5.7"],
+      "reasoning": "The procedures select the configured RLF timers when the IE is set up and use SIB1 `ue-TimersAndConstants` when it is released or not configured. The DAPS branches specify the target-cell-group case. These conditions define a fallback rather than incompatible simultaneous values.",
+      "consequence": "No timer-selection conflict or direct radio-link failure weakness is established by this pair.",
+      "basis": "Manually checked both complete RLF timer and SpCell configuration clauses, including setup, release, absent, and DAPS branches."
+    },
+    {
+      "candidate_ids": ["W4-459ff074632993e1", "W4-ae93c9074a4950df"],
+      "status": "rejected",
+      "category": "cross-track compatibility lead",
+      "clauses": ["5.2.2.4.1", "5.5.5.1"],
+      "reasoning": "The UE applies `pdcch-ConfigSIB1` and `ssb-SubcarrierOffset` together as values received in the MIB. The CGI report also carries both from the same MIB when SIB1 is not broadcast. Joint use is expected; the lead does not show inconsistent values or competing requirements.",
+      "consequence": "Although inconsistent MIB configuration could impede SIB1 acquisition, this pair does not establish such a specification weakness.",
+      "basis": "Manually checked the complete MIB reception procedure, its SIB1 acquisition branches, the no-SIB1 reporting branch, and both field paths."
+    },
+    {
+      "candidate_ids": ["W4-3c487025b747b5c4", "W4-c6bd59df96241089"],
+      "status": "rejected",
+      "category": "cross-track compatibility lead",
+      "clauses": ["5.3.8.3", "5.3.11"],
+      "reasoning": "`cellReselectionPriorities` controls cell selection priority, while `waitTime` starts T302 and informs upper layers that access barring applies. The release procedure specifies both actions separately; neither cancels or contradicts the other.",
+      "consequence": "The wait timer can delay new access attempts by design. The retrieved pair does not establish an unintended access outage or conflicting cell selection rule.",
+      "basis": "Manually checked the full RRCRelease handling and RRC_IDLE transition branches for both fields."
+    }
+  ],
+  "advisor_seed_outside_screen": {
+    "seed_id": "TA-BEAM-001",
+    "status": "unvalidated, outside the 6,931 generated leads",
+    "fields_to_check": ["ssb-ToMeasure", "includeBeamMeasurements", "reportQuantityRS-Indexes", "ssb-PositionsInBurst"],
+    "clauses_to_check": ["5.5.3.1", "5.5.3.2", "5.5.3.3", "5.5.3.3a", "5.5.5.1", "5.5.5.2", "5.7.8.2a", "6.3.2"],
+    "category": "possible measurement/reporting coverage or cross-track compatibility issue",
+    "impact_domain": "mobility continuity / availability",
+    "potential_severity": "high if the stated causal chain is demonstrated; unassigned pending validation",
+    "scenario": "A configured SSB bitmap omits a viable neighbor's SSB, no configured CSI-RS or other measurement path supplies equivalent results, a required measurement report is delayed, and the serving link fails before handover.",
+    "current_spec_check": "TS 38.331 v19.3.0 clause 6.3.2 describes ssb-ToMeasure as the set of SS blocks to measure and says absent configuration means measure all. The same clause describes includeBeamMeasurements as controlling whether per-beam measurements are included in results. Clauses 5.5.3.1 and 5.5.5.2 distinguish cell measurement derivation from optional per-beam report content. This does not yet establish that the UE lacks valid SSB1 measurements or that the network has no alternate path.",
+    "external_checks_needed": ["TS 38.215 measurement definitions", "TS 38.133 performance requirements", "full applicable MeasurementReport configuration and network reporting criteria"],
+    "reason_not_counted": "The current automated screen emitted no lead containing includeBeamMeasurements. The scenario was supplied as an advisor review hypothesis and is tracked separately until its fields, bitmap semantics, applicability, and alternative measurement/report paths are checked."
+  }
+}

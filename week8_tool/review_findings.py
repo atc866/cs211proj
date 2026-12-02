@@ -23,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "week8_tool" / "output"
 W7 = ROOT / "week7_tool" / "output"
+MANUAL_REVIEW = ROOT / "week8_tool" / "manual_review_overrides.json"
 
 csv.field_size_limit(100_000_000)
 VERSION = re.compile(r"-(?:r\d+|v\d{3,4})$", re.I)
@@ -153,6 +154,16 @@ def disposition(row, a, b):
         "review_basis": "Conservative fallback; no unsupported disposition made.",
     }
 
+
+WEAKNESS_CATEGORIES = {
+    "known_example_conflict_retrieved": "Conflict",
+    "functional_requirement_operational_rule_candidate": "Functional-operational compatibility",
+    "operational_rule_order_or_exception_candidate": "Operational order or exception",
+    "possible_ambiguity_from_reused_name": "Ambiguity from reused name",
+    "potential_redundancy_or_overlap": "Redundancy or overlap",
+    "possible_functional_domain_mismatch": "Functional domain mismatch",
+}
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--week7-output", type=Path, default=W7)
@@ -160,6 +171,15 @@ def main():
     ap.add_argument("--out", type=Path, default=OUT)
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
+
+    manual_data = json.loads(MANUAL_REVIEW.read_text(encoding="utf-8"))
+    manual_by_pair = {
+        tuple(sorted(item["candidate_ids"])): item
+        for item in manual_data["reviewed_pairs"]
+    }
+    if len(manual_by_pair) != len(manual_data["reviewed_pairs"]):
+        raise ValueError("Duplicate candidate pair in manual review file")
+    matched_manual_pairs = set()
 
     candidates = json.loads((ROOT / "week4_tool" / "output_complete" / "inventory.json").read_text(encoding="utf-8"))["candidates"]
     candidate_by_id = {c["candidate_id"]: c for c in candidates}
@@ -203,6 +223,17 @@ def main():
         pa, pb = procedures.get(a_id, {}), procedures.get(b_id, {})
         pack_a, pack_b = packs.get(a_id, {}), packs.get(b_id, {})
         decision = disposition(lead, a, b)
+        pair_key = tuple(sorted((a_id, b_id)))
+        manual = manual_by_pair.get(pair_key)
+        if manual:
+            matched_manual_pairs.add(pair_key)
+            decision = {
+                "status": manual["status"],
+                "scenario": "Manual source review checked the candidate relationship against the cited complete procedure clauses.",
+                "reasoning": manual["reasoning"],
+                "consequence": manual["consequence"],
+                "review_basis": manual["basis"],
+            }
 
         clause_ids = []
         for value in (lead.get("clauses", ""), lead.get("shared_procedure_clauses", ""),
@@ -261,6 +292,7 @@ def main():
         evidence_chain = {
             "finding_id": fid,
             "finding_type": lead.get("finding_type", ""),
+            "weakness_category": WEAKNESS_CATEGORIES.get(lead.get("finding_type", ""), "Other screening lead"),
             "review_status": decision["status"],
             "screening_trigger": lead.get("reason", ""),
             "affected_parameters": [parameter_record(a_id, a, ca, pa, pack_a),
@@ -271,6 +303,8 @@ def main():
             "applicable_scenario": decision["scenario"],
             "potential_consequence": decision["consequence"],
             "review_basis": decision["review_basis"],
+            "manual_validation_status": "manually checked against complete local source clauses" if manual else "not manually checked",
+            "manual_checked_clauses": manual["clauses"] if manual else [],
             "redundancy_merge_or_removal": (decision["consequence"] if lead.get("finding_type") == "potential_redundancy_or_overlap" else "Not applicable."),
             "limits": "Screening outputs provide candidate relationships. Full source clauses and referenced external specifications remain authoritative; the local external-spec snapshot is incomplete.",
         }
@@ -279,6 +313,12 @@ def main():
             "finding_id": fid,
             "review_status": decision["status"],
             "finding_type": lead.get("finding_type", ""),
+            "weakness_category": WEAKNESS_CATEGORIES.get(lead.get("finding_type", ""), "Other screening lead"),
+            "impact_domain": "availability / cell access" if decision["status"] == "confirmed" else "not assessed" if decision["status"] == "unresolved" else "not applicable",
+            "impact_severity": "High, scenario-specific" if decision["status"] == "confirmed" else "unassigned" if decision["status"] == "unresolved" else "not applicable",
+            "impact_assessment_status": "source-checked impact" if decision["status"] == "confirmed" else "requires an applicable scenario" if decision["status"] == "unresolved" else "no weakness impact assigned",
+            "manual_validation_status": "manually checked against complete local source clauses" if manual else "not manually checked",
+            "manual_checked_clauses": ";".join(manual["clauses"]) if manual else "",
             "candidate_a": a_id,
             "field_a": a.get("field", lead.get("field_a", "")),
             "structure_a": a.get("structure", ""),
@@ -317,10 +357,22 @@ def main():
 
     counts = Counter(r["review_status"] for r in table_rows)
     type_counts = Counter((r["finding_type"], r["review_status"]) for r in table_rows)
+    category_counts = Counter((r["weakness_category"], r["review_status"]) for r in table_rows)
+    severity_counts = Counter(r["impact_severity"] for r in table_rows)
+    if matched_manual_pairs != set(manual_by_pair):
+        missing = sorted(set(manual_by_pair) - matched_manual_pairs)
+        raise ValueError(f"Manual review pairs missing from this screening build: {missing}")
     report = {
         "week": 8,
         "screening_candidates_reviewed": len(table_rows),
         "review_status_counts": dict(counts),
+        "confirmed_weakness_count": counts["confirmed"],
+        "potential_weakness_leads_unresolved": counts["unresolved"],
+        "screening_leads_rejected": counts["rejected"],
+        "weakness_categories": sorted({r["weakness_category"] for r in table_rows}),
+        "weakness_category_status_counts": {f"{k[0]}::{k[1]}": v for k, v in sorted(category_counts.items())},
+        "impact_severity_counts": dict(severity_counts),
+        "manually_checked_screening_leads": len(matched_manual_pairs),
         "finding_type_status_counts": {f"{k[0]}::{k[1]}": v for k, v in sorted(type_counts.items())},
         "confirmed_findings": counts["confirmed"],
         "confirmed_finding_basis": "The single confirmed finding is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2.",
@@ -329,6 +381,7 @@ def main():
         "evidence_records": len(evidence_rows),
         "unique_affected_candidates_with_week6_packs": len(w6_by_id),
         "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
+        "advisor_seed_outside_screen": manual_data["advisor_seed_outside_screen"],
         "interpretation": "Every Week 7 screening row received a disposition and an evidence-chain record. Rejected means the specific weakness claim is not supported by the lead evidence under the Project J definition; unresolved means additional semantic or scope evidence is needed. Confirmed counts only the demonstrated project example.",
         "outputs": {"reviewed_findings": "reviewed_findings.csv.gz", "evidence_chains": "review_evidence.jsonl.gz"},
     }

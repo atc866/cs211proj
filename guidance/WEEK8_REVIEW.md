@@ -1,39 +1,22 @@
-# Week 8 review status
+# Week 8 review and evidence chains
 
-## Work completed
-
-1. Ran the Week 7 tool over the complete 6,968-candidate inventory. Updated its
-   procedure matcher to skip bare generic aliases such as `one`, `start`, and
-   `time`, which were causing accidental text-co-occurrence leads. Exact
-   versioned names remain matchable.
-2. Rebuilt the candidate findings and reran the Week 7 consistency audit.
-3. Applied the deck's weakness definitions to every generated screening row
-   and created a reviewed findings table plus a detailed evidence-chain record
-   for each row.
+Week 8 applies the Week 7 screening results to every emitted lead, assigns a reasoned disposition, and preserves the evidence behind the decision.
 
 ## Current dispositions
 
-The latest build contained 6,931 screening rows:
+The latest screen contains **6,931 candidate leads**:
 
-| Disposition | Count | Basis |
+| Disposition | Count | Meaning |
 |---|---:|---|
-| Confirmed | 1 | eRedCap barring rules checked against clauses 6.2.2 and 5.2.2.4.2 |
-| Rejected | 3,029 | 48 reused-name leads, 200 distinct-path similarity leads, and 2,781 cross-container domain-difference leads did not establish a weakness under the project definitions |
-| Unresolved | 3,901 | 3,792 functional/operational co-use leads and 109 ordering/exception leads need a specific applicability and semantic comparison |
+| Confirmed | 1 | One bounded conflict is supported by the current evidence. |
+| Unresolved | 3,892 | A relationship was found, but applicability or a conflicting outcome is not established. |
+| Rejected | 3,038 | The lead does not meet the project's weakness definition based on the reviewed evidence. |
 
-Each table row records the affected parameters, candidate scenario or the
-reason a scenario is not established, source clauses/passages, reasoning,
-potential consequence, review basis, and a link to a detailed evidence-chain
-record. For redundancy leads, it records the merge/removal decision and what
-branch-specific behavior must be preserved.
+The category breakdown and impact rubric are in [WEAKNESS_ANALYSIS.md](WEAKNESS_ANALYSIS.md). Nine specific leads were manually checked against complete local TS 38.331 branches and rejected. They are recorded in `week8_tool/manual_review_overrides.json`. The advisor's beam-measurement scenario is tracked separately because it was not one of the generated leads and is not yet validated.
 
-The confirmed item is the only lead with direct conflicting behavior shown by
-the present evidence. The unresolved status is not a claim that a defect
-exists; it means the available text and automated relationship are
-insufficient to confirm or reject the issue. This is an AI-assisted review,
-not a 3GPP expert certification.
+## Rebuild
 
-## Rebuild and inspect
+From the repository root:
 
 ```sh
 python3 week6_tool/build_evidence_packs.py
@@ -42,18 +25,15 @@ python3 week7_tool/audit_outputs.py
 python3 week8_tool/review_findings.py
 ```
 
-Open `week8_tool/output/reviewed_findings.csv` in a spreadsheet for all rows.
-Use its `finding_id` to locate the matching record in
-`week8_tool/output/review_evidence.jsonl.gz`. `review_report.json` summarizes
-counts by status and finding type.
+## Outputs
 
-## Known source limits
+- `week8_tool/output/reviewed_findings.csv.gz`: compact table with one row per lead.
+- `week8_tool/output/reviewed_findings.csv`: uncompressed local convenience copy.
+- `week8_tool/output/review_evidence.jsonl.gz`: detailed evidence chain keyed by `finding_id`.
+- `week8_tool/output/review_report.json`: totals by disposition, category, and impact status.
 
-- The local specification is TS 38.331 v19.3.0. All external references are
-  not loaded as full text; TS 24.501 has only lexical matching support.
-- Two detected internal citations (`5.3.5.16.1.3` and `5.8.9.1a.3.1`) have no
-  target heading in the supplied source snapshot. Their nearest parents and
-  source excerpts are recorded in the Week 6 resolver output.
-- The 3,901 unresolved leads remain in the table with evidence chains and
-  hypothetical consequences. The current data does not support marking them
-  confirmed.
+A confirmed item requires evidence that incompatible applicable behavior occurs in one valid scenario. Ambiguity requires materially different interpretations without a rule to choose; redundancy requires no independent effect in the relevant scope. Similar names or cross-container differences alone are insufficient. Unresolved does not mean a defect exists, and hypothetical consequences are not assigned severity.
+
+## Limits
+
+The source snapshot is TS 38.331 v19.3.0. Other specification texts are not all loaded, and two internal reference targets lack headings in the supplied snapshot. The review is traceable but is not an independent 3GPP expert certification. See the weakness analysis for the specific external-source and scenario gaps.
