@@ -1,0 +1,2 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-98eefec36b0d2d0a,OverheatingAssistanceConfig,overheatingIndicationProhibitTimer,5.7.4,UE Assistance Information,5.7.4,UE Assistance Information,needs_context,classification_reference,5.7.4

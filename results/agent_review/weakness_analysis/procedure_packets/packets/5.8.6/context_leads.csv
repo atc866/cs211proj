@@ -1,0 +1,4 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-cda8ecc5654a1191,SIB12-r16,segmentContainer-r16,5.8.6,Sidelink synchronisation reference,5.8.6.2,Selection and reselection of synchronisation reference,needs_context,container,SIB12
+W4-070f97e3b95b7a46,SIB12-r16,segmentNumber-r16,5.8.6,Sidelink synchronisation reference,5.8.6.2,Selection and reselection of synchronisation reference,needs_context,container,SIB12
+W4-fb081341dd2cbd89,SIB12-r16,segmentType-r16,5.8.6,Sidelink synchronisation reference,5.8.6.2,Selection and reselection of synchronisation reference,needs_context,container,SIB12

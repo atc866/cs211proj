@@ -1,0 +1,404 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-4ced10bb153cc910,CAG-IdentityInfo-r16,cag-Identity-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-Identity
+W4-4245999223c8424c,CAG-IdentityInfo-r16,manualCAGselectionAllowed-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-Identity
+W4-e07a37e15b7f8596,CarrierFreqEUTRA,allowedMeasBandwidth,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-92224f92c2fb6097,CarrierFreqEUTRA,eutra-ExcludedCellList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-c90877b75531c9ec,CarrierFreqEUTRA,eutra-multiBandInfoList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-82bd0d7026721186,CarrierFreqEUTRA,p-MaxEUTRA,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-63a9c1a8dac0f57f,CarrierFreqEUTRA,q-QualMin,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-d1b84d96008d85df,CarrierFreqEUTRA,q-RxLevMin,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-ad1731858af359e0,CarrierFreqEUTRA,threshX-High,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-1a178023b8883bdd,CarrierFreqEUTRA,threshX-Low,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-3b9545b730851b8e,CarrierFreqEUTRA,threshX-Q,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-f68ec69199941ef8,CarrierFreqEUTRA,threshX-Q.threshX-HighQ,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-41d65af70ddf02c3,CarrierFreqEUTRA,threshX-Q.threshX-LowQ,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-f217b59b9d14f738,CarrierFreqEUTRA-v1610,highSpeedEUTRACarrier-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-fbebbea17c0fb7db,CarrierFreqEUTRA-v1700,eutra-FreqNeighHSDN-CellList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-c60234699564c496,CarrierFreqEUTRA-v1800,tn-AreaIdList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-20e496be93f81073,CarrierFreqIoT-r19,carrierFreqOffset-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.30,Actions upon reception of SIB28,needs_context,container,SIB28
+W4-6782da5983849556,CGI-Info-Logging-r16,plmn-Identity-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,shared_field_name,plmn-Identity
+W4-9065d49c93093047,CGI-InfoNR,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,frequencyBandList
+W4-9065d49c93093047,CGI-InfoNR,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,frequencyBandList
+W4-9065d49c93093047,CGI-InfoNR,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,frequencyBandList
+W4-65551b9de0d01e9f,CGI-InfoNR,npn-IdentityInfoList-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,npn-IdentityInfoList
+W4-9157571872b7427f,CodebookConfig,codebookType.type2.numberOfBeams,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-79dd960b06908342,CodebookConfig,codebookType.type2.phaseAlphabetSize,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-94f5932a3db3a4bd,CodebookConfig,codebookType.type2.subbandAmplitude,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-753c36a8a0b04504,CodebookConfig-r18,codebookType.type2.typeII-CJT-PortSelection-r18.paramCombination-CJT-PS-alpha-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-9384af2311ecc833,CodebookConfig-r18,codebookType.type2.typeII-CJT-PortSelection-r18.paramCombination-CJT-PS-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-a6b36cc7a383f2ef,CodebookConfig-r18,codebookType.type2.typeII-CJT-PortSelection-r18.valueOfN-CJT-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-1d48d93b328d0608,CodebookConfig-r18,codebookType.type2.typeII-CJT-r18.n1-n2-codebookSubsetRestrictionList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-6ba5374b3656c89c,CodebookConfig-r18,codebookType.type2.typeII-CJT-r18.paramCombination-CJT-L-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-91cb418683edf293,CodebookConfig-r18,codebookType.type2.typeII-CJT-r18.paramCombination-CJT-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-298e6816f4360a92,CodebookConfig-r18,codebookType.type2.typeII-DopplerPortSelection-r18.paramCombinationDoppler-PS-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-6b92aea8f00ee1f8,CodebookConfig-r18,codebookType.type2.typeII-DopplerPortSelection-r18.valueOfN-Doppler-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,type2
+W4-669063d1c8150ead,CondTriggerConfig-r16,condEventId.condEventT1-r17.duration-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,shared_field_name,duration
+W4-bb64b7cb29ff7ca4,ControlResourceSet,duration,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,shared_field_name,duration
+W4-ea558eef5f0b6c96,CoverageAreaInfo-r18,tn-DistanceRadius-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.27,Actions upon reception of SIB25,needs_context,container,SIB25
+W4-44f35135a02a212f,EUTRA-FreqNeighCellInfo,dummy,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-256ac35ed3527eef,EUTRA-FreqNeighCellInfo,q-QualMinOffsetCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-477c17c0ef1579cb,EUTRA-FreqNeighCellInfo,q-RxLevMinOffsetCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-492c77697a4b1b3f,FrequencyInfoUL,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,frequencyBandList
+W4-492c77697a4b1b3f,FrequencyInfoUL,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,frequencyBandList
+W4-492c77697a4b1b3f,FrequencyInfoUL,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,frequencyBandList
+W4-bb3fcdb2ad6dfb22,FrequencyInfoUL,p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,p-Max
+W4-bb3fcdb2ad6dfb22,FrequencyInfoUL,p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,p-Max
+W4-bb3fcdb2ad6dfb22,FrequencyInfoUL,p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,p-Max
+W4-a49c55f4bfbcd059,GINs-PerSNPN-r17,supportedGINs-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.20,Actions upon reception of SIB18,needs_context,container,SIB18
+W4-e78a09626c9712e8,IntendedServiceAreaInfo-r19,areaCoordinates-r19.circleArea-r19.radius-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.29,Actions upon reception of SIB27,needs_context,container,SIB27
+W4-810b29153fd1506d,IntendedServiceAreaInfo-r19,areaCoordinates-r19.polygonArea-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.29,Actions upon reception of SIB27,needs_context,container,SIB27
+W4-4abb17013eedef3b,InterFreqCAG-CellListPerPLMN-r16,plmn-IdentityIndex-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-7e699a6b763ff63e,InterFreqCarrierFreqInfo,absThreshSS-BlocksConsolidation,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-912640b9beb75ecc,InterFreqCarrierFreqInfo,deriveSSB-IndexFromCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-7a5ab5bb824bd847,InterFreqCarrierFreqInfo,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,frequencyBandList
+W4-7a5ab5bb824bd847,InterFreqCarrierFreqInfo,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,frequencyBandList
+W4-7a5ab5bb824bd847,InterFreqCarrierFreqInfo,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,frequencyBandList
+W4-93dc741f7359340b,InterFreqCarrierFreqInfo,interFreqExcludedCellList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-8afcf9d2ce774602,InterFreqCarrierFreqInfo,nrofSS-BlocksToAverage,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-3c240efd216ca8e7,InterFreqCarrierFreqInfo,p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,p-Max
+W4-3c240efd216ca8e7,InterFreqCarrierFreqInfo,p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,p-Max
+W4-3c240efd216ca8e7,InterFreqCarrierFreqInfo,p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,p-Max
+W4-c6585d349f7c5ef3,InterFreqCarrierFreqInfo,q-OffsetFreq,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-9762f69af6428156,InterFreqCarrierFreqInfo,q-QualMin,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-b758114a1f676ecc,InterFreqCarrierFreqInfo,q-RxLevMin,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-92032bb2ff2db502,InterFreqCarrierFreqInfo,q-RxLevMinSUL,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-0d4ecdd7b0cd41a4,InterFreqCarrierFreqInfo,smtc,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-4af4a173d311d727,InterFreqCarrierFreqInfo,ssb-ToMeasure,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-88c41e9f4d728954,InterFreqCarrierFreqInfo,ssbSubcarrierSpacing,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-23b1df82939e3e35,InterFreqCarrierFreqInfo,t-ReselectionNR,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-29af867a2a964e7b,InterFreqCarrierFreqInfo,t-ReselectionNR-SF,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-1ecfa1b241abc033,InterFreqCarrierFreqInfo,threshX-HighP,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-9d9f275aae9de5ea,InterFreqCarrierFreqInfo,threshX-LowP,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-a19d2128f13d87b8,InterFreqCarrierFreqInfo,threshX-Q,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-9b87924cfc933706,InterFreqCarrierFreqInfo,threshX-Q.threshX-HighQ,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-bc5e67e968be4a3b,InterFreqCarrierFreqInfo,threshX-Q.threshX-LowQ,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-7941b1c810218473,InterFreqCarrierFreqInfo-v1610,interFreqAllowedCellList-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-743d36b603b39c80,InterFreqCarrierFreqInfo-v1610,interFreqCAG-CellList-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-1716ea40e2f613af,InterFreqCarrierFreqInfo-v1610,smtc2-LP-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-2110fb7be35169de,InterFreqCarrierFreqInfo-v1610,ssb-PositionQCL-Common-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-3e43cf917778f042,InterFreqCarrierFreqInfo-v1700,highSpeedMeasInterFreq-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-24829e771036a84b,InterFreqCarrierFreqInfo-v1700,interFreqNeighCellList-v1710,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-6b7b8f5976c53040,InterFreqCarrierFreqInfo-v1700,interFreqNeighHSDN-CellList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-746e337fe16df2b6,InterFreqCarrierFreqInfo-v1700,ssb-PositionQCL-Common-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-7d58b921828687f4,InterFreqCarrierFreqInfo-v1720,smtc4list-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-98936e65b470ff1d,InterFreqCarrierFreqInfo-v1730,channelAccessMode2-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-a7e47db3bf00339a,InterFreqCarrierFreqInfo-v1800,dl-CarrierFreq-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-9acaa65b1869f698,InterFreqCarrierFreqInfo-v1800,frequencyBandList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,frequencyBandList
+W4-9acaa65b1869f698,InterFreqCarrierFreqInfo-v1800,frequencyBandList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,frequencyBandList
+W4-9acaa65b1869f698,InterFreqCarrierFreqInfo-v1800,frequencyBandList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,frequencyBandList
+W4-2a6f68f7bd142f68,InterFreqCarrierFreqInfo-v1800,frequencyBandListAerial-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,frequencyBandListAerial
+W4-2a6f68f7bd142f68,InterFreqCarrierFreqInfo-v1800,frequencyBandListAerial-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,frequencyBandListAerial
+W4-124ca7381390849f,InterFreqCarrierFreqInfo-v1800,mobileIAB-CellList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-a603268690565c09,InterFreqCarrierFreqInfo-v1800,mobileIAB-Freq-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-d5b6294a9eb7d8b8,InterFreqCarrierFreqInfo-v1800,tn-AreaIdList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-5991b3179e98222e,InterFreqCarrierFreqInfo-v1900,interFreqOD-SIB1-ExcludedCellList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-1a3c2ddf22600c8c,InterFreqCarrierFreqInfo-v1900,od-SIB1-cellReselectionPriority-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-b0694357df51441b,InterFreqCarrierFreqInfo-v1900,od-SIB1-cellReselectionSubPriority-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-1ad073169434607e,InterFreqCarrierFreqInfo-v1900,refLocMapList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-027f1adce2882992,InterFreqCarrierFreqInfo-v1900,refLocOffset-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-77b704eadaf6c5c5,InterFreqCarrierFreqInfo-v1900,smtc5list-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-85e31bb1f7e287f3,InterFreqCarrierFreqInfo-v1900,ssb-ToMeasureAltitudeBasedList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-b03cc3078a564685,InterFreqCarrierFreqInfo-v1900,uav-PrioritizedFrequency-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-48ecdbf6fe69e49d,InterFreqCarrierFreqInfo-v1900,uav-PrioritizedFrequencyAltitudeRange-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-3c4138e0d6323f7e,InterFreqNeighCellInfo,q-OffsetCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-44a06c7ff04f0cf0,InterFreqNeighCellInfo,q-QualMinOffsetCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-a17218e4053d2e4c,InterFreqNeighCellInfo,q-RxLevMinOffsetCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-e2af6eadfe10ee98,InterFreqNeighCellInfo,q-RxLevMinOffsetCellSUL,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-f2641d4732b94bf1,InterFreqNeighCellInfo-v1610,ssb-PositionQCL-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-a26dd560b8eedd7d,InterFreqNeighCellInfo-v1710,ssb-PositionQCL-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-6eaaa4ca93305027,IntraFreqCAG-CellListPerPLMN-r16,plmn-IdentityIndex-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-cfe5b1229abe1e83,IntraFreqNeighCellInfo,q-OffsetCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-1cce6d700223c0a6,IntraFreqNeighCellInfo,q-QualMinOffsetCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-8b120417811877fa,IntraFreqNeighCellInfo,q-RxLevMinOffsetCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-e52817cb2a84ce5d,IntraFreqNeighCellInfo,q-RxLevMinOffsetCellSUL,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-9e8d70fbbec03344,IntraFreqNeighCellInfo-v1610,ssb-PositionQCL-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-5d6940736967edd7,IntraFreqNeighCellInfo-v1710,ssb-PositionQCL-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-9d93e05d6750a139,MCCH-Config-r17,mcch-ModificationPeriod-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.22,Actions upon reception of SIB20,needs_context,container,SIB20
+W4-5a162b11db75dc8a,MCCH-Config-r17,mcch-RepetitionPeriodAndOffset-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.22,Actions upon reception of SIB20,needs_context,container,SIB20
+W4-7f70024f09a850ae,MCCH-Config-r17,mcch-WindowDuration-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.22,Actions upon reception of SIB20,needs_context,container,SIB20
+W4-055ea0053e1ad587,MCCH-Config-r17,mcch-WindowStartSlot-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.22,Actions upon reception of SIB20,needs_context,container,SIB20
+W4-b0fcca827430069e,MeasIdleCarrierNR-r16,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,frequencyBandList
+W4-b0fcca827430069e,MeasIdleCarrierNR-r16,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,frequencyBandList
+W4-b0fcca827430069e,MeasIdleCarrierNR-r16,frequencyBandList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,frequencyBandList
+W4-3d0d5e0ae9fbe849,MobilityStateParameters,n-CellChangeHigh,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-90ff564d77ea8724,MobilityStateParameters,n-CellChangeMedium,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-7d1efdaac6f326cb,MobilityStateParameters,t-Evaluation,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-a41a5b264df23774,MobilityStateParameters,t-HystNormal,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-1c116316eeabed61,NPN-Identity-r16,pni-npn-r16.cag-IdentityList-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-Identity
+W4-6b13b60ba65c6a18,NPN-Identity-r16,snpn-r16.nid-List-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-Identity
+W4-5730c761bda27624,NPN-IdentityInfo-r16,cellReservedForOperatorUse-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-IdentityInfoList
+W4-17753b6da4f62126,NPN-IdentityInfo-r16,iab-Support-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,iab-Support
+W4-17753b6da4f62126,NPN-IdentityInfo-r16,iab-Support-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-IdentityInfoList
+W4-7e1023dfbabeb3e7,NPN-IdentityInfo-r16,mobileIAB-Support-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,mobileIAB-Support
+W4-7e1023dfbabeb3e7,NPN-IdentityInfo-r16,mobileIAB-Support-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-IdentityInfoList
+W4-2952faa5392a50ed,NPN-IdentityInfo-r16,npn-IdentityList-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-IdentityInfoList
+W4-af5e3460e6ae9f3c,NPN-IdentityInfo-r16,ranac-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-IdentityInfoList
+W4-c21071754f3398f2,NPN-IdentityInfo-r16,trackingAreaCode-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,trackingAreaCode
+W4-c21071754f3398f2,NPN-IdentityInfo-r16,trackingAreaCode-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,NPN-IdentityInfoList
+W4-90459b7ae9eb4ba4,NR-MultiBandInfo,freqBandIndicatorNR,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-90459b7ae9eb4ba4,NR-MultiBandInfo,freqBandIndicatorNR,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-4fa5d6237f95c587,NR-MultiBandInfoAerial-r18,freqBandIndicatorNR-Aerial-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-4fa5d6237f95c587,NR-MultiBandInfoAerial-r18,freqBandIndicatorNR-Aerial-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-ac8ec12c846ee86a,NSAG-IdentityInfo-r17,trackingAreaCode-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,trackingAreaCode
+W4-75fb11151776b121,NTN-CovEnh-r18,numberOfMsg4HARQ-ACK-Repetitions-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-c67c18fcd3e36736,NTN-CovEnh-r18,rsrp-ThresholdMsg4HARQ-ACK-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-b2b22f6ff453c57e,NTN-NeighCellConfigIoT-r19,carrierFreqIoT-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.30,Actions upon reception of SIB28,needs_context,container,SIB28
+W4-6775128384b09632,NTN-NeighCellConfigIoT-r19,ntn-Config-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.30,Actions upon reception of SIB28,needs_context,container,SIB28
+W4-ab2f20e4077f4259,OD-SIB1-Config-r19,carrierFreq-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-ea7aa03cd6130504,OD-SIB1-Config-r19,controlResourceSetZero-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-7b2958e405752193,OD-SIB1-Config-r19,k-SSB-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-d5e678dc490eab18,OD-SIB1-Config-r19,od-SIB1-WindowDuration-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-c51d980300cff779,OD-SIB1-Config-r19,od-SIB1-WindowStartOffset-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-53bfe697fe828c01,OD-SIB1-Config-r19,offsetToPointA-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-606a1ff5fb26de86,OD-SIB1-Config-r19,searchSpaceZero-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-45a32b174924a8b5,OD-SIB1-Config-r19,sib1-TDD-UL-DL-ConfigurationCommon-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-29bd0ded3202f81a,OD-SIB1-Config-r19,ss-PBCH-BlockPower-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-b9c1ef99f4cba785,OD-SIB1-Config-r19,ssb-Periodicity-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-d4cb4b37192c8d13,OD-SIB1-Config-r19,ssb-PositionsInBurst-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-0cb2624e9f37519a,OD-SIB1-Config-r19,ssb-PositionsInBurst-r19.groupPresence,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-8c1f96a0df4c1732,PCI-Range,range,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-8c1f96a0df4c1732,PCI-Range,range,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-d424642f79c6ab29,PCI-Range,start,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-d424642f79c6ab29,PCI-Range,start,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-be54d57fb9d8f9da,PLMN-Identity,mcc,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,PLMN-Identity
+W4-7d02c1e141b42af0,PLMN-Identity,mnc,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,PLMN-Identity
+W4-b1a74bfce98f57e3,PLMN-IdentityInfo,gNB-ID-Length-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,PLMN-IdentityInfo
+W4-7b303325091d53c6,PLMN-IdentityInfo,iab-Support-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,iab-Support
+W4-7b303325091d53c6,PLMN-IdentityInfo,iab-Support-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,PLMN-IdentityInfo
+W4-b60adaaacfcec698,PLMN-IdentityInfo,mobileIAB-Support-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,mobileIAB-Support
+W4-b60adaaacfcec698,PLMN-IdentityInfo,mobileIAB-Support-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,PLMN-IdentityInfo
+W4-007a13d18a48a583,PLMN-IdentityInfo,plmn-IdentityList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,PLMN-IdentityInfo
+W4-32dabaa312eba256,PLMN-IdentityInfo,trackingAreaCode,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,PLMN-IdentityInfo
+W4-7a559dc7de5d2f19,PLMN-IdentityInfo,trackingAreaList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,PLMN-IdentityInfo
+W4-e2f4e09a301fc364,PLMN-RAN-AreaCell,plmn-Identity,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,shared_field_name,plmn-Identity
+W4-9945a4efba28cecd,PLMN-RAN-AreaConfig,plmn-Identity,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,shared_field_name,plmn-Identity
+W4-a76cdc392faa3dca,ReferenceTimeInfo-r16,timeInfoType-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,SIB9
+W4-4efc98cc27c0dd3f,ReferenceTimeInfo-r16,uncertainty-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,SIB9
+W4-7abfbc0e601e9cb6,SatSwitchWithReSync-r18,ssb-TimeOffset-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-1940ddd66094313c,SatSwitchWithReSync-r18,t-ServiceStart-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-e45b43df68a2e7c8,SCellConfig,npn-IdentityInfoList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,npn-IdentityInfoList
+W4-8e3bb720849d0494,SCS-SpecificCarrier,carrierBandwidth,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,carrierBandwidth
+W4-9cca832f05963d55,ServingCellConfig,supplementaryUplink,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,supplementaryUplink
+W4-d886439a59a73b55,ServingCellConfigCommonSIB,supplementaryUplink,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,supplementaryUplink
+W4-1d892624e867105e,SIB1-RequestConfig-r19,absoluteFrequencyPointA-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-f004ce89f0aa6658,SIB1-RequestConfig-r19,carrierBandwidth-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,carrierBandwidth
+W4-f004ce89f0aa6658,SIB1-RequestConfig-r19,carrierBandwidth-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-b85f86524a60c850,SIB1-RequestConfig-r19,locationAndBandwidth-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-046cbaabe5ca235e,SIB1-RequestConfig-r19,msg1-SubcarrierSpacing-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-e6e7f67124070002,SIB1-RequestConfig-r19,n-TimingAdvanceOffset-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-824d15ed6d88355e,SIB1-RequestConfig-r19,offsetToCarrier-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-004d8dc7bf115b14,SIB1-RequestConfig-r19,p-Max-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,p-Max
+W4-004d8dc7bf115b14,SIB1-RequestConfig-r19,p-Max-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,p-Max
+W4-004d8dc7bf115b14,SIB1-RequestConfig-r19,p-Max-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,p-Max
+W4-004d8dc7bf115b14,SIB1-RequestConfig-r19,p-Max-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-1db13cbfb8003ab2,SIB1-RequestConfig-r19,prach-RootSequenceIndex-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-1d2f0a191dd20514,SIB1-RequestConfig-r19,ra-SearchSpace-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-ff5d6e2470313913,SIB1-RequestConfig-r19,rach-OccasionsSIB1-r19.ssb-perRACH-Occasion-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-eb41555edc24ab57,SIB1-RequestConfig-r19,rsrp-ThresholdSSB-SUL,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-af883d6775e65be5,SIB1-RequestConfig-r19,sib1-PDCCH-RestrictionToPRACH-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-424fd0d6fd1d09e0,SIB1-RequestConfig-r19,sib1-RequestPeriod-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-6b7a3311d5926c29,SIB1-RequestConfig-r19,sib1-RequestResources-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-b45f15bc271586e7,SIB1-RequestConfig-r19,sib1-RestrictedSetConfig-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-aa05509d522a70ed,SIB1-RequestConfig-r19,sib1-RSRP-ThresholdSSB-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-d94353a1f0a95f55,SIB1-RequestConfig-r19,totalNumberOfRA-Preambles-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-4e967bedb8e25f1b,SIB1-RequestConfig-r19,ul-FrequencyBandList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-50b1b1ec3e34f6cd,SIB1-RequestConfig-r19,ul-SubCarrierSpacing-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-715c9b612274997b,SIB11-r16,measIdleConfigSIB-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.12,Actions upon reception of SIB11,needs_context,container,SIB11
+W4-cda8ecc5654a1191,SIB12-r16,segmentContainer-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.13,Actions upon reception of SIB12,needs_context,container,SIB12
+W4-070f97e3b95b7a46,SIB12-r16,segmentNumber-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.13,Actions upon reception of SIB12,needs_context,container,SIB12
+W4-fb081341dd2cbd89,SIB12-r16,segmentType-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.13,Actions upon reception of SIB12,needs_context,container,SIB12
+W4-8d597391e6e5fa25,SIB13-r16,dummy,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.14,Actions upon reception of SIB13,needs_context,container,SIB13
+W4-8fb7ee84f5a5fefb,SIB13-r16,sl-V2X-ConfigCommon-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.14,Actions upon reception of SIB13,needs_context,container,SIB13
+W4-5959e734f3540350,SIB13-r16,tdd-Config-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.14,Actions upon reception of SIB13,needs_context,container,SIB13
+W4-a0c9b09db6a4f3a6,SIB14-r16,sl-V2X-ConfigCommonExt-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.15,Actions upon reception of SIB14,needs_context,container,SIB14
+W4-8f278d4405bd4f3e,SIB15-r17,applicableDisasterInfoList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.17,Actions upon reception of SIB15,needs_context,container,SIB15
+W4-d99325423a5140c9,SIB15-r17,commonPLMNsWithDisasterCondition-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.17,Actions upon reception of SIB15,needs_context,container,SIB15
+W4-21c5dd5df7baa461,SIB16-r17,freqPriorityListSlicing-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.18,Actions upon reception of SIB16,needs_context,container,SIB16
+W4-a79edb7ef2ac8830,SIB17-r17,segmentContainer-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19,Actions upon reception of SIB17,needs_context,container,SIB17
+W4-699a14a8e2a76fec,SIB17-r17,segmentNumber-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19,Actions upon reception of SIB17,needs_context,container,SIB17
+W4-c6e3f1b31901cedc,SIB17-r17,segmentType-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19,Actions upon reception of SIB17,needs_context,container,SIB17
+W4-84a4d7e280c61146,SIB17bis-r18,segmentContainer-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19a,Actions upon reception of SIB17bis,needs_context,container,SIB17bis
+W4-56076f5b6e8ea108,SIB17bis-r18,segmentNumber-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19a,Actions upon reception of SIB17bis,needs_context,container,SIB17bis
+W4-0e7440ebef2c424c,SIB17bis-r18,segmentType-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19a,Actions upon reception of SIB17bis,needs_context,container,SIB17bis
+W4-ea1a5b4120c16da0,SIB18-r17,gin-ElementList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.20,Actions upon reception of SIB18,needs_context,container,SIB18
+W4-ad485b3e98f9bb5a,SIB18-r17,gins-PerSNPN-List-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.20,Actions upon reception of SIB18,needs_context,container,SIB18
+W4-609bf457b76cf07b,SIB19-r17,distanceThresh-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-a4ba4f76417f34d9,SIB19-r17,movingReferenceLocation-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-80707b89b6613cbd,SIB19-r17,ntn-NeighCellConfigList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-4fa53f05d24dab71,SIB19-r17,ntn-NeighCellConfigListExt-v1720,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-d04e58cd9031386d,SIB19-r17,referenceLocation-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-5cd5a91f2c4c442c,SIB19-r17,refLocList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-2e4f2d91e3909d8c,SIB19-r17,satSwitchWithReSync-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-664c5681e2a74987,SIB19-r17,t-Service-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,container,SIB19
+W4-9960dab223ee9715,SIB2,cellEquivalentSize-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-a67ea706fe219405,SIB2,cellReselectionInfoCommon,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-388922c7cdd2aff6,SIB2,cellReselectionInfoCommon.absThreshSS-BlocksConsolidation,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-6c1339b952216c08,SIB2,cellReselectionInfoCommon.nrofSS-BlocksToAverage,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-5eeb216fe767a848,SIB2,cellReselectionInfoCommon.q-Hyst,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-fdefbfe21ff06b63,SIB2,cellReselectionInfoCommon.rangeToBestCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-488522375f86f1cb,SIB2,cellReselectionInfoCommon.speedStateReselectionPars,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-dfc892c644b4fd65,SIB2,cellReselectionInfoCommon.speedStateReselectionPars.q-HystSF,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-734336caab0b449c,SIB2,cellReselectionServingFreqInfo,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-d5e8782d8a39c9e7,SIB2,cellReselectionServingFreqInfo.od-SIB1-CellReselectionPriority-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-f4f60dc354e4d802,SIB2,cellReselectionServingFreqInfo.od-SIB1-CellReselectionSubPriority-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-d6149a1ae699f4c8,SIB2,cellReselectionServingFreqInfo.s-NonIntraSearchP,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-64b64823baf318f2,SIB2,cellReselectionServingFreqInfo.s-NonIntraSearchQ,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-ad0973b34ed74b74,SIB2,cellReselectionServingFreqInfo.threshServingLowP,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-3ba90149bd224521,SIB2,cellReselectionServingFreqInfo.threshServingLowQ,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-4e4a71873df5b8ba,SIB2,intraFreqCellReselectionInfo,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-8ad025314d51e5f1,SIB2,intraFreqCellReselectionInfo.deriveSSB-IndexFromCell,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-ec5caa502f91890a,SIB2,intraFreqCellReselectionInfo.frequencyBandListAerial-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,frequencyBandListAerial
+W4-ec5caa502f91890a,SIB2,intraFreqCellReselectionInfo.frequencyBandListAerial-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,frequencyBandListAerial
+W4-df3baf2ca6a6d091,SIB2,intraFreqCellReselectionInfo.p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,shared_field_name,p-Max
+W4-df3baf2ca6a6d091,SIB2,intraFreqCellReselectionInfo.p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,shared_field_name,p-Max
+W4-df3baf2ca6a6d091,SIB2,intraFreqCellReselectionInfo.p-Max,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,shared_field_name,p-Max
+W4-5ff957cdf2636efb,SIB2,intraFreqCellReselectionInfo.q-QualMin,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-0e2de8b45851d5a2,SIB2,intraFreqCellReselectionInfo.q-RxLevMin,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-77fc9882cb656ef9,SIB2,intraFreqCellReselectionInfo.q-RxLevMinSUL,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-556d08bce4e4a8b1,SIB2,intraFreqCellReselectionInfo.refLocMapList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-d055bec8f68149f2,SIB2,intraFreqCellReselectionInfo.s-IntraSearchP,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-ad7d393047885d16,SIB2,intraFreqCellReselectionInfo.s-IntraSearchQ,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-e451c05f1615b811,SIB2,intraFreqCellReselectionInfo.smtc,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-a7807b1973201b3f,SIB2,intraFreqCellReselectionInfo.smtc2-LP-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-f29644209d264b37,SIB2,intraFreqCellReselectionInfo.smtc4list-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-482590c9c9682ecc,SIB2,intraFreqCellReselectionInfo.smtc5list-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-1fcd0d4dee7142d9,SIB2,intraFreqCellReselectionInfo.ssb-ToMeasure,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-6804bca83646f6fb,SIB2,intraFreqCellReselectionInfo.t-ReselectionNR,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-76a29c233cffe05b,SIB2,intraFreqCellReselectionInfo.t-ReselectionNR-SF,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-1ef165483cc7843c,SIB2,lowMobilityEvaluationLPWUS-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-0c8c68a70b31b6ab,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onLR-ForLR-OnLPSS-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-685234beb527c638,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onLR-ForLR-OnSSB-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-c949faf295442baa,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onMR-ForLR-OnLPSS-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-c01a39771d6c8bd8,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onMR-ForLR-OnSSB-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-a97c78c3f4d9dbce,SIB2,lowMobilityEvaluationLPWUS-r19.s-SearchDeltaP-LPWUS-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-a42b093e4e98fd5d,SIB2,lowMobilityEvaluationLPWUS-r19.t-SearchDeltaP-LPWUS-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-1846ba26e7453c14,SIB2,offloadMeasurementForServingCell-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-e775410f9058a9ac,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-dfe6d6696153b4a2,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19.rsrpThresholdLR5-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-b3787361a70cf805,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19.rsrqThresholdLR5-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-89c5dcb292ea3eb0,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrpThresholdLR3-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-493497cf00c88a95,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-d335803d53bb3d64,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19.rsrpThresholdLR6-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-cfb639b5ac253930,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19.rsrqThresholdLR6-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-5bbbf4bf6ace308e,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrpThresholdLR4-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-ec3169b1dc138626,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrqThresholdLR4-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-86458c53987aede4,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-a41125f4a1c81eb6,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdP6-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-094ef352a1951617,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdQ6-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-e698c9f578291825,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-9af511c407f42f93,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdP5-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-76cb013ac04b448c,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdQ5-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-f46c4fce070a1bf7,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-85c77b21e9e066b9,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16.s-SearchThresholdP-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-fb74ac67423c4279,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16.s-SearchThresholdQ-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-d538973dfb162e18,SIB2,relaxedMeasurement-r16.combineRelaxedMeasCondition-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-209b976cd7e91bcc,SIB2,relaxedMeasurement-r16.highPriorityMeasRelax-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-cc1f7c36f07bce59,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-a37072f96c88b4f0,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16.s-SearchDeltaP-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-280e62b322b73303,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16.t-SearchDeltaP-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-900520a5d9af83f1,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-569017da0d80639e,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17.s-SearchThresholdP2-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-eeb64bacaedffdc9,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17.s-SearchThresholdQ2-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-352c584064c1c6c5,SIB2,relaxedMeasurement-r17.combineRelaxedMeasCondition2-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-8e86fdd39d6b45d8,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-767b598ea747bc36,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17.s-SearchDeltaP-Stationary-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-c4afdbe3c6190bae,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17.t-SearchDeltaP-Stationary-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-b4ba664ffd992394,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-7b4f675291d33e11,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrpThresholdLR-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-ab1401b4545a592d,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrqThresholdLR-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-09ac34e8a57dd6fe,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrpThresholdLR2-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-4bf204413b25d807,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrqThresholdLR2-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-6da25a2441e0cc85,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-d24f1f9cbf60eb4d,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdP4-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-95b9e94e261309b1,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdQ4-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-401381ce506f5515,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-3ecd3bfc9dfc4ce1,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdP3-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-b456b0043880e249,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdQ3-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-af6a1eefb40cb145,SIB2,ssb-ToMeasureAltitudeBasedList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-4e22a80578bd6024,SIB2,uav-PrioritizedFrequency-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-57fc911765203255,SIB2,uav-PrioritizedFrequencyAltitudeRange-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-9e7256f4d78b274f,SIB20-r17,cfr-ConfigMCCH-MTCH-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.22,Actions upon reception of SIB20,needs_context,container,SIB20
+W4-19f051c703e24232,SIB20-r17,cfr-ConfigMCCH-MTCH-RedCap-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.22,Actions upon reception of SIB20,needs_context,container,SIB20
+W4-2d75bccea0d65327,SIB21-r17,mbs-FSAI-InterFreqList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.23,Actions upon reception of SIB21,needs_context,container,SIB21
+W4-30796b4c14b2e06f,SIB21-r17,mbs-FSAI-IntraFreq-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.23,Actions upon reception of SIB21,needs_context,container,SIB21
+W4-f104fc0d15f7eacd,SIB22-r18,atg-Config-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.24,Actions upon reception of SIB22,needs_context,container,SIB22
+W4-ea4bf4cf76eaf9b3,SIB22-r18,atg-NeighCellConfigList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.24,Actions upon reception of SIB22,needs_context,container,SIB22
+W4-7e9647fc79c370c9,SIB22-r18,hs-ATG-CellReselectionSet-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.24,Actions upon reception of SIB22,needs_context,container,SIB22
+W4-ccf5d3c835848537,SIB23-r18,segmentContainer-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.25,Actions upon reception of SIB23,needs_context,container,SIB23
+W4-0610014a18d4bf1b,SIB23-r18,segmentNumber-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.25,Actions upon reception of SIB23,needs_context,container,SIB23
+W4-cee4d271bbc419a5,SIB23-r18,segmentType-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.25,Actions upon reception of SIB23,needs_context,container,SIB23
+W4-9e14640ecb200311,SIB24-r18,cfr-ConfigMCCH-MTCH-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,SIB24
+W4-9e14640ecb200311,SIB24-r18,cfr-ConfigMCCH-MTCH-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.26,Actions upon reception of SIB24,needs_context,container,SIB24
+W4-b0af997794541730,SIB24-r18,multicastMCCH-Config-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.2,Actions upon reception of the SIB1,needs_context,container,SIB24
+W4-b0af997794541730,SIB24-r18,multicastMCCH-Config-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.26,Actions upon reception of SIB24,needs_context,container,SIB24
+W4-abe51c30115fa0ba,SIB25-r18,coverageAreaInfoList-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.27,Actions upon reception of SIB25,needs_context,container,SIB25
+W4-00d0fe7d133adfb9,SIB26-r19,od-SIB1-ConfigList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.28,Actions upon reception of SIB26,needs_context,container,SIB26
+W4-f9e83f55cb92c120,SIB27-r19,intendedServiceAreaList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.29,Actions upon reception of SIB27,needs_context,container,SIB27
+W4-cef0b7807f45e751,SIB28-r19,ntn-NeighCellConfigListBLCE-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.30,Actions upon reception of SIB28,needs_context,container,SIB28
+W4-3453a67f7d31a16d,SIB28-r19,ntn-NeighCellConfigListNB-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.30,Actions upon reception of SIB28,needs_context,container,SIB28
+W4-db86cb2cd3b1fcde,SIB3,channelAccessMode2-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-aaf95b898c1f0ed9,SIB3,intraFreqAllowedCellList-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-7ffada1b1046f9be,SIB3,intraFreqCAG-CellList-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-9f0d5898f5346627,SIB3,intraFreqExcludedCellList,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-39902caab7213e31,SIB3,intraFreqNeighHSDN-CellList-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-08d22823f5064e1e,SIB3,intraFreqOD-SIB1-ExcludedCellList-r19,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.4,Actions upon reception of SIB3,needs_context,container,SIB3
+W4-915714a78b612f5e,SIB5,idleModeMeasVoiceFallback-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-53246af53c9b47af,SIB5,t-ReselectionEUTRA,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-20a441d161034089,SIB5,t-ReselectionEUTRA-SF,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-5feb6680d03cf607,SIB6,messageIdentifier,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.7,Actions upon reception of SIB6,needs_context,shared_field_name,messageIdentifier
+W4-5feb6680d03cf607,SIB6,messageIdentifier,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,shared_field_name,messageIdentifier
+W4-5feb6680d03cf607,SIB6,messageIdentifier,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,shared_field_name,messageIdentifier
+W4-a36bb3794640d91d,SIB6,serialNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.7,Actions upon reception of SIB6,needs_context,shared_field_name,serialNumber
+W4-a36bb3794640d91d,SIB6,serialNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,shared_field_name,serialNumber
+W4-a36bb3794640d91d,SIB6,serialNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,shared_field_name,serialNumber
+W4-189a2b94c9c2b543,SIB7,dataCodingScheme,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,shared_field_name,dataCodingScheme
+W4-189a2b94c9c2b543,SIB7,dataCodingScheme,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,shared_field_name,dataCodingScheme
+W4-3456a624e3878a5f,SIB7,messageIdentifier,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.7,Actions upon reception of SIB6,needs_context,shared_field_name,messageIdentifier
+W4-3456a624e3878a5f,SIB7,messageIdentifier,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,shared_field_name,messageIdentifier
+W4-67ae04fdb1ba4bac,SIB7,serialNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.7,Actions upon reception of SIB6,needs_context,shared_field_name,serialNumber
+W4-67ae04fdb1ba4bac,SIB7,serialNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,shared_field_name,serialNumber
+W4-0a6809bf0fb23ee7,SIB7,warningMessageSegment,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,shared_field_name,warningMessageSegment
+W4-0a6809bf0fb23ee7,SIB7,warningMessageSegment,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,shared_field_name,warningMessageSegment
+W4-fedfc6f07effe51b,SIB7,warningMessageSegmentNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,container,SIB7
+W4-c30661cea5a98d38,SIB7,warningMessageSegmentType,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,container,SIB7
+W4-f877f9b9337eecd4,SIB8,dataCodingScheme,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,shared_field_name,dataCodingScheme
+W4-f877f9b9337eecd4,SIB8,dataCodingScheme,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,shared_field_name,dataCodingScheme
+W4-2bdbea47e2844fd6,SIB8,messageIdentifier,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.7,Actions upon reception of SIB6,needs_context,shared_field_name,messageIdentifier
+W4-2bdbea47e2844fd6,SIB8,messageIdentifier,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,shared_field_name,messageIdentifier
+W4-f46959e7026c70a7,SIB8,serialNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.7,Actions upon reception of SIB6,needs_context,shared_field_name,serialNumber
+W4-f46959e7026c70a7,SIB8,serialNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,shared_field_name,serialNumber
+W4-757f7c8fc6f77bd5,SIB8,warningMessageSegment,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,shared_field_name,warningMessageSegment
+W4-757f7c8fc6f77bd5,SIB8,warningMessageSegment,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.8,Actions upon reception of SIB7,needs_context,shared_field_name,warningMessageSegment
+W4-170b585e17746379,SIB8,warningMessageSegmentNumber,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,container,SIB8
+W4-3a86d677bef6643f,SIB8,warningMessageSegmentType,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.9,Actions upon reception of SIB8,needs_context,container,SIB8
+W4-7036d246eba470e3,SIB9,timeInfo.dayLightSavingTime,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,SIB9
+W4-85d59ad1b972a043,SIB9,timeInfo.leapSeconds,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,SIB9
+W4-ec22ec45fac52aff,SIB9,timeInfo.localTimeOffset,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,SIB9
+W4-9d2dc9682f7bdf88,SIB9,timeInfo.timeInfoUTC,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.10,Actions upon reception of SIB9,needs_context,container,SIB9
+W4-a32c1158e406d845,SIBpos-r16,assistanceDataSIB-Element-r16,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.16,Actions upon reception of SIBpos,needs_context,container,SIBpos
+W4-fc0c4c7f445ccc86,SpeedStateScaleFactors,sf-High,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-fc0c4c7f445ccc86,SpeedStateScaleFactors,sf-High,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-fc0c4c7f445ccc86,SpeedStateScaleFactors,sf-High,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-ee4264143dd747f2,SpeedStateScaleFactors,sf-Medium,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.6,Actions upon reception of SIB5,needs_context,container,SIB5
+W4-ee4264143dd747f2,SpeedStateScaleFactors,sf-Medium,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-ee4264143dd747f2,SpeedStateScaleFactors,sf-Medium,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-af4803cd29219c1c,SRS-PosUplinkTransmissionWindowConfig-r18,duration-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,shared_field_name,duration
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-9c60a2d7839ac902,SSB-MTC,duration,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.21,Actions upon reception of SIB19,needs_context,shared_field_name,duration
+W4-cc767b26f99a03a4,SSB-MTC2-LP-r16,pci-List,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-cc767b26f99a03a4,SSB-MTC2-LP-r16,pci-List,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.5,Actions upon reception of SIB4,needs_context,container,SIB4
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.3,Actions upon reception of SIB2,needs_context,container,SIB2
+W4-26b5d8871df5f1c6,TRS-ResourceSet-r17,periodicityAndOffset-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19,Actions upon reception of SIB17,needs_context,container,SIB17
+W4-cc6e22f916008ec4,TRS-ResourceSet-r17,scramblingID-Info-r17,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19,Actions upon reception of SIB17,needs_context,container,SIB17
+W4-a91517c9d8076794,TRS-ResourceSet-r18,periodicityAndOffset-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19a,Actions upon reception of SIB17bis,needs_context,container,SIB17bis
+W4-f2b16bb37ac0cd2e,TRS-ResourceSet-r18,scramblingID-Info-r18,5.2.2.4,Actions upon receipt of System Information,5.2.2.4.19a,Actions upon reception of SIB17bis,needs_context,container,SIB17bis

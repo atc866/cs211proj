@@ -1,0 +1,6 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-44641bdf61c8bab5,CG-SDT-ConfigLCH-Restriction-r17,logicalChannelIdentity-r17,5.7.5,Failure information,5.7.5.3,Actions related to transmission of FailureInformation message,needs_context,shared_field_name,logicalChannelIdentity
+W4-5fbdbc206a61519d,FailureInfoRLC-Bearer,cellGroupId,5.7.5,Failure information,5.7.5.2,Initiation,needs_context,container,FailureInformation
+W4-0c0b2e502147dce6,FailureInfoRLC-Bearer,failureType,5.7.5,Failure information,5.7.5.2,Initiation,needs_context,container,FailureInformation
+W4-ae119686ee96d1bb,FailureInfoRLC-Bearer,logicalChannelIdentity,5.7.5,Failure information,5.7.5.2,Initiation,needs_context,container,FailureInformation
+W4-1fe8c61725cbb53f,FailureReportSCG-EUTRA,failureType,5.7.5,Failure information,5.7.5.3,Actions related to transmission of FailureInformation message,needs_context,shared_field_name,failureType

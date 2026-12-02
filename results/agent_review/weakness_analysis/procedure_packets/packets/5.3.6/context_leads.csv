@@ -1,0 +1,6 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-186fa259b0dfdcf8,CounterCheck-IEs,drb-CountMSB-InfoList,5.3.6,Counter check,5.3.6.2,Initiation,needs_context,container,CounterCheck
+W4-64e1c68d88db5818,DRB-CountMSB-Info,countMSB-Downlink,5.3.6,Counter check,5.3.6.2,Initiation,needs_context,container,CounterCheck
+W4-64e1c68d88db5818,DRB-CountMSB-Info,countMSB-Downlink,5.3.6,Counter check,5.3.6.3,Reception of the CounterCheck message by the UE,needs_context,classification_reference | container,5.3.6.3 | CounterCheck
+W4-5d6cc5a48f2aaeaa,DRB-CountMSB-Info,countMSB-Uplink,5.3.6,Counter check,5.3.6.2,Initiation,needs_context,container,CounterCheck
+W4-5d6cc5a48f2aaeaa,DRB-CountMSB-Info,countMSB-Uplink,5.3.6,Counter check,5.3.6.3,Reception of the CounterCheck message by the UE,needs_context,classification_reference | container,5.3.6.3 | CounterCheck

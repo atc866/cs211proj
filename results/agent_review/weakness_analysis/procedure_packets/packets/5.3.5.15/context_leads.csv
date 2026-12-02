@@ -1,0 +1,2 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.3.5.15,L2 U2N or U2U Relay UE configuration,5.3.5.15.1,General,needs_context,container,setup

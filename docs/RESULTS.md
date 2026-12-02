@@ -32,7 +32,7 @@ The 6,931-row generated screen contains one confirmed eRedCap conflict seed. A s
 | RedCap 1Rx/2Rx cell barring (r17) | Conflict | The same cross-ignore field descriptions and independent 1Rx/2Rx procedure disjuncts appear in clauses 6.2.2 and 5.2.2.4.2 as in the eRedCap r18 case. | High, scenario-specific cell-access impact. |
 | MUSIM aperiodic-gap field presence | Ambiguity / inconsistent presence condition | Clause 6.3.2 says `musim-Starting-SFN-AndSubframe` is optional for aperiodic gap preference, while its conditional-presence table makes it mandatory for aperiodic configuration and absent otherwise. The same MUSIM-GapInfo is used in assistance and configuration contexts. A 3GPP CR submission describes the same inconsistency and possible UE/network presence disagreement; it was not pursued, so it is corroborating analysis rather than an adopted correction. | Moderate, scenario-specific interoperability risk for MUSIM gap signaling; broader service effects are not established. |
 
-These two findings are recorded in [`pipeline/review/output/source_audit_findings.json`](../pipeline/review/output/source_audit_findings.json) and copied to `results/source_audit_findings.json`. They are outside the 6,931 generated-lead denominator. Thus the current source-audited total is **3 confirmed findings**, while the generated screen still has 1 confirmed, 57 rejected, and 6,873 unresolved leads. The [3GPP CR 4554 submission](https://portal.3gpp.org/DesktopModules/CRs/CrDetails.aspx?CrId=517773) identifies the MUSIM presence inconsistency and its interworking concern; the portal marks it NotPursued.
+These two findings are recorded in [`pipeline/review/source_audit_findings.json`](../pipeline/review/source_audit_findings.json) and copied to `results/source_audit_findings.json`. They are outside the 6,931 generated-lead denominator. Thus the current source-audited total is **3 confirmed findings**, while the generated screen still has 1 confirmed, 57 rejected, and 6,873 unresolved leads. The [3GPP CR 4554 submission](https://portal.3gpp.org/DesktopModules/CRs/CrDetails.aspx?CrId=517773) identifies the MUSIM presence inconsistency and its interworking concern; the portal marks it NotPursued.
 
 ## What the review missed
 
@@ -71,3 +71,7 @@ These totals describe generated leads against the current TS 38.331 v19.3.0 sour
 - `pipeline/review/output/review_evidence.jsonl.gz`: source passages and reasoning for each lead.
 
 See [how the analysis works](METHOD.md) for definitions and the review rules.
+
+## Separate agent review archive
+
+The [agent classification process](../results/agent_review/classification/README.md) and [weakness-analysis run index](../results/agent_review/weakness_analysis/README.md) preserve the 2,617-field agent review and the pilot plus rounds 2–3 for Codex and Gemini. These saved review outputs have independent scopes and verdicts. They have not been reconciled into the generated screening or source-audit counts on this page.

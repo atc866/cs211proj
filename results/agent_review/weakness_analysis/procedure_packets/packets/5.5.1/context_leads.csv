@@ -1,0 +1,4 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.5.1,Introduction,5.5.1,Introduction,needs_context,container,resources
+W4-8f418f05ecf5e0be,VarMeasReport,measId,5.5.1,Introduction,5.5.1,Introduction,needs_context,container,VarMeasReportList
+W4-0c2d989aad18ffde,VarMeasReport,numberOfReportsSent,5.5.1,Introduction,5.5.1,Introduction,needs_context,container,VarMeasReportList

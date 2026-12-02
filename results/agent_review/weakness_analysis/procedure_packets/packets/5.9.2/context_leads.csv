@@ -1,0 +1,18 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-e78a09626c9712e8,IntendedServiceAreaInfo-r19,areaCoordinates-r19.circleArea-r19.radius-r19,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB27
+W4-810b29153fd1506d,IntendedServiceAreaInfo-r19,areaCoordinates-r19.polygonArea-r19,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB27
+W4-c22d1c3f5c949f14,LTM-NZP-CSI-RS-ResourceSet-r19,repetition-r19,5.9.2,MCCH information acquisition,5.9.2.3,MCCH information acquisition by the UE,needs_context,shared_field_name,repetition
+W4-9d93e05d6750a139,MCCH-Config-r17,mcch-ModificationPeriod-r17,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB20
+W4-9d93e05d6750a139,MCCH-Config-r17,mcch-ModificationPeriod-r17,5.9.2,MCCH information acquisition,5.9.2.3,MCCH information acquisition by the UE,needs_context,container,SIB20
+W4-5a162b11db75dc8a,MCCH-Config-r17,mcch-RepetitionPeriodAndOffset-r17,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB20
+W4-5a162b11db75dc8a,MCCH-Config-r17,mcch-RepetitionPeriodAndOffset-r17,5.9.2,MCCH information acquisition,5.9.2.3,MCCH information acquisition by the UE,needs_context,container,SIB20
+W4-7f70024f09a850ae,MCCH-Config-r17,mcch-WindowDuration-r17,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB20
+W4-7f70024f09a850ae,MCCH-Config-r17,mcch-WindowDuration-r17,5.9.2,MCCH information acquisition,5.9.2.3,MCCH information acquisition by the UE,needs_context,container,SIB20
+W4-055ea0053e1ad587,MCCH-Config-r17,mcch-WindowStartSlot-r17,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB20
+W4-055ea0053e1ad587,MCCH-Config-r17,mcch-WindowStartSlot-r17,5.9.2,MCCH information acquisition,5.9.2.3,MCCH information acquisition by the UE,needs_context,container,SIB20
+W4-59c0772a158e2142,NZP-CSI-RS-ResourceSet,repetition,5.9.2,MCCH information acquisition,5.9.2.3,MCCH information acquisition by the UE,needs_context,shared_field_name,repetition
+W4-9e7256f4d78b274f,SIB20-r17,cfr-ConfigMCCH-MTCH-r17,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB20
+W4-9e7256f4d78b274f,SIB20-r17,cfr-ConfigMCCH-MTCH-r17,5.9.2,MCCH information acquisition,5.9.2.3,MCCH information acquisition by the UE,needs_context,container,SIB20
+W4-19f051c703e24232,SIB20-r17,cfr-ConfigMCCH-MTCH-RedCap-r18,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB20
+W4-19f051c703e24232,SIB20-r17,cfr-ConfigMCCH-MTCH-RedCap-r18,5.9.2,MCCH information acquisition,5.9.2.3,MCCH information acquisition by the UE,needs_context,container,SIB20
+W4-f9e83f55cb92c120,SIB27-r19,intendedServiceAreaList-r19,5.9.2,MCCH information acquisition,5.9.2.2,Initiation,needs_context,container,SIB27

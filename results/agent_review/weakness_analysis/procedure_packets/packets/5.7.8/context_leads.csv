@@ -1,0 +1,528 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-c82e7299cd27b4f2,BeamMeasConfigIdle-NR-r16,includeBeamMeasurements-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c82e7299cd27b4f2,BeamMeasConfigIdle-NR-r16,includeBeamMeasurements-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-7120eb3955f97e45,BeamMeasConfigIdle-NR-r16,maxNrofRS-IndexesToReport-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,maxNrofRS-IndexesToReport
+W4-7120eb3955f97e45,BeamMeasConfigIdle-NR-r16,maxNrofRS-IndexesToReport-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-7120eb3955f97e45,BeamMeasConfigIdle-NR-r16,maxNrofRS-IndexesToReport-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-14e1527bad286c94,BeamMeasConfigIdle-NR-r16,reportQuantityRS-Indexes-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,reportQuantityRS-Indexes | reportQuantityRS-Indexes-r16
+W4-14e1527bad286c94,BeamMeasConfigIdle-NR-r16,reportQuantityRS-Indexes-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-14e1527bad286c94,BeamMeasConfigIdle-NR-r16,reportQuantityRS-Indexes-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-e07a37e15b7f8596,CarrierFreqEUTRA,allowedMeasBandwidth,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-92224f92c2fb6097,CarrierFreqEUTRA,eutra-ExcludedCellList,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-92224f92c2fb6097,CarrierFreqEUTRA,eutra-ExcludedCellList,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-c90877b75531c9ec,CarrierFreqEUTRA,eutra-multiBandInfoList,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-c90877b75531c9ec,CarrierFreqEUTRA,eutra-multiBandInfoList,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-82bd0d7026721186,CarrierFreqEUTRA,p-MaxEUTRA,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-82bd0d7026721186,CarrierFreqEUTRA,p-MaxEUTRA,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-63a9c1a8dac0f57f,CarrierFreqEUTRA,q-QualMin,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-63a9c1a8dac0f57f,CarrierFreqEUTRA,q-QualMin,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-d1b84d96008d85df,CarrierFreqEUTRA,q-RxLevMin,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-d1b84d96008d85df,CarrierFreqEUTRA,q-RxLevMin,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-ad1731858af359e0,CarrierFreqEUTRA,threshX-High,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-ad1731858af359e0,CarrierFreqEUTRA,threshX-High,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-1a178023b8883bdd,CarrierFreqEUTRA,threshX-Low,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-1a178023b8883bdd,CarrierFreqEUTRA,threshX-Low,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-3b9545b730851b8e,CarrierFreqEUTRA,threshX-Q,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-3b9545b730851b8e,CarrierFreqEUTRA,threshX-Q,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-f68ec69199941ef8,CarrierFreqEUTRA,threshX-Q.threshX-HighQ,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-f68ec69199941ef8,CarrierFreqEUTRA,threshX-Q.threshX-HighQ,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-41d65af70ddf02c3,CarrierFreqEUTRA,threshX-Q.threshX-LowQ,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-41d65af70ddf02c3,CarrierFreqEUTRA,threshX-Q.threshX-LowQ,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-f217b59b9d14f738,CarrierFreqEUTRA-v1610,highSpeedEUTRACarrier-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-f217b59b9d14f738,CarrierFreqEUTRA-v1610,highSpeedEUTRACarrier-r16,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-fbebbea17c0fb7db,CarrierFreqEUTRA-v1700,eutra-FreqNeighHSDN-CellList-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-fbebbea17c0fb7db,CarrierFreqEUTRA-v1700,eutra-FreqNeighHSDN-CellList-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-c60234699564c496,CarrierFreqEUTRA-v1800,tn-AreaIdList-r18,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-c60234699564c496,CarrierFreqEUTRA-v1800,tn-AreaIdList-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-518a7045d7d48449,CarrierInfoNR-v1900,satAssistanceInfoList-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-518a7045d7d48449,CarrierInfoNR-v1900,satAssistanceInfoList-r19,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-1a9d65585566f60c,CellReselectionPriorities,t320,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-1a9d65585566f60c,CellReselectionPriorities,t320,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-3cb1cee396acc63f,CG-SDT-ConfigLCH-Restriction-r17,allowedCG-List-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-3cb1cee396acc63f,CG-SDT-ConfigLCH-Restriction-r17,allowedCG-List-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-390eb02e21142e60,CG-SDT-ConfigLCH-Restriction-r17,configuredGrantType1Allowed-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-390eb02e21142e60,CG-SDT-ConfigLCH-Restriction-r17,configuredGrantType1Allowed-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-44641bdf61c8bab5,CG-SDT-ConfigLCH-Restriction-r17,logicalChannelIdentity-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-44641bdf61c8bab5,CG-SDT-ConfigLCH-Restriction-r17,logicalChannelIdentity-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-1fda36eaa518e55a,CG-SDT-TA-ValidationConfig-r17,cg-SDT-RSRP-ChangeThreshold-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-1fda36eaa518e55a,CG-SDT-TA-ValidationConfig-r17,cg-SDT-RSRP-ChangeThreshold-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-01d5c9f78245c9cf,EpochTime-r17,sfn-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-01d5c9f78245c9cf,EpochTime-r17,sfn-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-44f35135a02a212f,EUTRA-FreqNeighCellInfo,dummy,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-44f35135a02a212f,EUTRA-FreqNeighCellInfo,dummy,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-256ac35ed3527eef,EUTRA-FreqNeighCellInfo,q-QualMinOffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-256ac35ed3527eef,EUTRA-FreqNeighCellInfo,q-QualMinOffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-477c17c0ef1579cb,EUTRA-FreqNeighCellInfo,q-RxLevMinOffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-477c17c0ef1579cb,EUTRA-FreqNeighCellInfo,q-RxLevMinOffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-3c80c5f6ff29f51e,ExtendedPagingCycleConfig-r18,extendedPagingCycle-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-3c80c5f6ff29f51e,ExtendedPagingCycleConfig-r18,extendedPagingCycle-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-1b2f27124cea46c2,ExtendedPagingCycleConfig-r18,pagingPTWLength-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-1b2f27124cea46c2,ExtendedPagingCycleConfig-r18,pagingPTWLength-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-c345f4a871b5ea32,FreqPriorityDedicatedSlicing-r17,dl-ExplicitCarrierFreq-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c345f4a871b5ea32,FreqPriorityDedicatedSlicing-r17,dl-ExplicitCarrierFreq-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-3af2f59f787b3b98,FreqPriorityDedicatedSlicing-r17,sliceInfoListDedicated-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-3af2f59f787b3b98,FreqPriorityDedicatedSlicing-r17,sliceInfoListDedicated-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-4abb17013eedef3b,InterFreqCAG-CellListPerPLMN-r16,plmn-IdentityIndex-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-4abb17013eedef3b,InterFreqCAG-CellListPerPLMN-r16,plmn-IdentityIndex-r16,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-7e699a6b763ff63e,InterFreqCarrierFreqInfo,absThreshSS-BlocksConsolidation,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-7e699a6b763ff63e,InterFreqCarrierFreqInfo,absThreshSS-BlocksConsolidation,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-7e699a6b763ff63e,InterFreqCarrierFreqInfo,absThreshSS-BlocksConsolidation,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-912640b9beb75ecc,InterFreqCarrierFreqInfo,deriveSSB-IndexFromCell,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,deriveSSB-IndexFromCell
+W4-912640b9beb75ecc,InterFreqCarrierFreqInfo,deriveSSB-IndexFromCell,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-7a5ab5bb824bd847,InterFreqCarrierFreqInfo,frequencyBandList,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-7a5ab5bb824bd847,InterFreqCarrierFreqInfo,frequencyBandList,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-93dc741f7359340b,InterFreqCarrierFreqInfo,interFreqExcludedCellList,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-93dc741f7359340b,InterFreqCarrierFreqInfo,interFreqExcludedCellList,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-8afcf9d2ce774602,InterFreqCarrierFreqInfo,nrofSS-BlocksToAverage,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,nrofSS-BlocksToAverage
+W4-8afcf9d2ce774602,InterFreqCarrierFreqInfo,nrofSS-BlocksToAverage,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-3c240efd216ca8e7,InterFreqCarrierFreqInfo,p-Max,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-3c240efd216ca8e7,InterFreqCarrierFreqInfo,p-Max,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-c6585d349f7c5ef3,InterFreqCarrierFreqInfo,q-OffsetFreq,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-c6585d349f7c5ef3,InterFreqCarrierFreqInfo,q-OffsetFreq,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-9762f69af6428156,InterFreqCarrierFreqInfo,q-QualMin,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-9762f69af6428156,InterFreqCarrierFreqInfo,q-QualMin,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-b758114a1f676ecc,InterFreqCarrierFreqInfo,q-RxLevMin,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-b758114a1f676ecc,InterFreqCarrierFreqInfo,q-RxLevMin,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-92032bb2ff2db502,InterFreqCarrierFreqInfo,q-RxLevMinSUL,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-92032bb2ff2db502,InterFreqCarrierFreqInfo,q-RxLevMinSUL,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-0d4ecdd7b0cd41a4,InterFreqCarrierFreqInfo,smtc,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,smtc
+W4-0d4ecdd7b0cd41a4,InterFreqCarrierFreqInfo,smtc,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-4af4a173d311d727,InterFreqCarrierFreqInfo,ssb-ToMeasure,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-4af4a173d311d727,InterFreqCarrierFreqInfo,ssb-ToMeasure,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-88c41e9f4d728954,InterFreqCarrierFreqInfo,ssbSubcarrierSpacing,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-88c41e9f4d728954,InterFreqCarrierFreqInfo,ssbSubcarrierSpacing,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-23b1df82939e3e35,InterFreqCarrierFreqInfo,t-ReselectionNR,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-23b1df82939e3e35,InterFreqCarrierFreqInfo,t-ReselectionNR,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-29af867a2a964e7b,InterFreqCarrierFreqInfo,t-ReselectionNR-SF,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-29af867a2a964e7b,InterFreqCarrierFreqInfo,t-ReselectionNR-SF,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-1ecfa1b241abc033,InterFreqCarrierFreqInfo,threshX-HighP,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-1ecfa1b241abc033,InterFreqCarrierFreqInfo,threshX-HighP,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-9d9f275aae9de5ea,InterFreqCarrierFreqInfo,threshX-LowP,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-9d9f275aae9de5ea,InterFreqCarrierFreqInfo,threshX-LowP,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-a19d2128f13d87b8,InterFreqCarrierFreqInfo,threshX-Q,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-a19d2128f13d87b8,InterFreqCarrierFreqInfo,threshX-Q,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-9b87924cfc933706,InterFreqCarrierFreqInfo,threshX-Q.threshX-HighQ,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-9b87924cfc933706,InterFreqCarrierFreqInfo,threshX-Q.threshX-HighQ,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-bc5e67e968be4a3b,InterFreqCarrierFreqInfo,threshX-Q.threshX-LowQ,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-bc5e67e968be4a3b,InterFreqCarrierFreqInfo,threshX-Q.threshX-LowQ,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-7941b1c810218473,InterFreqCarrierFreqInfo-v1610,interFreqAllowedCellList-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-7941b1c810218473,InterFreqCarrierFreqInfo-v1610,interFreqAllowedCellList-r16,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-743d36b603b39c80,InterFreqCarrierFreqInfo-v1610,interFreqCAG-CellList-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-743d36b603b39c80,InterFreqCarrierFreqInfo-v1610,interFreqCAG-CellList-r16,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-1716ea40e2f613af,InterFreqCarrierFreqInfo-v1610,smtc2-LP-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-1716ea40e2f613af,InterFreqCarrierFreqInfo-v1610,smtc2-LP-r16,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-2110fb7be35169de,InterFreqCarrierFreqInfo-v1610,ssb-PositionQCL-Common-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-2110fb7be35169de,InterFreqCarrierFreqInfo-v1610,ssb-PositionQCL-Common-r16,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-3e43cf917778f042,InterFreqCarrierFreqInfo-v1700,highSpeedMeasInterFreq-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-3e43cf917778f042,InterFreqCarrierFreqInfo-v1700,highSpeedMeasInterFreq-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-24829e771036a84b,InterFreqCarrierFreqInfo-v1700,interFreqNeighCellList-v1710,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-24829e771036a84b,InterFreqCarrierFreqInfo-v1700,interFreqNeighCellList-v1710,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-6b7b8f5976c53040,InterFreqCarrierFreqInfo-v1700,interFreqNeighHSDN-CellList-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-6b7b8f5976c53040,InterFreqCarrierFreqInfo-v1700,interFreqNeighHSDN-CellList-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-48f2e3b373875ef3,InterFreqCarrierFreqInfo-v1700,redCapAccessAllowed-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-48f2e3b373875ef3,InterFreqCarrierFreqInfo-v1700,redCapAccessAllowed-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-746e337fe16df2b6,InterFreqCarrierFreqInfo-v1700,ssb-PositionQCL-Common-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-746e337fe16df2b6,InterFreqCarrierFreqInfo-v1700,ssb-PositionQCL-Common-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-7d58b921828687f4,InterFreqCarrierFreqInfo-v1720,smtc4list-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-7d58b921828687f4,InterFreqCarrierFreqInfo-v1720,smtc4list-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-98936e65b470ff1d,InterFreqCarrierFreqInfo-v1730,channelAccessMode2-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-98936e65b470ff1d,InterFreqCarrierFreqInfo-v1730,channelAccessMode2-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-f2905a30224504b9,InterFreqCarrierFreqInfo-v1800,accessAllowed2RxXR-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-f2905a30224504b9,InterFreqCarrierFreqInfo-v1800,accessAllowed2RxXR-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-a7e47db3bf00339a,InterFreqCarrierFreqInfo-v1800,dl-CarrierFreq-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-a7e47db3bf00339a,InterFreqCarrierFreqInfo-v1800,dl-CarrierFreq-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-82b7020084826a80,InterFreqCarrierFreqInfo-v1800,eRedCapAccessAllowed-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-82b7020084826a80,InterFreqCarrierFreqInfo-v1800,eRedCapAccessAllowed-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-9acaa65b1869f698,InterFreqCarrierFreqInfo-v1800,frequencyBandList-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-9acaa65b1869f698,InterFreqCarrierFreqInfo-v1800,frequencyBandList-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-2a6f68f7bd142f68,InterFreqCarrierFreqInfo-v1800,frequencyBandListAerial-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-2a6f68f7bd142f68,InterFreqCarrierFreqInfo-v1800,frequencyBandListAerial-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-124ca7381390849f,InterFreqCarrierFreqInfo-v1800,mobileIAB-CellList-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-124ca7381390849f,InterFreqCarrierFreqInfo-v1800,mobileIAB-CellList-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-a603268690565c09,InterFreqCarrierFreqInfo-v1800,mobileIAB-Freq-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-a603268690565c09,InterFreqCarrierFreqInfo-v1800,mobileIAB-Freq-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-d5b6294a9eb7d8b8,InterFreqCarrierFreqInfo-v1800,tn-AreaIdList-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-d5b6294a9eb7d8b8,InterFreqCarrierFreqInfo-v1800,tn-AreaIdList-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-5991b3179e98222e,InterFreqCarrierFreqInfo-v1900,interFreqOD-SIB1-ExcludedCellList-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-5991b3179e98222e,InterFreqCarrierFreqInfo-v1900,interFreqOD-SIB1-ExcludedCellList-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-1a3c2ddf22600c8c,InterFreqCarrierFreqInfo-v1900,od-SIB1-cellReselectionPriority-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-1a3c2ddf22600c8c,InterFreqCarrierFreqInfo-v1900,od-SIB1-cellReselectionPriority-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-b0694357df51441b,InterFreqCarrierFreqInfo-v1900,od-SIB1-cellReselectionSubPriority-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-b0694357df51441b,InterFreqCarrierFreqInfo-v1900,od-SIB1-cellReselectionSubPriority-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-1ad073169434607e,InterFreqCarrierFreqInfo-v1900,refLocMapList-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-1ad073169434607e,InterFreqCarrierFreqInfo-v1900,refLocMapList-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-027f1adce2882992,InterFreqCarrierFreqInfo-v1900,refLocOffset-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-027f1adce2882992,InterFreqCarrierFreqInfo-v1900,refLocOffset-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-77b704eadaf6c5c5,InterFreqCarrierFreqInfo-v1900,smtc5list-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-77b704eadaf6c5c5,InterFreqCarrierFreqInfo-v1900,smtc5list-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-85e31bb1f7e287f3,InterFreqCarrierFreqInfo-v1900,ssb-ToMeasureAltitudeBasedList-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-85e31bb1f7e287f3,InterFreqCarrierFreqInfo-v1900,ssb-ToMeasureAltitudeBasedList-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-b03cc3078a564685,InterFreqCarrierFreqInfo-v1900,uav-PrioritizedFrequency-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-b03cc3078a564685,InterFreqCarrierFreqInfo-v1900,uav-PrioritizedFrequency-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-48ecdbf6fe69e49d,InterFreqCarrierFreqInfo-v1900,uav-PrioritizedFrequencyAltitudeRange-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-48ecdbf6fe69e49d,InterFreqCarrierFreqInfo-v1900,uav-PrioritizedFrequencyAltitudeRange-r19,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-3c4138e0d6323f7e,InterFreqNeighCellInfo,q-OffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-3c4138e0d6323f7e,InterFreqNeighCellInfo,q-OffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-44a06c7ff04f0cf0,InterFreqNeighCellInfo,q-QualMinOffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-44a06c7ff04f0cf0,InterFreqNeighCellInfo,q-QualMinOffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-a17218e4053d2e4c,InterFreqNeighCellInfo,q-RxLevMinOffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-a17218e4053d2e4c,InterFreqNeighCellInfo,q-RxLevMinOffsetCell,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-e2af6eadfe10ee98,InterFreqNeighCellInfo,q-RxLevMinOffsetCellSUL,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-e2af6eadfe10ee98,InterFreqNeighCellInfo,q-RxLevMinOffsetCellSUL,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-f2641d4732b94bf1,InterFreqNeighCellInfo-v1610,ssb-PositionQCL-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-f2641d4732b94bf1,InterFreqNeighCellInfo-v1610,ssb-PositionQCL-r16,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-a26dd560b8eedd7d,InterFreqNeighCellInfo-v1710,ssb-PositionQCL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-a26dd560b8eedd7d,InterFreqNeighCellInfo-v1710,ssb-PositionQCL-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-347057bf4f4bab37,MeasIdleCarrierEUTRA-r16,carrierFreqEUTRA-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-347057bf4f4bab37,MeasIdleCarrierEUTRA-r16,carrierFreqEUTRA-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-83937d597f568785,MeasIdleCarrierEUTRA-r16,measCellListEUTRA-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-83937d597f568785,MeasIdleCarrierEUTRA-r16,measCellListEUTRA-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-1d15d5ce078ad16a,MeasIdleCarrierEUTRA-r16,qualityThresholdEUTRA-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-1d15d5ce078ad16a,MeasIdleCarrierEUTRA-r16,qualityThresholdEUTRA-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-42baf4c452580f75,MeasIdleCarrierEUTRA-r16,reportQuantitiesEUTRA-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-42baf4c452580f75,MeasIdleCarrierEUTRA-r16,reportQuantitiesEUTRA-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-afaf8f497e24f011,MeasIdleCarrierNR-r16,beamMeasConfigIdle-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-afaf8f497e24f011,MeasIdleCarrierNR-r16,beamMeasConfigIdle-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-b0fcca827430069e,MeasIdleCarrierNR-r16,frequencyBandList,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-b0fcca827430069e,MeasIdleCarrierNR-r16,frequencyBandList,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-21e0146a88ea269e,MeasIdleCarrierNR-r16,measCellListNR-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-21e0146a88ea269e,MeasIdleCarrierNR-r16,measCellListNR-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-34052c718bb6aa43,MeasIdleCarrierNR-r16,qualityThreshold-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-34052c718bb6aa43,MeasIdleCarrierNR-r16,qualityThreshold-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-ddc5061e0a24bcd1,MeasIdleCarrierNR-r16,reportQuantities-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-ddc5061e0a24bcd1,MeasIdleCarrierNR-r16,reportQuantities-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-9aaa5ada6f7b4b7f,MeasIdleCarrierNR-r16,ssb-MeasConfig-r16.deriveSSB-IndexFromCell-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,deriveSSB-IndexFromCell
+W4-a98afb059895bd3c,MeasIdleCarrierNR-r16,ssb-MeasConfig-r16.smtc-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,smtc
+W4-84951b2cff3cb778,MeasIdleCarrierNR-r16,ssb-MeasConfig-r16.ss-RSSI-Measurement-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,ss-RSSI-Measurement
+W4-2ca5e7c634387443,MeasIdleCarrierNR-r16,ssb-MeasConfig-r16.ssb-ToMeasure-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-918c77abaeacf5fe,MeasIdleCarrierNR-r16,ssbSubcarrierSpacing-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,ssbSubcarrierSpacing-r16
+W4-918c77abaeacf5fe,MeasIdleCarrierNR-r16,ssbSubcarrierSpacing-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-918c77abaeacf5fe,MeasIdleCarrierNR-r16,ssbSubcarrierSpacing-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-d3f3691cd632c197,MeasObjectEUTRA,allowedMeasBandwidth,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,allowedMeasBandwidth
+W4-33d0d5d7851de1d0,MeasObjectNR,absThreshSS-BlocksConsolidation,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-33d0d5d7851de1d0,MeasObjectNR,absThreshSS-BlocksConsolidation,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-0ca9882271038ccc,MeasObjectNR,nrofSS-BlocksToAverage,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,nrofSS-BlocksToAverage
+W4-85beecd7e9233c49,MeasResultL1-r19,resultsSSB-Indexes-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,resultsSSB-Indexes
+W4-4cbc8bdc7320a88e,MeasResultNR,measResult.rsIndexResults.resultsSSB-Indexes,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,resultsSSB-Indexes
+W4-5c71a5f7a986f7eb,MeasTiming,frequencyAndTiming.ss-RSSI-Measurement,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,ss-RSSI-Measurement
+W4-c0fe1e6b87a5477f,MeasTiming,ssb-ToMeasure,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-3d0d5e0ae9fbe849,MobilityStateParameters,n-CellChangeHigh,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-90ff564d77ea8724,MobilityStateParameters,n-CellChangeMedium,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-7d1efdaac6f326cb,MobilityStateParameters,t-Evaluation,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-a41a5b264df23774,MobilityStateParameters,t-HystNormal,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-eb3af1da44041d31,MulticastConfigInactive-r18,inactiveMCCH-Config-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-eb3af1da44041d31,MulticastConfigInactive-r18,inactiveMCCH-Config-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-f60a2f667aff1f80,MulticastConfigInactive-r18,inactivePTM-Config-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-f60a2f667aff1f80,MulticastConfigInactive-r18,inactivePTM-Config-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-82ee5ddeedca29d5,NonCellDefiningSSB-r17,absoluteFrequencySSB-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-82ee5ddeedca29d5,NonCellDefiningSSB-r17,absoluteFrequencySSB-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-619017492c6381c6,NonCellDefiningSSB-r17,ssb-Periodicity-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-619017492c6381c6,NonCellDefiningSSB-r17,ssb-Periodicity-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-c416d6107c0970e6,NonCellDefiningSSB-r17,ssb-TimeOffset-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c416d6107c0970e6,NonCellDefiningSSB-r17,ssb-TimeOffset-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-90459b7ae9eb4ba4,NR-MultiBandInfo,freqBandIndicatorNR,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-90459b7ae9eb4ba4,NR-MultiBandInfo,freqBandIndicatorNR,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-90459b7ae9eb4ba4,NR-MultiBandInfo,freqBandIndicatorNR,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-4fa5d6237f95c587,NR-MultiBandInfoAerial-r18,freqBandIndicatorNR-Aerial-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-4fa5d6237f95c587,NR-MultiBandInfoAerial-r18,freqBandIndicatorNR-Aerial-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-4fa5d6237f95c587,NR-MultiBandInfoAerial-r18,freqBandIndicatorNR-Aerial-r18,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-ac8ec12c846ee86a,NSAG-IdentityInfo-r17,trackingAreaCode-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-ac8ec12c846ee86a,NSAG-IdentityInfo-r17,trackingAreaCode-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-50bd4f8916f37c3c,NTN-Config-r17,cellSpecificKoffset-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-50bd4f8916f37c3c,NTN-Config-r17,cellSpecificKoffset-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-0b2779534216920b,NTN-Config-r17,ntn-LinearPolarizationDL-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-0b2779534216920b,NTN-Config-r17,ntn-LinearPolarizationDL-r19,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-f8525c0947e5f6eb,NTN-Config-r17,ntn-LinearPolarizationUL-r19,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-f8525c0947e5f6eb,NTN-Config-r17,ntn-LinearPolarizationUL-r19,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-c69bcc1f3177c521,NTN-Config-r17,ntn-PolarizationDL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c69bcc1f3177c521,NTN-Config-r17,ntn-PolarizationDL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-20b215d99d311a5a,NTN-Config-r17,ntn-PolarizationUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-20b215d99d311a5a,NTN-Config-r17,ntn-PolarizationUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-a36f9cd05ad67586,NTN-Config-r17,ntn-UlSyncValidityDuration-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-a36f9cd05ad67586,NTN-Config-r17,ntn-UlSyncValidityDuration-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-c6291aa9d1b17abd,NTN-Config-r17,ta-Info-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c6291aa9d1b17abd,NTN-Config-r17,ta-Info-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-9e4d70fe33b1f1e5,NTN-Config-r17,ta-Report-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-9e4d70fe33b1f1e5,NTN-Config-r17,ta-Report-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-ff5970b5e8da8afe,Orbital-r17,eccentricity-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-ff5970b5e8da8afe,Orbital-r17,eccentricity-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-af200513d5a093c4,Orbital-r17,inclination-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-af200513d5a093c4,Orbital-r17,inclination-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-5b8429e7c4e833f5,Orbital-r17,longitude-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-5b8429e7c4e833f5,Orbital-r17,longitude-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-96446513d691dcde,Orbital-r17,meanAnomaly-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-96446513d691dcde,Orbital-r17,meanAnomaly-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-55c6159225cdb18e,Orbital-r17,periapsis-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-55c6159225cdb18e,Orbital-r17,periapsis-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-a8cc7aefaf0266c7,Orbital-r17,semiMajorAxis-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-a8cc7aefaf0266c7,Orbital-r17,semiMajorAxis-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-8c1f96a0df4c1732,PCI-Range,range,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-8c1f96a0df4c1732,PCI-Range,range,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-8c1f96a0df4c1732,PCI-Range,range,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-d424642f79c6ab29,PCI-Range,start,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-d424642f79c6ab29,PCI-Range,start,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-d424642f79c6ab29,PCI-Range,start,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-e2f4e09a301fc364,PLMN-RAN-AreaCell,plmn-Identity,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-e2f4e09a301fc364,PLMN-RAN-AreaCell,plmn-Identity,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-2b61de6ebe3a40b5,PLMN-RAN-AreaCell,ran-AreaCells,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-2b61de6ebe3a40b5,PLMN-RAN-AreaCell,ran-AreaCells,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-9945a4efba28cecd,PLMN-RAN-AreaConfig,plmn-Identity,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-9945a4efba28cecd,PLMN-RAN-AreaConfig,plmn-Identity,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-a2db63e8329532b6,PLMN-RAN-AreaConfig,ran-Area,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-a2db63e8329532b6,PLMN-RAN-AreaConfig,ran-Area,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-b5a05e1173d1cc16,PositionVelocity-r17,positionX-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-b5a05e1173d1cc16,PositionVelocity-r17,positionX-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-50a92c3e595b6d95,PositionVelocity-r17,positionY-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-50a92c3e595b6d95,PositionVelocity-r17,positionY-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-5f364405b0ca460e,PositionVelocity-r17,positionZ-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-5f364405b0ca460e,PositionVelocity-r17,positionZ-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-6b52728a0c6746fb,PositionVelocity-r17,velocityVX-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-6b52728a0c6746fb,PositionVelocity-r17,velocityVX-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-cc64dd63822f6f98,PositionVelocity-r17,velocityVY-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-cc64dd63822f6f98,PositionVelocity-r17,velocityVY-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-fd75cb3f5e1cbef5,PositionVelocity-r17,velocityVZ-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-fd75cb3f5e1cbef5,PositionVelocity-r17,velocityVZ-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-2bc72c7a1bbbe598,RAN-NotificationAreaInfo,cellList,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-2bc72c7a1bbbe598,RAN-NotificationAreaInfo,cellList,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-25836f432f74e71a,RAN-NotificationAreaInfo,ran-AreaConfigList,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-25836f432f74e71a,RAN-NotificationAreaInfo,ran-AreaConfigList,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-74f4f7237ae36aaa,ReconfigurationWithSync,smtc,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,smtc
+W4-0bf6268b328b1597,RedirectedCarrierInfo,eutra,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-0bf6268b328b1597,RedirectedCarrierInfo,eutra,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-5a592d51d4e4eae2,RedirectedCarrierInfo-EUTRA,cnType,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-5a592d51d4e4eae2,RedirectedCarrierInfo-EUTRA,cnType,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-4d5a6a1bf56fa3a2,ReportOnScellActivation-r18,includeBeamMeasurements-r18,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,includeBeamMeasurements
+W4-750345ae8eaf780b,ReportOnScellActivation-r18,maxNrofRS-IndexesToReport-r18,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,maxNrofRS-IndexesToReport
+W4-a3fb8325b2589477,ReportOnScellActivation-r18,reportQuantityRS-Indexes-r18,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,reportQuantityRS-Indexes
+W4-c6bd59df96241089,RRCRelease-IEs,cellReselectionPriorities,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c6bd59df96241089,RRCRelease-IEs,cellReselectionPriorities,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-57d9a6791e30fb45,RRCRelease-IEs,deprioritisationReq,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-57d9a6791e30fb45,RRCRelease-IEs,deprioritisationReq,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-6d57b824e2b64aea,RRCRelease-IEs,deprioritisationReq.deprioritisationTimer,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-6d57b824e2b64aea,RRCRelease-IEs,deprioritisationReq.deprioritisationTimer,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-d949b82f2485e280,RRCRelease-IEs,redirectedCarrierInfo,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-d949b82f2485e280,RRCRelease-IEs,redirectedCarrierInfo,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-050e1f0eab3cc8cc,RRCRelease-v1650-IEs,mpsPriorityIndication-r16,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-050e1f0eab3cc8cc,RRCRelease-v1650-IEs,mpsPriorityIndication-r16,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-98e30c125cf570ba,SCellConfig,smtc,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,smtc
+W4-32fa06dc14eedbbc,SDT-Config-r17,sdt-DRB-ContinueROHC-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-32fa06dc14eedbbc,SDT-Config-r17,sdt-DRB-ContinueROHC-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-7fe306946272e73d,SDT-Config-r17,sdt-DRB-List-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-7fe306946272e73d,SDT-Config-r17,sdt-DRB-List-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-a8e3fa8f9581facb,SDT-Config-r17,sdt-MAC-PHY-CG-Config-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-a8e3fa8f9581facb,SDT-Config-r17,sdt-MAC-PHY-CG-Config-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-afd3a2e0ded8c191,SDT-Config-r17,sdt-SRB2-Indication-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-afd3a2e0ded8c191,SDT-Config-r17,sdt-SRB2-Indication-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-9a80be9849f61e6c,SDT-MAC-PHY-CG-Config-r17,cg-MT-SDT-MaxDurationToNextCG-Occasion-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-9a80be9849f61e6c,SDT-MAC-PHY-CG-Config-r17,cg-MT-SDT-MaxDurationToNextCG-Occasion-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-356297e33b9bdde9,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigInitialBWP-DL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-356297e33b9bdde9,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigInitialBWP-DL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-71167e9769120252,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigInitialBWP-NUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-71167e9769120252,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigInitialBWP-NUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-1a035376669a554e,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigInitialBWP-SUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-1a035376669a554e,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigInitialBWP-SUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-c9b08daa479d6d61,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigLCH-RestrictionToAddModList-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c9b08daa479d6d61,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigLCH-RestrictionToAddModList-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-15b6617f87ac2d3f,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigLCH-RestrictionToAddModListExt-v1800,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-15b6617f87ac2d3f,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigLCH-RestrictionToAddModListExt-v1800,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-5eb9b55f42063575,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigLCH-RestrictionToReleaseList-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-5eb9b55f42063575,SDT-MAC-PHY-CG-Config-r17,cg-SDT-ConfigLCH-RestrictionToReleaseList-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-a0cb687ee1e9d70a,SDT-MAC-PHY-CG-Config-r17,cg-SDT-CS-RNTI-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-a0cb687ee1e9d70a,SDT-MAC-PHY-CG-Config-r17,cg-SDT-CS-RNTI-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-368a6c949c7571cd,SDT-MAC-PHY-CG-Config-r17,cg-SDT-RSRP-ThresholdSSB-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-368a6c949c7571cd,SDT-MAC-PHY-CG-Config-r17,cg-SDT-RSRP-ThresholdSSB-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-e6df42f4a9e5d309,SDT-MAC-PHY-CG-Config-r17,cg-SDT-TA-ValidationConfig-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-e6df42f4a9e5d309,SDT-MAC-PHY-CG-Config-r17,cg-SDT-TA-ValidationConfig-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-715c9b612274997b,SIB11-r16,measIdleConfigSIB-r16,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB11
+W4-9960dab223ee9715,SIB2,cellEquivalentSize-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-a67ea706fe219405,SIB2,cellReselectionInfoCommon,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-388922c7cdd2aff6,SIB2,cellReselectionInfoCommon.absThreshSS-BlocksConsolidation,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-388922c7cdd2aff6,SIB2,cellReselectionInfoCommon.absThreshSS-BlocksConsolidation,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-6c1339b952216c08,SIB2,cellReselectionInfoCommon.nrofSS-BlocksToAverage,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,nrofSS-BlocksToAverage
+W4-6c1339b952216c08,SIB2,cellReselectionInfoCommon.nrofSS-BlocksToAverage,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-5eeb216fe767a848,SIB2,cellReselectionInfoCommon.q-Hyst,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-fdefbfe21ff06b63,SIB2,cellReselectionInfoCommon.rangeToBestCell,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-488522375f86f1cb,SIB2,cellReselectionInfoCommon.speedStateReselectionPars,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-dfc892c644b4fd65,SIB2,cellReselectionInfoCommon.speedStateReselectionPars.q-HystSF,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-734336caab0b449c,SIB2,cellReselectionServingFreqInfo,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-d5e8782d8a39c9e7,SIB2,cellReselectionServingFreqInfo.od-SIB1-CellReselectionPriority-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-f4f60dc354e4d802,SIB2,cellReselectionServingFreqInfo.od-SIB1-CellReselectionSubPriority-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-d6149a1ae699f4c8,SIB2,cellReselectionServingFreqInfo.s-NonIntraSearchP,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-64b64823baf318f2,SIB2,cellReselectionServingFreqInfo.s-NonIntraSearchQ,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-ad0973b34ed74b74,SIB2,cellReselectionServingFreqInfo.threshServingLowP,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-3ba90149bd224521,SIB2,cellReselectionServingFreqInfo.threshServingLowQ,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-4e4a71873df5b8ba,SIB2,intraFreqCellReselectionInfo,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-8ad025314d51e5f1,SIB2,intraFreqCellReselectionInfo.deriveSSB-IndexFromCell,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,deriveSSB-IndexFromCell
+W4-8ad025314d51e5f1,SIB2,intraFreqCellReselectionInfo.deriveSSB-IndexFromCell,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-ec5caa502f91890a,SIB2,intraFreqCellReselectionInfo.frequencyBandListAerial-r18,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-df3baf2ca6a6d091,SIB2,intraFreqCellReselectionInfo.p-Max,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-5ff957cdf2636efb,SIB2,intraFreqCellReselectionInfo.q-QualMin,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-0e2de8b45851d5a2,SIB2,intraFreqCellReselectionInfo.q-RxLevMin,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-77fc9882cb656ef9,SIB2,intraFreqCellReselectionInfo.q-RxLevMinSUL,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-556d08bce4e4a8b1,SIB2,intraFreqCellReselectionInfo.refLocMapList-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-d055bec8f68149f2,SIB2,intraFreqCellReselectionInfo.s-IntraSearchP,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-ad7d393047885d16,SIB2,intraFreqCellReselectionInfo.s-IntraSearchQ,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-e451c05f1615b811,SIB2,intraFreqCellReselectionInfo.smtc,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,smtc
+W4-e451c05f1615b811,SIB2,intraFreqCellReselectionInfo.smtc,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-a7807b1973201b3f,SIB2,intraFreqCellReselectionInfo.smtc2-LP-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-f29644209d264b37,SIB2,intraFreqCellReselectionInfo.smtc4list-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-482590c9c9682ecc,SIB2,intraFreqCellReselectionInfo.smtc5list-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-1fcd0d4dee7142d9,SIB2,intraFreqCellReselectionInfo.ssb-ToMeasure,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-1fcd0d4dee7142d9,SIB2,intraFreqCellReselectionInfo.ssb-ToMeasure,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-6804bca83646f6fb,SIB2,intraFreqCellReselectionInfo.t-ReselectionNR,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-76a29c233cffe05b,SIB2,intraFreqCellReselectionInfo.t-ReselectionNR-SF,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-1ef165483cc7843c,SIB2,lowMobilityEvaluationLPWUS-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-0c8c68a70b31b6ab,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onLR-ForLR-OnLPSS-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-685234beb527c638,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onLR-ForLR-OnSSB-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-c949faf295442baa,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onMR-ForLR-OnLPSS-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-c01a39771d6c8bd8,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onMR-ForLR-OnSSB-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-a97c78c3f4d9dbce,SIB2,lowMobilityEvaluationLPWUS-r19.s-SearchDeltaP-LPWUS-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-a42b093e4e98fd5d,SIB2,lowMobilityEvaluationLPWUS-r19.t-SearchDeltaP-LPWUS-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-1846ba26e7453c14,SIB2,offloadMeasurementForServingCell-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-e775410f9058a9ac,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-dfe6d6696153b4a2,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19.rsrpThresholdLR5-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-b3787361a70cf805,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19.rsrqThresholdLR5-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-89c5dcb292ea3eb0,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrpThresholdLR3-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-493497cf00c88a95,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-d335803d53bb3d64,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19.rsrpThresholdLR6-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-cfb639b5ac253930,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19.rsrqThresholdLR6-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-5bbbf4bf6ace308e,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrpThresholdLR4-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-ec3169b1dc138626,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrqThresholdLR4-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-86458c53987aede4,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-a41125f4a1c81eb6,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdP6-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-094ef352a1951617,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdQ6-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-e698c9f578291825,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-9af511c407f42f93,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdP5-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-76cb013ac04b448c,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdQ5-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-f46c4fce070a1bf7,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-85c77b21e9e066b9,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16.s-SearchThresholdP-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-fb74ac67423c4279,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16.s-SearchThresholdQ-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-d538973dfb162e18,SIB2,relaxedMeasurement-r16.combineRelaxedMeasCondition-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-209b976cd7e91bcc,SIB2,relaxedMeasurement-r16.highPriorityMeasRelax-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-cc1f7c36f07bce59,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-a37072f96c88b4f0,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16.s-SearchDeltaP-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-280e62b322b73303,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16.t-SearchDeltaP-r16,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-900520a5d9af83f1,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-569017da0d80639e,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17.s-SearchThresholdP2-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-eeb64bacaedffdc9,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17.s-SearchThresholdQ2-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-352c584064c1c6c5,SIB2,relaxedMeasurement-r17.combineRelaxedMeasCondition2-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-8e86fdd39d6b45d8,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-767b598ea747bc36,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17.s-SearchDeltaP-Stationary-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-c4afdbe3c6190bae,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17.t-SearchDeltaP-Stationary-r17,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-b4ba664ffd992394,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-7b4f675291d33e11,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrpThresholdLR-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-ab1401b4545a592d,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrqThresholdLR-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-09ac34e8a57dd6fe,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrpThresholdLR2-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-4bf204413b25d807,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrqThresholdLR2-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-6da25a2441e0cc85,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-d24f1f9cbf60eb4d,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdP4-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-95b9e94e261309b1,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdQ4-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-401381ce506f5515,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-3ecd3bfc9dfc4ce1,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdP3-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-b456b0043880e249,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdQ3-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-af6a1eefb40cb145,SIB2,ssb-ToMeasureAltitudeBasedList-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-4e22a80578bd6024,SIB2,uav-PrioritizedFrequency-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-57fc911765203255,SIB2,uav-PrioritizedFrequencyAltitudeRange-r19,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-9e14640ecb200311,SIB24-r18,cfr-ConfigMCCH-MTCH-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB24
+W4-b0af997794541730,SIB24-r18,multicastMCCH-Config-r18,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB24
+W4-915714a78b612f5e,SIB5,idleModeMeasVoiceFallback-r17,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-53246af53c9b47af,SIB5,t-ReselectionEUTRA,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-53246af53c9b47af,SIB5,t-ReselectionEUTRA,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-20a441d161034089,SIB5,t-ReselectionEUTRA-SF,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-20a441d161034089,SIB5,t-ReselectionEUTRA-SF,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-fc0c4c7f445ccc86,SpeedStateScaleFactors,sf-High,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-fc0c4c7f445ccc86,SpeedStateScaleFactors,sf-High,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-fc0c4c7f445ccc86,SpeedStateScaleFactors,sf-High,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-ee4264143dd747f2,SpeedStateScaleFactors,sf-Medium,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB5
+W4-ee4264143dd747f2,SpeedStateScaleFactors,sf-Medium,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB5
+W4-ee4264143dd747f2,SpeedStateScaleFactors,sf-Medium,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-79e3062d02da34ff,SRS-PosRRC-InactiveConfig-r17,bwp-NUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-79e3062d02da34ff,SRS-PosRRC-InactiveConfig-r17,bwp-NUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-e8cd3ba46201bea6,SRS-PosRRC-InactiveConfig-r17,bwp-SUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-e8cd3ba46201bea6,SRS-PosRRC-InactiveConfig-r17,bwp-SUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-f1290acca72e5ffd,SRS-PosRRC-InactiveConfig-r17,inactivePosSRS-RSRP-ChangeThreshold-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-f1290acca72e5ffd,SRS-PosRRC-InactiveConfig-r17,inactivePosSRS-RSRP-ChangeThreshold-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-9bb4a0e4d0761b41,SRS-PosRRC-InactiveConfig-r17,inactivePosSRS-TimeAlignmentTimer-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-9bb4a0e4d0761b41,SRS-PosRRC-InactiveConfig-r17,inactivePosSRS-TimeAlignmentTimer-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-f42fad9c937c63c0,SRS-PosRRC-InactiveConfig-r17,srs-PosConfigNUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-f42fad9c937c63c0,SRS-PosRRC-InactiveConfig-r17,srs-PosConfigNUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-8f1a2a53871fd861,SRS-PosRRC-InactiveConfig-r17,srs-PosConfigSUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-8f1a2a53871fd861,SRS-PosRRC-InactiveConfig-r17,srs-PosConfigSUL-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-64d0a6e4e4765dd9,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveAggBW-AdditionalCarriers-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-64d0a6e4e4765dd9,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveAggBW-AdditionalCarriers-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-e0c02ebdb0c82e7b,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveAggBW-ConfigList-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-e0c02ebdb0c82e7b,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveAggBW-ConfigList-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-825595cf6932760f,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveValidityAreaNonPreConfig-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-825595cf6932760f,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveValidityAreaNonPreConfig-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-1560d9ef65c72ad3,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveValidityAreaPreConfigList-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-1560d9ef65c72ad3,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveValidityAreaPreConfigList-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-711454c4f8434195,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosTx-Hopping-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-711454c4f8434195,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosTx-Hopping-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-59045f50f9397a2c,SRS-PosRRC-InactiveValidityAreaConfig-r18,bwp-NUL-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-59045f50f9397a2c,SRS-PosRRC-InactiveValidityAreaConfig-r18,bwp-NUL-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-cfb86a3ee85dfceb,SRS-PosRRC-InactiveValidityAreaConfig-r18,bwp-SUL-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-cfb86a3ee85dfceb,SRS-PosRRC-InactiveValidityAreaConfig-r18,bwp-SUL-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-bb6a02d6e57ab290,SRS-PosRRC-InactiveValidityAreaConfig-r18,srs-PosConfigValidityArea-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-bb6a02d6e57ab290,SRS-PosRRC-InactiveValidityAreaConfig-r18,srs-PosConfigValidityArea-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-00fc8855a2bf775e,SRS-PosRRC-InactiveValidityAreaConfig-r18,srs-PosConfigValidityAreaExt-v1830,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-00fc8855a2bf775e,SRS-PosRRC-InactiveValidityAreaConfig-r18,srs-PosConfigValidityAreaExt-v1830,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-459aab0d89d12cfd,SRS-PosRRC-InactiveValidityAreaConfig-r18,srs-PosRRC-InactiveAggBW-AdditionalCarriersPerVA-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-459aab0d89d12cfd,SRS-PosRRC-InactiveValidityAreaConfig-r18,srs-PosRRC-InactiveAggBW-AdditionalCarriersPerVA-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-c3c8123f00e895a4,SRS-PosRRC-InactiveValidityAreaConfig-r18,srs-PosRRC-InactiveAggBW-ConfigListPerVA-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c3c8123f00e895a4,SRS-PosRRC-InactiveValidityAreaConfig-r18,srs-PosRRC-InactiveAggBW-ConfigListPerVA-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-f2990fa14c91ea03,SSB-ConfigMobility,deriveSSB-IndexFromCell,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,deriveSSB-IndexFromCell
+W4-115551865aaff7f9,SSB-ConfigMobility,ssb-ToMeasure,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-cc767b26f99a03a4,SSB-MTC2-LP-r16,pci-List,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-cc767b26f99a03a4,SSB-MTC2-LP-r16,pci-List,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-cc767b26f99a03a4,SSB-MTC2-LP-r16,pci-List,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,SIB4
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.7.8,Idle/inactive Measurements,5.7.8.3,T331 expiry or stop,needs_context,container,SIB4
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.7.8,Idle/inactive Measurements,5.7.8.2a,Performing measurements,needs_context,container,SIB2
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-fc41a92ac98de528,SuspendConfig,ncd-SSB-RedCapInitialBWP-SDT-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-fc41a92ac98de528,SuspendConfig,ncd-SSB-RedCapInitialBWP-SDT-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-4fff55a60d7f9b5c,SuspendConfig,ran-ExtendedPagingCycle-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-4fff55a60d7f9b5c,SuspendConfig,ran-ExtendedPagingCycle-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-7de69a0ea2e2fe9f,SuspendConfig,ran-ExtendedPagingCycleConfig-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-7de69a0ea2e2fe9f,SuspendConfig,ran-ExtendedPagingCycleConfig-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-bf6739cf64fca4d7,SuspendConfig,ran-NotificationAreaInfo,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-bf6739cf64fca4d7,SuspendConfig,ran-NotificationAreaInfo,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-0d53e96ebb0cd38f,SuspendConfig,ran-PagingCycle,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-0d53e96ebb0cd38f,SuspendConfig,ran-PagingCycle,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-0818ed7d92f8a0dd,SuspendConfig,resumeIndication-r18,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-0818ed7d92f8a0dd,SuspendConfig,resumeIndication-r18,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-c50b1756214c3975,SuspendConfig,sdt-Config-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c50b1756214c3975,SuspendConfig,sdt-Config-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-fefab0b7890969cc,SuspendConfig,shortI-RNTI,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-fefab0b7890969cc,SuspendConfig,shortI-RNTI,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-eae5020e1558677d,SuspendConfig,sl-UEIdentityRemote-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-eae5020e1558677d,SuspendConfig,sl-UEIdentityRemote-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-7f44ea7edc0431aa,SuspendConfig,srs-PosRRC-Inactive-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-7f44ea7edc0431aa,SuspendConfig,srs-PosRRC-Inactive-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-f33ce131981ad8d6,SuspendConfig,t380,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-f33ce131981ad8d6,SuspendConfig,t380,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-a2c22d7a4ce2e3b5,TA-Info-r17,ta-Common-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-a2c22d7a4ce2e3b5,TA-Info-r17,ta-Common-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-0a8fdde5bb1a41b8,TA-Info-r17,ta-CommonDrift-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-0a8fdde5bb1a41b8,TA-Info-r17,ta-CommonDrift-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease
+W4-c255831268e6b922,TA-Info-r17,ta-CommonDriftVariant-r17,5.7.8,Idle/inactive Measurements,5.7.8.1a,Measurement configuration,needs_context,container,RRCRelease
+W4-c255831268e6b922,TA-Info-r17,ta-CommonDriftVariant-r17,5.7.8,Idle/inactive Measurements,5.7.8.1b,Measurement configuration (reselection measurements),needs_context,container,RRCRelease

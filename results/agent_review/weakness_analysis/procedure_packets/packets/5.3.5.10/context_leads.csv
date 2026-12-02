@@ -1,0 +1,8 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-5325ec389aa2cd2c,LTM-Config-r18,attemptLTM-Switch-r18,5.3.5.10,MR-DC release,5.3.5.10,MR-DC release,needs_context,container,LTM-Config
+W4-24be7b81296d900d,LTM-Config-r18,ltm-CandidateToAddModList-r18,5.3.5.10,MR-DC release,5.3.5.10,MR-DC release,needs_context,container,LTM-Config
+W4-6761add70257e0b1,LTM-Config-r18,ltm-CandidateToReleaseList-r18,5.3.5.10,MR-DC release,5.3.5.10,MR-DC release,needs_context,container,LTM-Config
+W4-58affd2db7ec3485,LTM-Config-r18,ltm-ReferenceConfiguration-r18,5.3.5.10,MR-DC release,5.3.5.10,MR-DC release,needs_context,container,LTM-Config
+W4-ee98badba5daff13,LTM-Config-r18,ltm-ServingCellExecutionCondition-r19,5.3.5.10,MR-DC release,5.3.5.10,MR-DC release,needs_context,container,LTM-Config
+W4-74955e1df75a69e6,LTM-Config-r18,ltm-ServingCellExecutionCondition-r19.setup,5.3.5.10,MR-DC release,5.3.5.10,MR-DC release,needs_context,container,LTM-Config
+W4-7e28b5a842c45b9e,LTM-Config-r18,ltm-ServingCellNoResetID-r18,5.3.5.10,MR-DC release,5.3.5.10,MR-DC release,needs_context,container,LTM-Config

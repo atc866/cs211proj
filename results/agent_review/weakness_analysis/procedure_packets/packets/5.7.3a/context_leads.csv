@@ -1,0 +1,58 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-df1e2c107e36e953,CGI-InfoEUTRA,freqBandIndicator,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-df1e2c107e36e953,CGI-InfoEUTRA,freqBandIndicator,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-bd89c8913346d52c,CGI-InfoEUTRA,freqBandIndicatorPriority,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-bd89c8913346d52c,CGI-InfoEUTRA,freqBandIndicatorPriority,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-6e8ad985839d344b,CGI-InfoEUTRA,multiBandInfoList,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-6e8ad985839d344b,CGI-InfoEUTRA,multiBandInfoList,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-cb58d3a400b7e00f,CommonLocationInfo-r16,gnss-TOD-msec-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-cb58d3a400b7e00f,CommonLocationInfo-r16,gnss-TOD-msec-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-a141a1de8e96fc58,CommonLocationInfo-r16,locationCoordinate-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-a141a1de8e96fc58,CommonLocationInfo-r16,locationCoordinate-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-046741024d10215e,CommonLocationInfo-r16,locationError-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-046741024d10215e,CommonLocationInfo-r16,locationError-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-c9a84ebd0f2b4e79,CommonLocationInfo-r16,locationSource-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-c9a84ebd0f2b4e79,CommonLocationInfo-r16,locationSource-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-5723046ba0afff2d,CommonLocationInfo-r16,velocityEstimate-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-5723046ba0afff2d,CommonLocationInfo-r16,velocityEstimate-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-0c0b2e502147dce6,FailureInfoRLC-Bearer,failureType,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,shared_field_name,failureType
+W4-1fe8c61725cbb53f,FailureReportSCG-EUTRA,failureType,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-d1f1e38eb53223eb,FailureReportSCG-EUTRA,measResultFreqListMRDC,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-b782b29cbb2f3328,FailureReportSCG-EUTRA,measResultSCG-FailureMRDC,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-e66999d07713641e,LocationInfo-r16,bt-LocationInfo-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-e66999d07713641e,LocationInfo-r16,bt-LocationInfo-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-b842d1732b290f2f,LogMeasResultBT-r16,bt-Addr-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-b842d1732b290f2f,LogMeasResultBT-r16,bt-Addr-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-9b1270a01248db5b,LogMeasResultBT-r16,rssi-BT-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-9b1270a01248db5b,LogMeasResultBT-r16,rssi-BT-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-66f86468fc1fe1d8,LogMeasResultWLAN-r16,rssiWLAN-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-66f86468fc1fe1d8,LogMeasResultWLAN-r16,rssiWLAN-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-1030347b3c1c00d2,LogMeasResultWLAN-r16,rtt-WLAN-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-1030347b3c1c00d2,LogMeasResultWLAN-r16,rtt-WLAN-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-081542bd444320c3,LogMeasResultWLAN-r16,wlan-Identifiers-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-081542bd444320c3,LogMeasResultWLAN-r16,wlan-Identifiers-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-f68d0e0c43f4464e,MeasResultEUTRA,eutra-PhysCellId,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-f68d0e0c43f4464e,MeasResultEUTRA,eutra-PhysCellId,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-bfa933d94632dd5c,MeasResultEUTRA,hsdn-Cell-r19,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-bfa933d94632dd5c,MeasResultEUTRA,hsdn-Cell-r19,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-be54d57fb9d8f9da,PLMN-Identity,mcc,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-be54d57fb9d8f9da,PLMN-Identity,mcc,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-7d02c1e141b42af0,PLMN-Identity,mnc,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-7d02c1e141b42af0,PLMN-Identity,mnc,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-5b4e8887403e719d,SCGFailureInformationEUTRA-IEs,failureReportSCG-EUTRA,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-eee22733bd60e3af,Sensor-LocationInfo-r16,sensor-MeasurementInformation-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-eee22733bd60e3af,Sensor-LocationInfo-r16,sensor-MeasurementInformation-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-bc82459eb5cc03b5,Sensor-LocationInfo-r16,sensor-MotionInformation-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-bc82459eb5cc03b5,Sensor-LocationInfo-r16,sensor-MotionInformation-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-eda012d5ee40a509,WLAN-Identifiers-r16,bssid-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-eda012d5ee40a509,WLAN-Identifiers-r16,bssid-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-4bc04da349247ff2,WLAN-Identifiers-r16,hessid-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-4bc04da349247ff2,WLAN-Identifiers-r16,hessid-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-d954d222a33047c9,WLAN-Identifiers-r16,ssid-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-d954d222a33047c9,WLAN-Identifiers-r16,ssid-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-b37d37cdb29968dc,WLAN-RTT-r16,rttAccuracy-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-b37d37cdb29968dc,WLAN-RTT-r16,rttAccuracy-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-72d78dbee5be2dc4,WLAN-RTT-r16,rttUnits-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-72d78dbee5be2dc4,WLAN-RTT-r16,rttUnits-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA
+W4-3caf059e7c0b4a3b,WLAN-RTT-r16,rttValue-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.2,Initiation,needs_context,container,SCGFailureInformationEUTRA
+W4-3caf059e7c0b4a3b,WLAN-RTT-r16,rttValue-r16,5.7.3a,EUTRA SCG failure information,5.7.3a.3,Actions related to transmission of SCGFailureInformationEUTRA message,needs_context,container,SCGFailureInformationEUTRA

@@ -1,0 +1,319 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-7120eb3955f97e45,BeamMeasConfigIdle-NR-r16,maxNrofRS-IndexesToReport-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,maxNrofRS-IndexesToReport
+W4-7120eb3955f97e45,BeamMeasConfigIdle-NR-r16,maxNrofRS-IndexesToReport-r16,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,maxNrofRS-IndexesToReport
+W4-14e1527bad286c94,BeamMeasConfigIdle-NR-r16,reportQuantityRS-Indexes-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportQuantityRS-Indexes
+W4-14e1527bad286c94,BeamMeasConfigIdle-NR-r16,reportQuantityRS-Indexes-r16,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,reportQuantityRS-Indexes
+W4-f7dac339cfef8180,BFR-CSIRS-Resource,csi-RS,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,csi-RS
+W4-0fecf378bdf388a3,BFR-SSB-Resource,ssb,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,ssb
+W4-4ced10bb153cc910,CAG-IdentityInfo-r16,cag-Identity-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-4245999223c8424c,CAG-IdentityInfo-r16,manualCAGselectionAllowed-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-c100151bfc14c3c8,CellIndividualOffsetList-EUTRA-r18,carrierFreq-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,ReportConfigInterRAT
+W4-8541e3c563dc6567,CellIndividualOffsetList-EUTRA-r18,cellIndividualOffset-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,ReportConfigInterRAT
+W4-feb38ff236ec200b,CellIndividualOffsetList-EUTRA-r18,physCellId-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,ReportConfigInterRAT
+W4-11ecf73039ec39a9,CellIndividualOffsetList-r18,ssbFrequency-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,ssbFrequency
+W4-88e8b029ab8b1a5b,CellsToAddMod,cellIndividualOffset,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-7a885af97518f969,CellsToAddMod,physCellId,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-c687614ff806d2b3,CellsToAddModExt-v1800,ntn-NeighbourCellInfo-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,resources
+W4-fdcfa2c56a285c9d,CFRA-SSB-Resource,ssb,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,ssb
+W4-5b5ba9c351aa24e3,CG-ConfigInfo-v1900-IEs,measResultReportCGI-EUTRA-v1900.hsdn-Cell-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,hsdn-Cell
+W4-9898e6818f03d2f1,CGI-InfoNR,hsdn-Cell-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,hsdn-Cell
+W4-72542c77b9d6bd85,CLI-EventTriggerConfig-r16,eventId-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,eventId
+W4-736297c60cba5b7d,CLI-EventTriggerConfig-r16,reportAmount-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportAmount
+W4-c43f6398ca256135,CondTriggerConfig-r16,nesEvent-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-c37c96b74bf2e545,CondTriggerConfig-r16,rsType-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,rsType
+W4-558efe3c9a289c93,CSI-LoggedMeasurementEventTriggerConfig-r19,eventId-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,eventId
+W4-487dd5043b139f25,CSI-RS-CellMobility,csi-rs-ResourceList-Mobility,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-2e458cd2debf2b20,CSI-RS-CellMobility,density,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-40a05310ef07ba7d,CSI-RS-Resource-Mobility,associatedSSB,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-10755c21af6da2b5,CSI-RS-Resource-Mobility,csi-RS-Index,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-ac77bd408c9ce048,CSI-RS-Resource-Mobility,firstOFDMSymbolInTimeDomain,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-8ce9c8d484882fa9,CSI-RS-Resource-Mobility,sequenceGenerationConfig,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-86082f7453d56f70,CSI-RS-ResourceConfigMobility,csi-RS-CellList-Mobility,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-1f0602def99f5555,CSI-RS-ResourceConfigMobility,refServCellIndex,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-01d5c9f78245c9cf,EpochTime-r17,sfn-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-514ab905d76d2ccd,EventTriggerConfig,eventId.eventA1,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-0eccb51905a72432,EventTriggerConfig,eventId.eventA1.a1-Threshold,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA1
+W4-0eccb51905a72432,EventTriggerConfig,eventId.eventA1.a1-Threshold,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-00a50ee60675c0b0,EventTriggerConfig,eventId.eventA1.hysteresis,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA1
+W4-00a50ee60675c0b0,EventTriggerConfig,eventId.eventA1.hysteresis,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-689c5a4bc3e24093,EventTriggerConfig,eventId.eventA2,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-b4c28a783d92e84c,EventTriggerConfig,eventId.eventA2.a2-Threshold,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA2
+W4-b4c28a783d92e84c,EventTriggerConfig,eventId.eventA2.a2-Threshold,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-356c90d9201dc2fb,EventTriggerConfig,eventId.eventA2.hysteresis,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA2
+W4-356c90d9201dc2fb,EventTriggerConfig,eventId.eventA2.hysteresis,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-788bd20bd8d1b989,EventTriggerConfig,eventId.eventA3.a3-Offset,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventA3
+W4-788bd20bd8d1b989,EventTriggerConfig,eventId.eventA3.a3-Offset,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA3
+W4-509c9c1a2c51758b,EventTriggerConfig,eventId.eventA3.hysteresis,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventA3
+W4-509c9c1a2c51758b,EventTriggerConfig,eventId.eventA3.hysteresis,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA3
+W4-90242b92d3adcc9d,EventTriggerConfig,eventId.eventA3H1-r18.a3-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-9a721d8e9bc2c09f,EventTriggerConfig,eventId.eventA3H1-r18.a3-Offset-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-472992af1b5e94e4,EventTriggerConfig,eventId.eventA3H1-r18.h1-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-2d7a1b201ce77bfe,EventTriggerConfig,eventId.eventA3H1-r18.h1-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-4731c14624fa1317,EventTriggerConfig,eventId.eventA3H2-r18.a3-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-5e95bd12c34926a4,EventTriggerConfig,eventId.eventA3H2-r18.a3-Offset-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-170b9159b387c756,EventTriggerConfig,eventId.eventA3H2-r18.h2-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-2199e498c2f64127,EventTriggerConfig,eventId.eventA3H2-r18.h2-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-305eefb022e45284,EventTriggerConfig,eventId.eventA4.hysteresis,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventA4
+W4-305eefb022e45284,EventTriggerConfig,eventId.eventA4.hysteresis,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA4
+W4-b2baffaf7f994e1d,EventTriggerConfig,eventId.eventA4H1-r18.a4-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-6f7cd709dbc08915,EventTriggerConfig,eventId.eventA4H1-r18.a4-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-2f420bfef74b20bc,EventTriggerConfig,eventId.eventA4H1-r18.h1-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-cf0cba03b66d07d6,EventTriggerConfig,eventId.eventA4H1-r18.h1-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-30d104ade1b84b6c,EventTriggerConfig,eventId.eventA4H2-r18.a4-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-39957adeb4ab3492,EventTriggerConfig,eventId.eventA4H2-r18.a4-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-5801c46ea0c8019a,EventTriggerConfig,eventId.eventA4H2-r18.h2-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-1bfdf8de564a6cd2,EventTriggerConfig,eventId.eventA4H2-r18.h2-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-e6c045b91cb036e3,EventTriggerConfig,eventId.eventA5.a5-Threshold1,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventA5
+W4-e6c045b91cb036e3,EventTriggerConfig,eventId.eventA5.a5-Threshold1,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA5
+W4-1b27aa3eea100332,EventTriggerConfig,eventId.eventA5.a5-Threshold2,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventA5
+W4-ccb27bc4a921553b,EventTriggerConfig,eventId.eventA5.hysteresis,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventA5
+W4-ccb27bc4a921553b,EventTriggerConfig,eventId.eventA5.hysteresis,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA5
+W4-7ba3d48e3e43b44c,EventTriggerConfig,eventId.eventA5H1-r18.a5-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-5aa5658df75e8e8a,EventTriggerConfig,eventId.eventA5H1-r18.a5-Threshold1-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-d16fdc760ea62497,EventTriggerConfig,eventId.eventA5H1-r18.h1-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-dd22e9afc57eb42c,EventTriggerConfig,eventId.eventA5H1-r18.h1-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-190d23ab4f48ac68,EventTriggerConfig,eventId.eventA5H2-r18.a5-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-e92fe1d6533d13ff,EventTriggerConfig,eventId.eventA5H2-r18.a5-Threshold1-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-cc4abaadb2bc7902,EventTriggerConfig,eventId.eventA5H2-r18.h2-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-6227e667d6a4c505,EventTriggerConfig,eventId.eventA5H2-r18.h2-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-bc3e4bfd181b78e9,EventTriggerConfig,eventId.eventA6,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-3d1fdb95541aa0c2,EventTriggerConfig,eventId.eventA6.a6-Offset,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA6
+W4-3d1fdb95541aa0c2,EventTriggerConfig,eventId.eventA6.a6-Offset,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-c0563c5304ad0f1c,EventTriggerConfig,eventId.eventA6.hysteresis,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,eventA6
+W4-c0563c5304ad0f1c,EventTriggerConfig,eventId.eventA6.hysteresis,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-6b77a862ae6c0643,EventTriggerConfig,eventId.eventD1-r17.distanceThreshFromReference1-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-450a144a4be79776,EventTriggerConfig,eventId.eventD1-r17.distanceThreshFromReference2-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-784f2ad0d492d5e7,EventTriggerConfig,eventId.eventD1-r17.hysteresisLocation-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-7f556a09aee4ff82,EventTriggerConfig,eventId.eventD1-r17.referenceLocation1-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-44007d5a6f6ea2ad,EventTriggerConfig,eventId.eventD1-r17.referenceLocation2-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-5f7125fb721e2b11,EventTriggerConfig,eventId.eventD1-r17.reportOnLeave-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-94344057e4ca9a7d,EventTriggerConfig,eventId.eventD1-r17.timeToTrigger-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-f1ec9612b0e11c52,EventTriggerConfig,eventId.eventD2-r18.distanceThreshFromReference1-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-56d2154cbd266e81,EventTriggerConfig,eventId.eventD2-r18.distanceThreshFromReference2-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-b8b70c8cd2ae53f3,EventTriggerConfig,eventId.eventD2-r18.hysteresisLocation-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-f876a2c4cb748284,EventTriggerConfig,eventId.eventD2-r18.reportOnLeave-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-82a4d9b736d7ca77,EventTriggerConfig,eventId.eventD2-r18.timeToTrigger-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-a5644408c25c80ea,EventTriggerConfig,eventId.eventH1-r18.h1-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-a972463cc7e8880c,EventTriggerConfig,eventId.eventH1-r18.h1-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-2417dedd7bc1bf7c,EventTriggerConfig,eventId.eventH1-r18.reportOnLeave-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-89433ed6de3d4f9b,EventTriggerConfig,eventId.eventH1-r18.timeToTrigger-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-f845217970990d37,EventTriggerConfig,eventId.eventH2-r18.h2-Hysteresis-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-0772b170dbed01d2,EventTriggerConfig,eventId.eventH2-r18.h2-Threshold-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-4e3f733ba25e2811,EventTriggerConfig,eventId.eventH2-r18.reportOnLeave-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-fe99d3431ab95aff,EventTriggerConfig,eventId.eventH2-r18.timeToTrigger-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-55a0adb5064ce631,EventTriggerConfig,eventId.eventX1-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-64cc0a885ab82bf1,EventTriggerConfig,eventId.eventX1-r17.x1-Threshold1-Relay-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-d7c88d6145c7c5f6,EventTriggerConfig,eventId.eventX1-r17.x1-Threshold2-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-f473bb2b230b736b,EventTriggerConfig,eventId.eventX2-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-82bdae49e5e7e541,EventTriggerConfig,eventId.eventX2-r17.x2-Threshold-Relay-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-bc462c0d65e3a7e0,EventTriggerConfig,measRSSI-ReportConfig-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,measRSSI-ReportConfig
+W4-515dd7aa41b319a6,EventTriggerConfig,reportAmount,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportAmount
+W4-6b44941a98ca5e1c,EventTriggerConfig,reportQuantityCell,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportQuantityCell
+W4-6b44941a98ca5e1c,EventTriggerConfig,reportQuantityCell,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportQuantityCell
+W4-ca862604ec93c13d,EventTriggerConfigInterRAT,eventId,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,eventId
+W4-7a1154e80b772d12,EventTriggerConfigInterRAT,eventId.eventB1-UTRA-FDD-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-ba8e1858a779f7ae,EventTriggerConfigInterRAT,eventId.eventB1.b1-ThresholdEUTRA,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventB1
+W4-12953f414a1ae1ee,EventTriggerConfigInterRAT,eventId.eventB1.hysteresis,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventB1
+W4-66743c2c60ae7d6d,EventTriggerConfigInterRAT,eventId.eventB2-UTRA-FDD-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-801d6d8782f11195,EventTriggerConfigInterRAT,eventId.eventB2.b2-Threshold1,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventB2
+W4-298d5c1428355e49,EventTriggerConfigInterRAT,eventId.eventB2.b2-Threshold2EUTRA,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventB2
+W4-2e3f4f22a8ade47f,EventTriggerConfigInterRAT,eventId.eventB2.hysteresis,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventB2
+W4-dc0a214903953d86,EventTriggerConfigInterRAT,eventId.eventY1-Relay-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-38e9241b63ecc42d,EventTriggerConfigInterRAT,eventId.eventY1-Relay-r17.y1-Threshold1-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-0fa1e44401aaa2d5,EventTriggerConfigInterRAT,eventId.eventY1-Relay-r17.y1-Threshold2-Relay-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-1b0f489fe6c788e0,EventTriggerConfigInterRAT,eventId.eventY2-Relay-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-b315b2444bc530c8,EventTriggerConfigInterRAT,eventId.eventY2-Relay-r17.y2-Threshold-Relay-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-04cc454ff8f6792d,EventTriggerConfigInterRAT,eventId.eventZ1-Relay-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-e5a6fef504433ca4,EventTriggerConfigInterRAT,eventId.eventZ1-Relay-r18.z1-Threshold1-Relay-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-e89591c0c4e446a2,EventTriggerConfigInterRAT,eventId.eventZ1-Relay-r18.z1-Threshold2-Relay-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,eventId
+W4-0cd6a8c0d3130e5f,EventTriggerConfigInterRAT,reportAmount,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportAmount
+W4-b9d95971ab0658d3,EventTriggerConfigInterRAT,reportQuantity,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportQuantity
+W4-16bba006c3751156,EventTriggerConfigNR-SL-r16,eventId-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,eventId
+W4-2fce78688087f542,EventTriggerConfigNR-SL-r16,reportQuantity-r16,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportQuantity
+W4-492c77697a4b1b3f,FrequencyInfoUL,frequencyBandList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,frequencyBandList
+W4-7e699a6b763ff63e,InterFreqCarrierFreqInfo,absThreshSS-BlocksConsolidation,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-7a5ab5bb824bd847,InterFreqCarrierFreqInfo,frequencyBandList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,frequencyBandList
+W4-9acaa65b1869f698,InterFreqCarrierFreqInfo-v1800,frequencyBandList-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,frequencyBandList
+W4-e66999d07713641e,LocationInfo-r16,bt-LocationInfo-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-dd8d0cd179f0b21e,LoggedMeasurementConfiguration-r16-IEs,reportType,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportType
+W4-dd8d0cd179f0b21e,LoggedMeasurementConfiguration-r16-IEs,reportType,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,reportType
+W4-dd8d0cd179f0b21e,LoggedMeasurementConfiguration-r16-IEs,reportType,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportType
+W4-b842d1732b290f2f,LogMeasResultBT-r16,bt-Addr-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-9b1270a01248db5b,LogMeasResultBT-r16,rssi-BT-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-66f86468fc1fe1d8,LogMeasResultWLAN-r16,rssiWLAN-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-1030347b3c1c00d2,LogMeasResultWLAN-r16,rtt-WLAN-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-081542bd444320c3,LogMeasResultWLAN-r16,wlan-Identifiers-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-2119e16f5cfc7371,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventId-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,eventId
+W4-8ae3f1db2b37daa6,LTM-EventTriggeredPeriodicReport-r19,reportAmount-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportAmount
+W4-84e7e0bcabe0da51,LTM-ReportContent-v1900,reportQuantity-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportQuantity
+W4-84e7e0bcabe0da51,LTM-ReportContent-v1900,reportQuantity-r19,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportQuantity
+W4-b0fcca827430069e,MeasIdleCarrierNR-r16,frequencyBandList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,frequencyBandList
+W4-63218b0d1b409f35,MeasObjectNR,absThreshCSI-RS-Consolidation,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-33d0d5d7851de1d0,MeasObjectNR,absThreshSS-BlocksConsolidation,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-33d0d5d7851de1d0,MeasObjectNR,absThreshSS-BlocksConsolidation,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-d02aa5503ad303e6,MeasObjectNR,allowedCellsToAddModList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-0852dd6e3d6f934e,MeasObjectNR,allowedCellsToRemoveList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-0fc7102c75dfbc03,MeasObjectNR,associatedMeasGapCSIRS-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-7d95b3a11f43d078,MeasObjectNR,associatedMeasGapCSIRS2-v1720,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-da7df34a23633908,MeasObjectNR,associatedMeasGapSSB-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-d78f42d7ff7f6640,MeasObjectNR,associatedMeasGapSSB2-v1720,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-aca0a2a4c3cf6a92,MeasObjectNR,cellsToAddModList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-d8f1f3f68e419e3b,MeasObjectNR,cellsToRemoveList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-e9be745511214044,MeasObjectNR,excludedCellsToAddModList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-8630536830fa1160,MeasObjectNR,excludedCellsToRemoveList,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-e75e0d5c8275ff1b,MeasObjectNR,freqBandIndicatorNR,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-51eb114c90e1467e,MeasObjectNR,measCyclePSCell-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-31ee2c579003862d,MeasObjectNR,measCycleSCell,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-b1940ef48fa23af0,MeasObjectNR,measSequence-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-730ee4a166f03a56,MeasObjectNR,neighSCellMeasSkipping-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-e3157715a3c12132,MeasObjectNR,nrofCSI-RS-ResourcesToAverage,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-0ca9882271038ccc,MeasObjectNR,nrofSS-BlocksToAverage,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-90c5ea1616199e41,MeasObjectNR,offsetMO,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-c676ce943a588bfe,MeasObjectNR,quantityConfigIndex,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-0c931d92ff3a0d2f,MeasObjectNR,referenceSignalConfig,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-9ea915ece5b59e09,MeasObjectNR,smtc1,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-fba976d9b7e85376,MeasObjectNR,smtc2,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-84c162ce61f3c097,MeasObjectNR,smtc3list-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-1b643d5d9d5df84d,MeasObjectNR,smtc4list-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-289e143e646cd2ff,MeasObjectNR,smtc5list-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-bf88f706bab72ee1,MeasObjectNR,smtc6list-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-c8d61678e87320a8,MeasObjectNR,smtc7-SSBAdapt-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-d9ac12d04536b06a,MeasObjectNR,ssbFrequency,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,ssbFrequency
+W4-2f4701243e194773,MeasObjectNR,ssbSubcarrierSpacing,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-ad06c37668e4b482,MeasObjectNR,t312-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-23b77c3f379505f6,MeasObjectToAddMod,measObject.measObjectEUTRA,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,measObject
+W4-23b77c3f379505f6,MeasObjectToAddMod,measObject.measObjectEUTRA,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,container,measObject
+W4-4c2e7b3aeac8a7a1,MeasResultCellSFTD-NR,frameBoundaryOffsetResult,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,frameBoundaryOffsetResult
+W4-cadee84efc2e4324,MeasResultCellSFTD-NR,sfn-OffsetResult,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,sfn-OffsetResult
+W4-f68d0e0c43f4464e,MeasResultEUTRA,eutra-PhysCellId,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-bfa933d94632dd5c,MeasResultEUTRA,hsdn-Cell-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,hsdn-Cell
+W4-85beecd7e9233c49,MeasResultL1-r19,resultsSSB-Indexes-r19,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,resultsSSB-Indexes
+W4-c1e0cba8f45d99a0,MeasResultNR,choCandidate-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-6060469fc3f82df6,MeasResultNR,choConfig-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-e466ff1a9ce472d2,MeasResultNR,distanceFromReference2-r19,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-fc06a798e29cb3c3,MeasResultNR,measResult.cellResults,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,measResult
+W4-801881dbbc8c4043,MeasResultNR,measResult.rsIndexResults,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,rsIndexResults
+W4-801881dbbc8c4043,MeasResultNR,measResult.rsIndexResults,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,measResult
+W4-da490fb873a8d50e,MeasResultNR,measResult.rsIndexResults.resultsCSI-RS-Indexes,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,measResult
+W4-4cbc8bdc7320a88e,MeasResultNR,measResult.rsIndexResults.resultsSSB-Indexes,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,resultsSSB-Indexes
+W4-4cbc8bdc7320a88e,MeasResultNR,measResult.rsIndexResults.resultsSSB-Indexes,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,measResult
+W4-8d445e1309d2e545,MeasResultNR,physCellId,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-fdf3867f820ba940,MeasResultNR-SL-r16,measResultListCBR-NR-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-2190e885c33646bd,MeasResultNR-SL-r18,measResultListCBR-DedicatedSL-PRS-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-dd8afcc6d464afdd,MeasResultRLFNR-r16,measResult-r16.rsIndexResults-r16,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,rsIndexResults
+W4-d5a0894126bb12f5,MeasResultRxTxTimeDiff-r17,rxTxTimeDiff-ue-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-cea46d9530f532f7,MeasResults,measResultForRSSI-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-6e91f9c4d6bd4a9e,MeasResults,measResultNeighCells.measResultListEUTRA,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,measResultNeighCells
+W4-1cc28a11ec7e216e,MeasResults,measResultNeighCells.measResultListNR,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,measResultNeighCells
+W4-881063979928ccd6,MeasResults,measResultNeighCells.measResultListUTRA-FDD-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,measResultNeighCells
+W4-2fbed917998a2f3c,MeasResultSFTD-EUTRA,eutra-PhysCellId,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-7875a720417eafb3,MeasResultUTRA-FDD-r16,physCellId-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-5c5f4bfea541a433,NeedForGapsIntraFreq-r16,servCellId-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,servCellId
+W4-9668221a3a36880b,NeedForNCSG-IntraFreq-r17,servCellId-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,servCellId
+W4-17753b6da4f62126,NPN-IdentityInfo-r16,iab-Support-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-7e1023dfbabeb3e7,NPN-IdentityInfo-r16,mobileIAB-Support-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-c21071754f3398f2,NPN-IdentityInfo-r16,trackingAreaCode-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,trackingAreaCode
+W4-ac8ec12c846ee86a,NSAG-IdentityInfo-r17,trackingAreaCode-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,trackingAreaCode
+W4-ff5970b5e8da8afe,Orbital-r17,eccentricity-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-af200513d5a093c4,Orbital-r17,inclination-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-5b8429e7c4e833f5,Orbital-r17,longitude-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-96446513d691dcde,Orbital-r17,meanAnomaly-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-55c6159225cdb18e,Orbital-r17,periapsis-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-a8cc7aefaf0266c7,Orbital-r17,semiMajorAxis-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-8c1f96a0df4c1732,PCI-Range,range,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-d424642f79c6ab29,PCI-Range,start,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-4d3fc7cb3229eafa,PCI-RangeElement,pci-Range,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-6ca5efe805333f66,PCI-RangeElement,pci-RangeIndex,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-bf09f4935c2ac69f,PDCCH-ConfigSIB1,controlResourceSetZero,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-46d90db843e4ec7c,PDCCH-ConfigSIB1,searchSpaceZero,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-c84b29eab8b2793c,PeriodicalReportConfig,maxReportCells,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,maxReportCells
+W4-7629f17046c3fa38,PeriodicalReportConfig,measRSSI-ReportConfig-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,measRSSI-ReportConfig
+W4-fedcd5f8cb52017f,PeriodicalReportConfig,reportAmount,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportAmount
+W4-3b22dfb73b98a544,PeriodicalReportConfig,reportQuantityCell,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportQuantityCell
+W4-3b22dfb73b98a544,PeriodicalReportConfig,reportQuantityCell,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportQuantityCell
+W4-336bbd36b5d57820,PeriodicalReportConfigInterRAT,maxReportCells,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,maxReportCells
+W4-fb9651764abc6510,PeriodicalReportConfigInterRAT,reportAmount,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportAmount
+W4-8f9edb0f8572609d,PeriodicalReportConfigInterRAT,reportQuantity,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportQuantity
+W4-8f9edb0f8572609d,PeriodicalReportConfigInterRAT,reportQuantity,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportQuantity
+W4-a29483eefcfc7458,PeriodicalReportConfigNR-SL-r16,reportQuantity-r16,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportQuantity
+W4-be54d57fb9d8f9da,PLMN-Identity,mcc,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-7d02c1e141b42af0,PLMN-Identity,mnc,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-7b303325091d53c6,PLMN-IdentityInfo,iab-Support-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,PLMN-IdentityInfo
+W4-b60adaaacfcec698,PLMN-IdentityInfo,mobileIAB-Support-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,PLMN-IdentityInfo
+W4-32dabaa312eba256,PLMN-IdentityInfo,trackingAreaCode,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,trackingAreaCode
+W4-b5a05e1173d1cc16,PositionVelocity-r17,positionX-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-50a92c3e595b6d95,PositionVelocity-r17,positionY-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-5f364405b0ca460e,PositionVelocity-r17,positionZ-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-6b52728a0c6746fb,PositionVelocity-r17,velocityVX-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-cc64dd63822f6f98,PositionVelocity-r17,velocityVY-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-fd75cb3f5e1cbef5,PositionVelocity-r17,velocityVZ-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-fb5af2ea30fa0399,ReferenceSignalConfig,csi-rs-ResourceConfigMobility,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-f9e00df9f350383a,ReferenceSignalConfig,ssb-ConfigMobility,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-ac4e640e780981b3,ReportCGI-EUTRA,useAutonomousGaps-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,ReportConfigInterRAT
+W4-6db1e1c7c2eff5b8,ReportConfigInterRAT,reportType,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportType
+W4-6db1e1c7c2eff5b8,ReportConfigInterRAT,reportType,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,reportType
+W4-6db1e1c7c2eff5b8,ReportConfigInterRAT,reportType,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportType
+W4-8a16e1d8d4ede566,ReportConfigNR,reportType,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportType
+W4-8a16e1d8d4ede566,ReportConfigNR,reportType,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,reportType
+W4-8a16e1d8d4ede566,ReportConfigNR,reportType,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportType
+W4-1c4ebaf187fb6327,ReportConfigNR,reportType.cli-Periodical-r16,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,container,reportType
+W4-1c4ebaf187fb6327,ReportConfigNR,reportType.cli-Periodical-r16,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,reportType
+W4-836a61dacaea1b94,ReportConfigNR,reportType.reportOnScellActivation-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,reportType
+W4-836a61dacaea1b94,ReportConfigNR,reportType.reportOnScellActivation-r18,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,reportType
+W4-6f12a84f96565e6a,ReportConfigNR,reportType.reportSFTD,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,reportType
+W4-6f12a84f96565e6a,ReportConfigNR,reportType.reportSFTD,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,container,reportType
+W4-6f12a84f96565e6a,ReportConfigNR,reportType.reportSFTD,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,reportType
+W4-379c4006df92161b,ReportConfigNR,reportType.rxTxPeriodical-r17,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,container,reportType
+W4-379c4006df92161b,ReportConfigNR,reportType.rxTxPeriodical-r17,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,reportType
+W4-6805c738fbd22bb5,ReportConfigNR-SL-r16,reportType-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportType
+W4-6805c738fbd22bb5,ReportConfigNR-SL-r16,reportType-r16,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,reportType
+W4-6805c738fbd22bb5,ReportConfigNR-SL-r16,reportType-r16,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,shared_field_name,reportType
+W4-3ef2020ab3375684,ReportConfigToAddMod,reportConfig.reportConfigInterRAT,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,reportConfig
+W4-4df1986c90836418,ReportConfigToAddMod,reportConfig.reportConfigNR,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,reportConfig
+W4-41ca27a5557e0790,ReportConfigToAddMod,reportConfig.reportConfigNR-SL-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,reportConfig
+W4-41ca27a5557e0790,ReportConfigToAddMod,reportConfig.reportConfigNR-SL-r16,5.5.5,Measurement reporting,5.5.5.3,Sorting of cell measurement results,needs_context,container,reportConfig
+W4-750345ae8eaf780b,ReportOnScellActivation-r18,maxNrofRS-IndexesToReport-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,maxNrofRS-IndexesToReport
+W4-a3fb8325b2589477,ReportOnScellActivation-r18,reportQuantityRS-Indexes-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportQuantityRS-Indexes
+W4-a3fb8325b2589477,ReportOnScellActivation-r18,reportQuantityRS-Indexes-r18,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,reportQuantityRS-Indexes
+W4-74cb03b1a86bd895,ReportOnScellActivation-r18,rsType-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,rsType
+W4-aa97b76be6f29ecd,RMTC-Config-r16,ref-BWPId-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-035515afb2629efa,RMTC-Config-r16,rmtc-Bandwidth-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-276813f447ae5ff6,RMTC-Config-r16,rmtc-Frequency-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-709a1792b12a7610,RMTC-Config-r16,rmtc-Periodicity-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-11bab49eadb86816,RMTC-Config-r16,rmtc-SubframeOffset-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-02c936e0a799f422,RMTC-Config-r16,tci-StateInfo-r17.ref-ServCellId-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-b5fa646698b1b0c0,RMTC-Config-r16,tci-StateInfo-r17.tci-StateId-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-a0c53f03c6a746a5,RxTxPeriodical-r17,reportAmount-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,reportAmount
+W4-09b5b1b7f417d0e2,RxTxTimeDiff-r17,result-k5-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-e45b43df68a2e7c8,SCellConfig,npn-IdentityInfoList-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,npn-IdentityInfoList
+W4-3febde0580b5bec9,SCellConfig,plmn-IdentityInfoList-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,plmn-IdentityInfoList
+W4-a89ed1a029a74eaa,Sensor-NameList-r16,measUeOrientation,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,ReportConfigInterRAT
+W4-f7ee40fa750cc849,Sensor-NameList-r16,measUeSpeed,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,ReportConfigInterRAT
+W4-7e980128905f4c9e,Sensor-NameList-r16,measUncomBarPre-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,ReportConfigInterRAT
+W4-5ddfe1467fcf8295,SIB1-v1700-IEs,hsdn-Cell-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,shared_field_name,hsdn-Cell
+W4-388922c7cdd2aff6,SIB2,cellReselectionInfoCommon.absThreshSS-BlocksConsolidation,5.5.5,Measurement reporting,5.5.5.2,Reporting of beam measurement information,needs_context,shared_field_name,absThreshSS-BlocksConsolidation
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-19ef418483f1c785,SSB-ConfigMobility,cca-CellsToAddModList-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-0a3b310cfb4a7ce6,SSB-ConfigMobility,cca-CellsToRemoveList-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-f2990fa14c91ea03,SSB-ConfigMobility,deriveSSB-IndexFromCell,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-19a2f3c47ef01394,SSB-ConfigMobility,deriveSSB-IndexFromCellInter-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-4760076161d8d17e,SSB-ConfigMobility,ssb-PositionQCL-Common-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-a9854f5407c7e38d,SSB-ConfigMobility,ssb-PositionQCL-Common-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-115551865aaff7f9,SSB-ConfigMobility,ssb-ToMeasure,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-677e86099a1dc904,SSB-ConfigMobility,ssb-ToMeasureAltitudeBasedList-r18,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-96b33d1765679903,SSB-MTC2,pci-List,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-31f7a9adacab3242,SSB-MTC2,periodicity,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-16bc9c7e13d394d2,SSB-PositionQCL-CellsToAddMod-r16,physCellId-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-01ce0191b5d486e2,SSB-PositionQCL-CellsToAddMod-r16,ssb-PositionQCL-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasObjectNR
+W4-fa40ea1045c75f3d,UL-PDCP-ExcessDelayResult-r17,excessDelay-r17,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-eda012d5ee40a509,WLAN-Identifiers-r16,bssid-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-4bc04da349247ff2,WLAN-Identifiers-r16,hessid-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-d954d222a33047c9,WLAN-Identifiers-r16,ssid-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-b37d37cdb29968dc,WLAN-RTT-r16,rttAccuracy-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-72d78dbee5be2dc4,WLAN-RTT-r16,rttUnits-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport
+W4-3caf059e7c0b4a3b,WLAN-RTT-r16,rttValue-r16,5.5.5,Measurement reporting,5.5.5.1,General,needs_context,container,MeasurementReport

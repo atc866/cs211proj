@@ -1,0 +1,6 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-669063d1c8150ead,CondTriggerConfig-r16,condEventId.condEventT1-r17.duration-r17,5.3.5.13d,Application layer measurement configuration,5.3.5.13d,Application layer measurement configuration,needs_context,shared_field_name,duration
+W4-bb64b7cb29ff7ca4,ControlResourceSet,duration,5.3.5.13d,Application layer measurement configuration,5.3.5.13d,Application layer measurement configuration,needs_context,shared_field_name,duration
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.3.5.13d,Application layer measurement configuration,5.3.5.13d,Application layer measurement configuration,needs_context,container,setup
+W4-af4803cd29219c1c,SRS-PosUplinkTransmissionWindowConfig-r18,duration-r18,5.3.5.13d,Application layer measurement configuration,5.3.5.13d,Application layer measurement configuration,needs_context,shared_field_name,duration
+W4-9c60a2d7839ac902,SSB-MTC,duration,5.3.5.13d,Application layer measurement configuration,5.3.5.13d,Application layer measurement configuration,needs_context,shared_field_name,duration

@@ -1,0 +1,33 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-604adf7aa9eda517,CFRA,occasions.rach-ConfigGeneric,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,container,occasions
+W4-988c7188be192a62,CFRA,occasions.ssb-perRACH-Occasion,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,container,occasions
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,container,resources
+W4-e78a09626c9712e8,IntendedServiceAreaInfo-r19,areaCoordinates-r19.circleArea-r19.radius-r19,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB27
+W4-810b29153fd1506d,IntendedServiceAreaInfo-r19,areaCoordinates-r19.polygonArea-r19,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB27
+W4-162705b97bfe1bc2,InvalidSymbolPattern-r16,symbols-r16,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,symbols
+W4-c22d1c3f5c949f14,LTM-NZP-CSI-RS-ResourceSet-r19,repetition-r19,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,repetition
+W4-c22d1c3f5c949f14,LTM-NZP-CSI-RS-ResourceSet-r19,repetition-r19,5.9.1,Introduction,5.9.1.3,MCCH information validity and notification of changes,needs_context,shared_field_name,repetition
+W4-5f7563b1b3917ba3,LTM-SSB-Config-r18,ssb-PositionsInBurst-r18,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,ssb-PositionsInBurst
+W4-9d93e05d6750a139,MCCH-Config-r17,mcch-ModificationPeriod-r17,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB20
+W4-5a162b11db75dc8a,MCCH-Config-r17,mcch-RepetitionPeriodAndOffset-r17,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB20
+W4-7f70024f09a850ae,MCCH-Config-r17,mcch-WindowDuration-r17,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB20
+W4-055ea0053e1ad587,MCCH-Config-r17,mcch-WindowStartSlot-r17,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB20
+W4-59c0772a158e2142,NZP-CSI-RS-ResourceSet,repetition,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,repetition
+W4-59c0772a158e2142,NZP-CSI-RS-ResourceSet,repetition,5.9.1,Introduction,5.9.1.3,MCCH information validity and notification of changes,needs_context,shared_field_name,repetition
+W4-d4cb4b37192c8d13,OD-SIB1-Config-r19,ssb-PositionsInBurst-r19,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,ssb-PositionsInBurst
+W4-0dc28c0dc4c0094c,ServingCellConfigCommon,ssb-PositionsInBurst,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,ssb-PositionsInBurst
+W4-5d2edf2f3178876c,ServingCellConfigCommon,ssb-PositionsInBurst.longBitmap,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,container,ssb-PositionsInBurst
+W4-772fed1da95c533f,ServingCellConfigCommon,ssb-PositionsInBurst.mediumBitmap,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,container,ssb-PositionsInBurst
+W4-9eb65722be2319ed,ServingCellConfigCommon,ssb-PositionsInBurst.shortBitmap,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,container,ssb-PositionsInBurst
+W4-e8e01fb0c2c26477,ServingCellConfigCommon,tdd-UL-DL-ConfigurationCommon,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,tdd-UL-DL-ConfigurationCommon
+W4-41764da8d2910209,ServingCellConfigCommonSIB,ssb-PositionsInBurst,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,ssb-PositionsInBurst
+W4-6c8b54149cec6e1d,ServingCellConfigCommonSIB,ssb-PositionsInBurst.groupPresence,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,container,ssb-PositionsInBurst
+W4-86ea3c6450d20117,ServingCellConfigCommonSIB,ssb-PositionsInBurst.inOneGroup,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,container,ssb-PositionsInBurst
+W4-a75aeae6bb317c8c,ServingCellConfigCommonSIB,tdd-UL-DL-ConfigurationCommon,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,tdd-UL-DL-ConfigurationCommon
+W4-9e7256f4d78b274f,SIB20-r17,cfr-ConfigMCCH-MTCH-r17,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB20
+W4-19f051c703e24232,SIB20-r17,cfr-ConfigMCCH-MTCH-RedCap-r18,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB20
+W4-2d75bccea0d65327,SIB21-r17,mbs-FSAI-InterFreqList-r17,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB21
+W4-30796b4c14b2e06f,SIB21-r17,mbs-FSAI-IntraFreq-r17,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB21
+W4-f9e83f55cb92c120,SIB27-r19,intendedServiceAreaList-r19,5.9.1,Introduction,5.9.1.1,General,needs_context,container,SIB27
+W4-868687c667757f4b,SSB-MTC-AdditionalPCI-r17,ssb-PositionsInBurst-r17,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,ssb-PositionsInBurst
+W4-40024566d7d6c4fa,TDD-UL-DL-SlotConfig,symbols,5.9.1,Introduction,5.9.1.2,MCCH scheduling,needs_context,shared_field_name,symbols

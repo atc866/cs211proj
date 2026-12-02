@@ -1,0 +1,132 @@
+{
+  "source_snapshot": "TS 38.331 v19.3.0",
+  "inputs": [
+    {
+      "file": "beam_failure_recovery.csv.gz",
+      "rows": 95,
+      "unique_candidate_ids": 95
+    },
+    {
+      "file": "conditional_reconfiguration.csv.gz",
+      "rows": 1211,
+      "unique_candidate_ids": 1211
+    },
+    {
+      "file": "measurement_reporting.csv.gz",
+      "rows": 473,
+      "unique_candidate_ids": 473
+    },
+    {
+      "file": "radio_bearer_configuration.csv.gz",
+      "rows": 122,
+      "unique_candidate_ids": 122
+    },
+    {
+      "file": "rrc_connection_release.csv.gz",
+      "rows": 308,
+      "unique_candidate_ids": 308
+    },
+    {
+      "file": "rrc_connection_resume.csv.gz",
+      "rows": 1494,
+      "unique_candidate_ids": 1494
+    }
+  ],
+  "runs": [
+    {
+      "run": "pilot/codex",
+      "verified_rows": 16,
+      "candidate_rows_by_track": {
+        "functional": 5,
+        "operational": 7,
+        "cross_track": 7
+      },
+      "verdict_counts": {
+        "supported": 8,
+        "resolved_by_spec": 6,
+        "insufficient_evidence": 1,
+        "data_or_classification_issue": 1
+      },
+      "findings_file": "pilot/codex/verified_findings.csv"
+    },
+    {
+      "run": "pilot/gemini",
+      "verified_rows": 17,
+      "candidate_rows_by_track": {
+        "functional": 6,
+        "operational": 6,
+        "cross_track": 6
+      },
+      "verdict_counts": {
+        "supported": 4,
+        "resolved_by_spec": 7,
+        "insufficient_evidence": 5,
+        "data_or_classification_issue": 1
+      },
+      "findings_file": "pilot/gemini/verified_findings.csv"
+    },
+    {
+      "run": "round_2/codex",
+      "verified_rows": 20,
+      "candidate_rows_by_track": {
+        "functional": 12,
+        "operational": 7,
+        "cross_track": 7
+      },
+      "verdict_counts": {
+        "supported": 14,
+        "data_or_classification_issue": 1,
+        "insufficient_evidence": 3,
+        "resolved_by_spec": 2
+      },
+      "findings_file": "round_2/codex/verified_findings.csv"
+    },
+    {
+      "run": "round_2/gemini",
+      "verified_rows": 18,
+      "candidate_rows_by_track": {
+        "functional": 10,
+        "operational": 10,
+        "cross_track": 8
+      },
+      "verdict_counts": {
+        "supported": 16,
+        "insufficient_evidence": 1,
+        "resolved_by_spec": 1
+      },
+      "findings_file": "round_2/gemini/verified_findings.csv"
+    },
+    {
+      "run": "round_3/codex",
+      "verified_rows": 11,
+      "candidate_rows_by_track": {
+        "functional": 4,
+        "operational": 6,
+        "cross_track": 3
+      },
+      "verdict_counts": {
+        "supported": 7,
+        "resolved_by_spec": 3,
+        "insufficient_evidence": 1
+      },
+      "findings_file": "round_3/codex/verified_findings.csv"
+    },
+    {
+      "run": "round_3/gemini",
+      "verified_rows": 12,
+      "candidate_rows_by_track": {
+        "functional": 4,
+        "operational": 8,
+        "cross_track": 5
+      },
+      "verdict_counts": {
+        "insufficient_evidence": 1,
+        "resolved_by_spec": 1,
+        "supported": 10
+      },
+      "findings_file": "round_3/gemini/verified_findings.csv"
+    }
+  ],
+  "aggregation_note": "Counts describe each saved verifier output. Do not sum across providers or rounds as unique confirmed weaknesses.",
+  "pipeline_confirmed_totals_changed": false
+}

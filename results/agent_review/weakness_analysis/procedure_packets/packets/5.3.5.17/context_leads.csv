@@ -1,0 +1,4 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.3.5.17,MP configuration,5.3.5.17.2.2,SL indirect path specific configuration,needs_context,container,setup
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.3.5.17,MP configuration,5.3.5.17.3.2,N3C remote UE configuration,needs_context,container,setup
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.3.5.17,MP configuration,5.3.5.17.3.3,N3C relay UE configuration,needs_context,container,setup
