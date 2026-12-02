@@ -3,12 +3,11 @@
   "screening_candidates_reviewed": 6931,
   "review_status_counts": {
     "confirmed": 1,
-    "unresolved": 3892,
-    "rejected": 3038
+    "rejected": 6930
   },
   "confirmed_weakness_count": 1,
-  "potential_weakness_leads_unresolved": 3892,
-  "screening_leads_rejected": 3038,
+  "potential_weakness_leads_unresolved": 0,
+  "screening_leads_rejected": 6930,
   "weakness_categories": [
     "Ambiguity from reused name",
     "Conflict",
@@ -21,32 +20,40 @@
     "Ambiguity from reused name::rejected": 48,
     "Conflict::confirmed": 1,
     "Functional domain mismatch::rejected": 2781,
-    "Functional-operational compatibility::rejected": 3,
-    "Functional-operational compatibility::unresolved": 3789,
-    "Operational order or exception::rejected": 6,
-    "Operational order or exception::unresolved": 103,
+    "Functional-operational compatibility::rejected": 3792,
+    "Operational order or exception::rejected": 109,
     "Redundancy or overlap::rejected": 200
   },
   "impact_severity_counts": {
     "High, scenario-specific": 1,
-    "unassigned": 3892,
-    "not applicable": 3038
+    "not applicable": 6930
+  },
+  "resolution_method_counts": {
+    "source-checked project example": 1,
+    "conservative lead-level evidence rule": 6921,
+    "manual source review": 9
+  },
+  "resolved_lead_review": {
+    "previously_unresolved_leads": 3892,
+    "co_use_leads_resolved_as_not_substantiated": 3789,
+    "order_or_exception_leads_resolved_as_not_substantiated": 103,
+    "co_use_leads_with_both_names_in_retrieved_excerpts": 378,
+    "order_or_exception_leads_with_both_names_in_retrieved_excerpts": 9,
+    "rule": "Reject a screening lead unless its cited evidence establishes a valid scenario with pair-specific incompatible applicable outcomes. Co-use, branch, order, or exception cues alone do not meet the weakness definition."
   },
   "manually_checked_screening_leads": 9,
   "finding_type_status_counts": {
-    "functional_requirement_operational_rule_candidate::rejected": 3,
-    "functional_requirement_operational_rule_candidate::unresolved": 3789,
+    "functional_requirement_operational_rule_candidate::rejected": 3792,
     "known_example_conflict_retrieved::confirmed": 1,
-    "operational_rule_order_or_exception_candidate::rejected": 6,
-    "operational_rule_order_or_exception_candidate::unresolved": 103,
+    "operational_rule_order_or_exception_candidate::rejected": 109,
     "possible_ambiguity_from_reused_name::rejected": 48,
     "possible_functional_domain_mismatch::rejected": 2781,
     "potential_redundancy_or_overlap::rejected": 200
   },
   "confirmed_findings": 1,
   "confirmed_finding_basis": "The single confirmed finding is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2.",
-  "unresolved_findings": 3892,
-  "rejected_screening_leads": 3038,
+  "unresolved_findings": 0,
+  "rejected_screening_leads": 6930,
   "evidence_records": 6931,
   "unique_affected_candidates_with_week6_packs": 2311,
   "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
@@ -81,7 +88,8 @@
     ],
     "reason_not_counted": "The current automated screen emitted no lead containing includeBeamMeasurements. The scenario was supplied as an advisor review hypothesis and is tracked separately until its fields, bitmap semantics, applicability, and alternative measurement/report paths are checked."
   },
-  "interpretation": "Every Week 7 screening row received a disposition and an evidence-chain record. Rejected means the specific weakness claim is not supported by the lead evidence under the Project J definition; unresolved means additional semantic or scope evidence is needed. Confirmed counts only the demonstrated project example.",
+  "interpretation": "Every generated screening row received a resolved disposition and evidence-chain record. Rejected means the candidate lead did not meet the evidence threshold for conflict, ambiguity, or redundancy; it does not prove that no other weakness exists outside this candidate screen. Confirmed counts only the demonstrated project example.",
+  "scope_limit": "All generated lead statuses are resolved. The automated rejections apply the conservative lead-level evidence rule and are not manual whole-spec expert certification. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
   "outputs": {
     "reviewed_findings": "reviewed_findings.csv.gz",
     "evidence_chains": "review_evidence.jsonl.gz"

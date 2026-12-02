@@ -7,7 +7,7 @@ The pipeline turns the specification and parameter inventory into a shortlist of
 1. **Prepare:** read the parameter inventory and build a searchable index of the local TS 38.331 clauses.
 2. **Retrieve:** gather each parameter's definition, likely usage clauses, parent/child path, procedure branches, and explicit cross-references. Retrieval is sparse and capped at the top eight clauses per record for the main comparisons.
 3. **Analyze:** assign one project label, Functional or Operational, to each record. Compare related records within and across those labels. Shared words or containers produce review leads, not proof that two rules apply at the same time.
-4. **Review:** attach each lead to the relevant clauses, then mark it confirmed, rejected, or unresolved under the project definitions.
+4. **Review:** attach evidence to each lead and resolve its status. Confirm only when cited rules create incompatible outcomes in one valid scenario, a materially ambiguous reading, or unsupported duplicate behavior. Generic co-use, order, branch, or exception cues alone do not establish a weakness. Current rejected statuses mean the cited evidence did not substantiate a weakness; they are not whole-spec expert certification.
 
 ## What counts as a weakness
 

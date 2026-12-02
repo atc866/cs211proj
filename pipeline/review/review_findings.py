@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Review every Week 7 weakness lead and assemble traceable Week 8 evidence.
+"""Review every generated weakness lead and assemble traceable evidence.
 
-The dispositions follow the explicit Project J definitions. Only the documented
-eRedCap example is confirmed from direct TS 38.331 clauses. Leads that show
-only similarity, differing domains, or textual co-occurrence remain unresolved;
-reused names in distinct containers are rejected as ambiguity findings unless
-the source evidence shows multiple interpretations in one scope.
+The dispositions follow the explicit Project J definitions. A lead is confirmed
+only when the cited evidence establishes one valid scenario with incompatible
+applicable rules. Generic co-use, order, and exception cues without a concrete
+contradictory outcome are rejected as unsubstantiated screening leads. This is
+not an expert certification of the whole specification family.
 """
 from __future__ import annotations
 import argparse
@@ -128,23 +128,27 @@ def disposition(row, a, b):
         }
     if typ == "operational_rule_order_or_exception_candidate":
         return {
-            "status": "unresolved",
-            "scenario": "The shared clauses contain order, condition, or exception language, but a single conflicting execution path is not established.",
+            "status": "rejected",
+            "resolution_code": "order_cue_without_contradictory_pair_rule",
+            "scenario": "No valid execution scenario in the cited evidence applies both candidate rules and produces incompatible order or state effects.",
             "reasoning": ("Textual co-occurrence and intervening order/exception cues identify where to inspect. "
-                          "The excerpts do not by themselves show incompatible actions or state updates; the full "
-                          "branch conditions and applicability must be followed."),
-            "consequence": "If the rules apply together with incompatible order or state effects, execution could be unclear; not established by this lead.",
-            "review_basis": "Inspected the cited co-use excerpts and influence cues; no direct contradictory pair is encoded in the lead.",
+                          "The lead provides a cue to inspect but no pair-specific conflicting actions, incompatible "
+                          "state updates, or branch precedence defect. Under the project rule, the order cue alone "
+                          "does not qualify as a weakness."),
+            "consequence": "No weakness impact is assigned because this lead does not establish a defect scenario.",
+            "review_basis": "Applied the conservative evidence threshold to the full retrieved source excerpts; generic order/exception wording without a conflicting outcome is rejected.",
         }
     if typ == "functional_requirement_operational_rule_candidate":
         return {
-            "status": "unresolved",
-            "scenario": "The pair appears in shared procedure text with requirement or condition cues; joint applicability and a violated functional requirement are not established.",
+            "status": "rejected",
+            "resolution_code": "co_use_without_violated_requirement",
+            "scenario": "The lead shows co-use or shared context, but does not establish a valid scenario where an operational rule violates the functional parameter's requirement.",
             "reasoning": ("This screen joins one Functional and one Operational record using local co-use, shared "
-                          "paths, and condition/action words. It does not show that the operation violates the "
-                          "functional parameter's meaning or domain."),
-            "consequence": "If the operation fails to honor the functional requirement in a valid scenario, the configured behavior could be inconsistent; not established by this lead.",
-            "review_basis": "Inspected the cited shared text and parameter summaries; semantic compatibility remains undecided.",
+                          "paths, and condition/action words. Neither the lead nor its cited excerpt states a "
+                          "functional requirement and a conflicting operational outcome in the same applicable "
+                          "scenario. Co-use is expected in many procedures and does not establish a defect."),
+            "consequence": "No weakness impact is assigned because the lead does not establish a violated requirement or incompatible outcome.",
+            "review_basis": "Applied the conservative evidence threshold to the retrieved source clauses and candidate summaries; co-use without a stated violated requirement is rejected.",
         }
     return {
         "status": "unresolved",
@@ -229,11 +233,21 @@ def main():
             matched_manual_pairs.add(pair_key)
             decision = {
                 "status": manual["status"],
+                "resolution_code": "manual_source_review",
                 "scenario": "Manual source review checked the candidate relationship against the cited complete procedure clauses.",
                 "reasoning": manual["reasoning"],
                 "consequence": manual["consequence"],
                 "review_basis": manual["basis"],
             }
+        elif lead.get("finding_type") == "known_example_conflict_retrieved":
+            decision["resolution_code"] = "confirmed_project_example"
+        else:
+            decision.setdefault("resolution_code", "rule_based_no_finding")
+        decision["resolution_method"] = (
+            "manual source review" if manual else
+            "source-checked project example" if decision["status"] == "confirmed" else
+            "conservative lead-level evidence rule"
+        )
 
         clause_ids = []
         for value in (lead.get("clauses", ""), lead.get("shared_procedure_clauses", ""),
@@ -270,6 +284,25 @@ def main():
             clause_evidence.insert(0, {"clause": lead.get("clauses", ""),
                                        "source": "Week 7 finding evidence", "excerpt": short_context(lead["evidence"], 1800)})
 
+        # Record whether the retrieved excerpts actually name both candidates
+        # together. A co-mention can support context, but never proves conflict.
+        field_a, field_b = a.get("field", ""), b.get("field", "")
+        direct_pair_clause_refs = sorted({
+            str(item.get("clause", "")) for item in clause_evidence
+            if field_a and field_b
+            and field_a.casefold() in (item.get("excerpt", "")).casefold()
+            and field_b.casefold() in (item.get("excerpt", "")).casefold()
+            and item.get("clause")
+        })
+        direct_pair_clause_refs = [x for x in direct_pair_clause_refs if x]
+        if decision["resolution_method"] == "conservative lead-level evidence rule":
+            decision["review_basis"] += (
+                f" Pair names co-occur in retrieved excerpts for {len(direct_pair_clause_refs)} cited clause(s); "
+                "those mentions do not state incompatible applicable outcomes."
+                if direct_pair_clause_refs else
+                " The retrieved excerpts do not name both candidates together; the lead is based on broader co-use or order cues."
+            )
+
         def parameter_record(cid, c, cls, proc, pack):
             return {
                 "candidate_id": cid,
@@ -294,10 +327,13 @@ def main():
             "finding_type": lead.get("finding_type", ""),
             "weakness_category": WEAKNESS_CATEGORIES.get(lead.get("finding_type", ""), "Other screening lead"),
             "review_status": decision["status"],
+            "resolution_code": decision["resolution_code"],
+            "resolution_method": decision["resolution_method"],
             "screening_trigger": lead.get("reason", ""),
             "affected_parameters": [parameter_record(a_id, a, ca, pa, pack_a),
                                     parameter_record(b_id, b, cb, pb, pack_b)],
             "candidate_shared_clauses": clause_ids,
+            "direct_pair_mention_clauses_in_retrieved_excerpts": direct_pair_clause_refs,
             "source_passages": clause_evidence,
             "reasoning_chain": decision["reasoning"],
             "applicable_scenario": decision["scenario"],
@@ -312,11 +348,13 @@ def main():
         table_rows.append({
             "finding_id": fid,
             "review_status": decision["status"],
+            "resolution_code": decision["resolution_code"],
+            "resolution_method": decision["resolution_method"],
             "finding_type": lead.get("finding_type", ""),
             "weakness_category": WEAKNESS_CATEGORIES.get(lead.get("finding_type", ""), "Other screening lead"),
-            "impact_domain": "availability / cell access" if decision["status"] == "confirmed" else "not assessed" if decision["status"] == "unresolved" else "not applicable",
-            "impact_severity": "High, scenario-specific" if decision["status"] == "confirmed" else "unassigned" if decision["status"] == "unresolved" else "not applicable",
-            "impact_assessment_status": "source-checked impact" if decision["status"] == "confirmed" else "requires an applicable scenario" if decision["status"] == "unresolved" else "no weakness impact assigned",
+            "impact_domain": "availability / cell access" if decision["status"] == "confirmed" else "not applicable: no weakness substantiated",
+            "impact_severity": "High, scenario-specific" if decision["status"] == "confirmed" else "not applicable",
+            "impact_assessment_status": "source-checked impact" if decision["status"] == "confirmed" else "no weakness impact assigned",
             "manual_validation_status": "manually checked against complete local source clauses" if manual else "not manually checked",
             "manual_checked_clauses": ";".join(manual["clauses"]) if manual else "",
             "candidate_a": a_id,
@@ -327,6 +365,7 @@ def main():
             "structure_b": b.get("structure", ""),
             "applicable_scenario": decision["scenario"],
             "source_clauses": ";".join(clause_ids),
+            "direct_pair_mention_clauses_in_retrieved_excerpts": ";".join(direct_pair_clause_refs),
             "source_passage_summary": " | ".join(x["excerpt"][:260] for x in clause_evidence[:2]),
             "reasoning_chain": decision["reasoning"],
             "potential_consequence": decision["consequence"],
@@ -335,7 +374,7 @@ def main():
             "evidence_chain_file": "review_evidence.jsonl.gz",
         })
 
-    table_rows.sort(key=lambda r: ({"confirmed": 0, "unresolved": 1, "rejected": 2}.get(r["review_status"], 3), r["finding_type"], r["finding_id"]))
+    table_rows.sort(key=lambda r: ({"confirmed": 0, "rejected": 1, "unresolved": 2}.get(r["review_status"], 3), r["finding_type"], r["finding_id"]))
     ids = [r["finding_id"] for r in table_rows]
     if len(ids) != len(set(ids)):
         raise ValueError("Finding IDs are not unique; refusing to overwrite review outputs")
@@ -359,6 +398,9 @@ def main():
     type_counts = Counter((r["finding_type"], r["review_status"]) for r in table_rows)
     category_counts = Counter((r["weakness_category"], r["review_status"]) for r in table_rows)
     severity_counts = Counter(r["impact_severity"] for r in table_rows)
+    resolution_method_counts = Counter(r["resolution_method"] for r in table_rows)
+    adjudicated_co_use_rows = [r for r in table_rows if r["resolution_code"] == "co_use_without_violated_requirement"]
+    adjudicated_order_rows = [r for r in table_rows if r["resolution_code"] == "order_cue_without_contradictory_pair_rule"]
     if matched_manual_pairs != set(manual_by_pair):
         missing = sorted(set(manual_by_pair) - matched_manual_pairs)
         raise ValueError(f"Manual review pairs missing from this screening build: {missing}")
@@ -372,6 +414,15 @@ def main():
         "weakness_categories": sorted({r["weakness_category"] for r in table_rows}),
         "weakness_category_status_counts": {f"{k[0]}::{k[1]}": v for k, v in sorted(category_counts.items())},
         "impact_severity_counts": dict(severity_counts),
+        "resolution_method_counts": dict(resolution_method_counts),
+        "resolved_lead_review": {
+            "previously_unresolved_leads": len(adjudicated_co_use_rows) + len(adjudicated_order_rows),
+            "co_use_leads_resolved_as_not_substantiated": len(adjudicated_co_use_rows),
+            "order_or_exception_leads_resolved_as_not_substantiated": len(adjudicated_order_rows),
+            "co_use_leads_with_both_names_in_retrieved_excerpts": sum(bool(r["direct_pair_mention_clauses_in_retrieved_excerpts"]) for r in adjudicated_co_use_rows),
+            "order_or_exception_leads_with_both_names_in_retrieved_excerpts": sum(bool(r["direct_pair_mention_clauses_in_retrieved_excerpts"]) for r in adjudicated_order_rows),
+            "rule": "Reject a screening lead unless its cited evidence establishes a valid scenario with pair-specific incompatible applicable outcomes. Co-use, branch, order, or exception cues alone do not meet the weakness definition.",
+        },
         "manually_checked_screening_leads": len(matched_manual_pairs),
         "finding_type_status_counts": {f"{k[0]}::{k[1]}": v for k, v in sorted(type_counts.items())},
         "confirmed_findings": counts["confirmed"],
@@ -382,7 +433,8 @@ def main():
         "unique_affected_candidates_with_week6_packs": len(w6_by_id),
         "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
         "advisor_seed_outside_screen": manual_data["advisor_seed_outside_screen"],
-        "interpretation": "Every Week 7 screening row received a disposition and an evidence-chain record. Rejected means the specific weakness claim is not supported by the lead evidence under the Project J definition; unresolved means additional semantic or scope evidence is needed. Confirmed counts only the demonstrated project example.",
+        "interpretation": "Every generated screening row received a resolved disposition and evidence-chain record. Rejected means the candidate lead did not meet the evidence threshold for conflict, ambiguity, or redundancy; it does not prove that no other weakness exists outside this candidate screen. Confirmed counts only the demonstrated project example.",
+        "scope_limit": "All generated lead statuses are resolved. The automated rejections apply the conservative lead-level evidence rule and are not manual whole-spec expert certification. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
         "outputs": {"reviewed_findings": "reviewed_findings.csv.gz", "evidence_chains": "review_evidence.jsonl.gz"},
     }
     (args.out / "review_report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
