@@ -1,0 +1,422 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-421790719b836533,AffectedFreqRange-r18,affectedBandwidth-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-bae1d229c73f3139,AffectedFreqRange-r18,centerFreq-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-f5937d7f6e698e2b,ApplicabilityInfoReport-r19,applicabilityInfoReportId-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-609ff8d7989e53c4,ApplicabilityInfoReport-r19,releaseConfigurationPreference-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-c2a36e9ff7cb242a,ApplicabilityReport-r19,applicabilityCellId-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-cdfd504202a9bd74,ApplicabilityReport-r19,applicabilityInfoReportList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-3a3cd8ed73f8b554,AS-Config,srs-PosRRC-InactiveValidityAreaPreConfigList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,srs-PosRRC-InactiveValidityAreaPreConfigList
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,resources
+W4-6782da5983849556,CGI-Info-Logging-r16,plmn-Identity-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,plmn-Identity
+W4-6782da5983849556,CGI-Info-Logging-r16,plmn-Identity-r16,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,shared_field_name,plmn-Identity
+W4-65551b9de0d01e9f,CGI-InfoNR,npn-IdentityInfoList-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,npn-IdentityInfoList
+W4-65551b9de0d01e9f,CGI-InfoNR,npn-IdentityInfoList-r16,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,shared_field_name,npn-IdentityInfoList
+W4-4ebd0fd1bb8172a1,CGI-InfoNR,plmn-IdentityInfoList,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,plmn-IdentityInfoList
+W4-4ebd0fd1bb8172a1,CGI-InfoNR,plmn-IdentityInfoList,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,shared_field_name,plmn-IdentityInfoList
+W4-8dfc5ba212adf06b,DataCollectionCandidateList-r19,dataCollectionCandidateIdList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-a2539ca37da839b9,DataCollectionCandidateList-r19,dataCollectionServCellIndex-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-292004f979672783,DataCollectionList-r19,dataCollectionIdList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-3f024f5b8385ea01,DataCollectionList-r19,dataCollectionStopServCellIndex-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-3655bb3e475a65f8,DataCollectionPreference-r19,dataCollectionPreferredConfigurationList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-cd5b3a6772278277,DataCollectionPreference-r19,dataCollectionRequest-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-54650c62504567b3,DataCollectionPreference-r19,dataCollectionStopConfigurationList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-8b12f004977909ac,DelayBudgetReport,type1,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-f38fc836194f62b7,DRB-ToAddMod,cnAssociation,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-f38fc836194f62b7,DRB-ToAddMod,cnAssociation,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-4ff0e50e1c207d74,DRB-ToAddMod,pdcp-Config,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-4ff0e50e1c207d74,DRB-ToAddMod,pdcp-Config,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-89df1d3cce452541,DRX-Preference-r16,preferredDRX-InactivityTimer-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-44ade7999d1cec30,DRX-Preference-r16,preferredDRX-LongCycle-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-e361b3a06f736c70,DRX-Preference-r16,preferredDRX-ShortCycle-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-2c849d7af59235a9,DRX-Preference-r16,preferredDRX-ShortCycleTimer-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-482e64031fa0f8b0,EthernetHeaderCompression-r16,ehc-Common-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-482e64031fa0f8b0,EthernetHeaderCompression-r16,ehc-Common-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-d25e6ff77ad60d04,EthernetHeaderCompression-r16,ehc-Downlink-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-d25e6ff77ad60d04,EthernetHeaderCompression-r16,ehc-Downlink-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-b45c529f8dbcf888,EthernetHeaderCompression-r16,ehc-Uplink-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-b45c529f8dbcf888,EthernetHeaderCompression-r16,ehc-Uplink-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-f74a4d256a241cec,GapOccasionCancelRatio-r19,gapConfigRatioList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-e2378ff16efcfd16,GapOccasionCancelRatio-r19,gapOccasionCancelRatioPerFR-PerUE-r19.perFR-r19.fr1-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-04b8c90a8e4f5bc8,GapOccasionCancelRatio-r19,gapOccasionCancelRatioPerFR-PerUE-r19.perFR-r19.fr2-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-fb11410c6be14385,GapOccasionCancelRatio-r19,gapOccasionCancelRatioPerFR-PerUE-r19.perUE-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-6ab172f31bb26573,GuardBand-r16,startCRB-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-6ab172f31bb26573,GuardBand-r16,startCRB-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-07c2eba61c1ec3e8,IDC-Assistance-r16,affectedCarrierFreqCombList-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-5ab9d412fdc8a696,IDC-Assistance-r16,affectedCarrierFreqList-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-0d157cf7f915ce5e,IDC-FDM-Assistance-r18,affectedCarrierFreqRangeCombList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-74581a32ce0e9694,IDC-FDM-Assistance-r18,affectedCarrierFreqRangeList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-fb268ab1f84e536c,IDC-TDM-Assistance-r18,activeDuration-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-2dd26f429578ce17,IDC-TDM-Assistance-r18,cycleLength-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-70d260de5db34c87,IDC-TDM-Assistance-r18,slotOffset-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-5ca4aacb49b9e8ab,IDC-TDM-Assistance-r18,startOffset-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-9849fdebd8dcf988,LoggedDataCollectionAssistance-r19,lowPowerState-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-30f792b374e5f086,LoggedDataCollectionAssistance-r19,memoryStatus-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-22a94d9be1f23a52,LPWUS-OffsetPreference-r19,timeOffset-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-4085d7add6845072,MaxBW-PreferenceFR2-2-r17,reducedMaxBW-FR2-2-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-986e098faa6b1e3c,MaxBW-PreferenceFR2-2-r17,reducedMaxBW-FR2-2-r17.reducedBW-FR2-2-DL-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-03f86be3a8cf1666,MaxBW-PreferenceFR2-2-r17,reducedMaxBW-FR2-2-r17.reducedBW-FR2-2-UL-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-56262c2fc1e7ff02,MaxMIMO-LayerPreferenceFR2-2-r17,reducedMaxMIMO-LayersFR2-2-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-cc2aa27a0a477fcd,MaxMIMO-LayerPreferenceFR2-2-r17,reducedMaxMIMO-LayersFR2-2-r17.reducedMIMO-LayersFR2-2-DL-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-d180e98635175012,MaxMIMO-LayerPreferenceFR2-2-r17,reducedMaxMIMO-LayersFR2-2-r17.reducedMIMO-LayersFR2-2-UL-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-6e91f9c4d6bd4a9e,MeasResults,measResultNeighCells.measResultListEUTRA,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,container,measResultNeighCells
+W4-1cc28a11ec7e216e,MeasResults,measResultNeighCells.measResultListNR,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,container,measResultNeighCells
+W4-881063979928ccd6,MeasResults,measResultNeighCells.measResultListUTRA-FDD-r16,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,container,measResultNeighCells
+W4-55bc0c418bd7ec12,MeasResults,measResultNeighCells.sl-MeasResultsCandRelay-r17,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,container,measResultNeighCells
+W4-f9da7c3a61ecc6cb,MinSchedulingOffsetPreference-r16,preferredK0-r16.preferredK0-SCS-120kHz-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-cb65dc166a08fc6d,MinSchedulingOffsetPreference-r16,preferredK0-r16.preferredK0-SCS-15kHz-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-3050cfd646c14c47,MinSchedulingOffsetPreference-r16,preferredK0-r16.preferredK0-SCS-30kHz-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-493f3aae8db3db4e,MinSchedulingOffsetPreference-r16,preferredK0-r16.preferredK0-SCS-60kHz-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-f94d26ba1e91d69e,MinSchedulingOffsetPreference-r16,preferredK2-r16.preferredK2-SCS-120kHz-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-8694916e67c501d6,MinSchedulingOffsetPreference-r16,preferredK2-r16.preferredK2-SCS-15kHz-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-0ae97498106b048d,MinSchedulingOffsetPreference-r16,preferredK2-r16.preferredK2-SCS-30kHz-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-84836769f69275b6,MinSchedulingOffsetPreference-r16,preferredK2-r16.preferredK2-SCS-60kHz-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-f51bc3bb77227b10,MinSchedulingOffsetPreferenceExt-r17,preferredK0-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-aae671f8eed64970,MinSchedulingOffsetPreferenceExt-r17,preferredK0-r17.preferredK0-SCS-480kHz-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-19c9baf32ce45a86,MinSchedulingOffsetPreferenceExt-r17,preferredK0-r17.preferredK0-SCS-960kHz-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-a8a7bf59a2f5c5c2,MinSchedulingOffsetPreferenceExt-r17,preferredK2-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-c61ef2e53235908d,MinSchedulingOffsetPreferenceExt-r17,preferredK2-r17.preferredK2-SCS-480kHz-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-4ed04f2531349187,MinSchedulingOffsetPreferenceExt-r17,preferredK2-r17.preferredK2-SCS-960kHz-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-3d0d5e0ae9fbe849,MobilityStateParameters,n-CellChangeHigh,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-90ff564d77ea8724,MobilityStateParameters,n-CellChangeMedium,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-7d1efdaac6f326cb,MobilityStateParameters,t-Evaluation,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-a41a5b264df23774,MobilityStateParameters,t-HystNormal,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-e5f36df1360b371a,MRB-ToAddMod-r17,mbs-SessionId-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-e5f36df1360b371a,MRB-ToAddMod-r17,mbs-SessionId-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-246adb8f1dbc7519,MRB-ToAddMod-r17,pdcp-Config-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-246adb8f1dbc7519,MRB-ToAddMod-r17,pdcp-Config-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-c6fd7c0cc2d26f0d,MUSIM-Assistance-r17,musim-GapPreferenceList-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-22191a7c7f2264c0,MUSIM-Assistance-r17,musim-PreferredRRC-State-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-cfbece0502cd70bd,MUSIM-Assistance-v1800,musim-CapRestriction-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-abb046220b935528,MUSIM-Assistance-v1800,musim-GapKeepPreference-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-4075e9113c86fe50,MUSIM-Assistance-v1800,musim-GapPriorityPreferenceList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-553bee8f84c113c8,MUSIM-Assistance-v1800,musim-NeedForGapsInfoNR-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-f6db04557821c548,MUSIM-CapabilityRestrictedBandParameters-r18,musim-bandEntryIndex-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-2258f0bf61b4214b,MUSIM-CapabilityRestrictedBandParameters-r18,musim-CapabilityRestricted-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-c361ce79e7f5263d,MUSIM-CapRestriction-r18,musim-AffectedBandsList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-e9e73f3c66ad96aa,MUSIM-CapRestriction-r18,musim-AvoidedBandsList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-230dde593a0ea752,MUSIM-CapRestriction-r18,musim-Cell-SCG-ToRelease-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-3cc143e69da86432,MUSIM-CapRestriction-r18,musim-CellToAffectList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-c73d3b2c57202a28,MUSIM-CapRestriction-r18,musim-MaxCC-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-33c5387e2ba894f0,MUSIM-Cell-SCG-ToRelease-r18,musim-CellToRelease-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-afa8a65e372c6aa0,MUSIM-Cell-SCG-ToRelease-r18,scg-ReleasePreference-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-a2178ff3a5d0f453,MUSIM-GapInfo-r17,musim-GapRepetitionAndOffset-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-4bf4fe0b148c232e,MUSIM-MaxCC-r18,musim-MaxCC-FR1-DL-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-32243a0f0ed5365f,MUSIM-MaxCC-r18,musim-MaxCC-FR1-UL-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-789f538a1e7ab9bd,MUSIM-MaxCC-r18,musim-MaxCC-FR2-1-DL-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-dab72baffa39da7f,MUSIM-MaxCC-r18,musim-MaxCC-FR2-2-DL-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-ccf13de16fe407f4,MUSIM-MaxCC-r18,musim-MaxCC-FR2-2-UL-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-fe945fa0e9b7ae2e,MUSIM-MaxCC-r18,musim-MaxCC-TotalDL-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-e5a6003c79e7415a,MUSIM-MaxCC-r18,musim-MaxCC-TotalUL-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-944225e5b1f92024,NeedForGapsInfoNR-r16,interFreq-needForGap-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-2ae29248aa7f8936,NeedForGapsInfoNR-r16,intraFreq-needForGap-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-df46ba17c3383e00,NeedForGapsIntraFreq-r16,gapIndicationIntra-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-5c5f4bfea541a433,NeedForGapsIntraFreq-r16,servCellId-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-3478e501e740edf6,NeedForGapsNR-r16,bandNR-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-359a0806fb951661,NeedForGapsNR-r16,gapIndication-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-90459b7ae9eb4ba4,NR-MultiBandInfo,freqBandIndicatorNR,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-4fa5d6237f95c587,NR-MultiBandInfoAerial-r18,freqBandIndicatorNR-Aerial-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-d0d94afa6027d703,OverheatingAssistance,reducedMaxBW-FR1,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-295ccdd683d67bc0,OverheatingAssistance,reducedMaxBW-FR2,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-dcc3e97a86915fa3,OverheatingAssistance,reducedMaxCCs,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-25e470ff9396c76e,OverheatingAssistance,reducedMaxMIMO-LayersFR1,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-28bb542fe7c2359a,OverheatingAssistance,reducedMaxMIMO-LayersFR2,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-0ac1fbf3c792ce35,OverheatingAssistance-r17,reducedMaxMIMO-LayersFR2-2,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-8e0c03cfbe913a55,PDCP-Config,cipheringDisabled,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-8e0c03cfbe913a55,PDCP-Config,cipheringDisabled,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-c35e0830bc55ae14,PDCP-Config,discardTimerExt-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-c35e0830bc55ae14,PDCP-Config,discardTimerExt-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-752bf8f1a6464476,PDCP-Config,discardTimerExt2-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-752bf8f1a6464476,PDCP-Config,discardTimerExt2-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-973b1bbb7ef0725e,PDCP-Config,discardTimerForLowImportance-r18,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-973b1bbb7ef0725e,PDCP-Config,discardTimerForLowImportance-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-4c3f7585055c3e7a,PDCP-Config,drb,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-4c3f7585055c3e7a,PDCP-Config,drb,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-6e2cda0bf91a2496,PDCP-Config,ethernetHeaderCompression-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-6e2cda0bf91a2496,PDCP-Config,ethernetHeaderCompression-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-37c4dc952ddfe338,PDCP-Config,initialRX-DELIV-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-37c4dc952ddfe338,PDCP-Config,initialRX-DELIV-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-37eabb0d2bf9da8f,PDCP-Config,moreThanOneRLC,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-37eabb0d2bf9da8f,PDCP-Config,moreThanOneRLC,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-0e6e453adfcb3f71,PDCP-Config,moreThanTwoRLC-DRB-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-0e6e453adfcb3f71,PDCP-Config,moreThanTwoRLC-DRB-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-f730348eca8c1ccb,PDCP-Config,pdu-SetDiscard-r18,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-f730348eca8c1ccb,PDCP-Config,pdu-SetDiscard-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-dfd67dff8bef4a90,PDCP-Config,primaryPathOnIndirectPath-r18,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-dfd67dff8bef4a90,PDCP-Config,primaryPathOnIndirectPath-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-e73e083e1c54fdc4,PDCP-Config,remainingTimeThresholdRLC-Polling-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-e73e083e1c54fdc4,PDCP-Config,remainingTimeThresholdRLC-Polling-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-516fb935d45fbe11,PDCP-Config,remainingTimeThresholdRLC-ReTx-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-516fb935d45fbe11,PDCP-Config,remainingTimeThresholdRLC-ReTx-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-eed2477e3209e347,PDCP-Config,sn-GapReport-r18,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-eed2477e3209e347,PDCP-Config,sn-GapReport-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-cb51c532f3ba3fa3,PDCP-Config,survivalTimeStateSupport-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-cb51c532f3ba3fa3,PDCP-Config,survivalTimeStateSupport-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-78e6bc390274b90c,PDCP-Config,t-Reordering,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-78e6bc390274b90c,PDCP-Config,t-Reordering,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-efaa55e04598a4f7,PDCP-Config,uplinkDataCompression-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-efaa55e04598a4f7,PDCP-Config,uplinkDataCompression-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-e2f4e09a301fc364,PLMN-RAN-AreaCell,plmn-Identity,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,plmn-Identity
+W4-e2f4e09a301fc364,PLMN-RAN-AreaCell,plmn-Identity,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,shared_field_name,plmn-Identity
+W4-9945a4efba28cecd,PLMN-RAN-AreaConfig,plmn-Identity,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,plmn-Identity
+W4-9945a4efba28cecd,PLMN-RAN-AreaConfig,plmn-Identity,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,shared_field_name,plmn-Identity
+W4-cda88775cbe43ccd,RadioBearerConfig,drb-ToAddModList,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-cda88775cbe43ccd,RadioBearerConfig,drb-ToAddModList,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-4d9329a16a6e1eb1,RadioBearerConfig,drb-ToReleaseList,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-4d9329a16a6e1eb1,RadioBearerConfig,drb-ToReleaseList,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-110dfb5c95025cbf,RadioBearerConfig,mrb-ToAddModList-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-110dfb5c95025cbf,RadioBearerConfig,mrb-ToAddModList-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-fc3fadacd3df55e3,RadioBearerConfig,mrb-ToReleaseList-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-fc3fadacd3df55e3,RadioBearerConfig,mrb-ToReleaseList-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-e26c545aab0d0fb7,RadioBearerConfig,securityConfig,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-e26c545aab0d0fb7,RadioBearerConfig,securityConfig,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-74b5959102563a72,RadioBearerConfig,srb-ToAddModList,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-74b5959102563a72,RadioBearerConfig,srb-ToAddModList,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-11bba7ecf57e94a3,RadioBearerConfig,srb3-ToRelease,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-11bba7ecf57e94a3,RadioBearerConfig,srb3-ToRelease,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-6964964f18bc6b27,RadioBearerConfig,srb4-ToAddMod-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-6964964f18bc6b27,RadioBearerConfig,srb4-ToAddMod-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-96a7ad629074460a,RadioBearerConfig,srb4-ToRelease-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-96a7ad629074460a,RadioBearerConfig,srb4-ToRelease-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-da8b5ad6114fc7e0,RadioBearerConfig,srb5-ToAddMod-r18,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-da8b5ad6114fc7e0,RadioBearerConfig,srb5-ToAddMod-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-9296caf6c7a79be8,RadioBearerConfig,srb5-ToRelease-r18,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-9296caf6c7a79be8,RadioBearerConfig,srb5-ToRelease-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-3b5f093fccc0d020,RadioBearerConfig,srb6-ToAddMod-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-3b5f093fccc0d020,RadioBearerConfig,srb6-ToAddMod-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-14387a4184717623,RadioBearerConfig,srb6-ToRelease-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-14387a4184717623,RadioBearerConfig,srb6-ToRelease-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-294e71806e01834b,ReducedMaxCCs-r16,reducedCCsDL-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-2801032859fba09d,ReducedMaxCCs-r16,reducedCCsUL-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-fd7c83152093b99f,ReestabUE-Identity,c-RNTI,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCReestablishmentRequest
+W4-3cbabe0bd5e43aae,ReestabUE-Identity,physCellId,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCReestablishmentRequest
+W4-eddc8fbf9adc35d7,ReestabUE-Identity,shortMAC-I,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCReestablishmentRequest
+W4-eed43c3aa6ff4278,ReleasePreference-r16,preferredRRC-State-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-570393035e65e970,RRCReconfiguration-IEs,radioBearerConfig,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,radioBearerConfig
+W4-d2d3d020eade6727,RRCReestablishment-v1700-IEs,sl-L2RemoteUE-Config-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,sl-L2RemoteUE-Config
+W4-cd75c51a0ebb5124,RRCReestablishmentRequest-IEs,reestablishmentCause,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCReestablishmentRequest
+W4-62bd3a97d9148b91,RRCReestablishmentRequest-IEs,ue-Identity,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCReestablishmentRequest
+W4-61f26a3a0576c8d3,RRCResume-IEs,radioBearerConfig,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,radioBearerConfig
+W4-22182276efada6c5,RRCResume-v1700-IEs,sl-L2RemoteUE-Config-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,sl-L2RemoteUE-Config
+W4-6f18e10bfa58e112,RRCResumeRequest-IEs,resumeCause,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCResumeRequest
+W4-80b9057a2712e26b,RRCResumeRequest-IEs,resumeIdentity,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCResumeRequest
+W4-112d132f00a5e0f8,RRCResumeRequest-IEs,resumeMAC-I,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCResumeRequest
+W4-e58d48743ca0aeed,RRCResumeRequest1-IEs,resumeCause,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCResumeRequest1
+W4-04e5966ae0e27791,RRCResumeRequest1-IEs,resumeIdentity,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCResumeRequest1
+W4-800aece9f2b16b7d,RRCResumeRequest1-IEs,resumeMAC-I,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCResumeRequest1
+W4-7177050b6ae0f00d,RRCSetupComplete-IEs,ng-5G-S-TMSI-Value,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetupComplete
+W4-939f7490327806c6,S-NSSAI,sst,5.3.3,RRC connection establishment,5.3.3.2,Initiation,needs_context,container,S-NSSAI
+W4-939f7490327806c6,S-NSSAI,sst,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,S-NSSAI
+W4-939f7490327806c6,S-NSSAI,sst,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetupComplete
+W4-8ba543589503e782,S-NSSAI,sst-SD,5.3.3,RRC connection establishment,5.3.3.2,Initiation,needs_context,container,S-NSSAI
+W4-8ba543589503e782,S-NSSAI,sst-SD,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,S-NSSAI
+W4-8ba543589503e782,S-NSSAI,sst-SD,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetupComplete
+W4-30fb917906c7d224,SBFD-Subband-Allocation-r19,firstDL-subbandlocationAndBandwidth-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-30fb917906c7d224,SBFD-Subband-Allocation-r19,firstDL-subbandlocationAndBandwidth-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-585a7a5402e39693,SBFD-Subband-Allocation-r19,secondDL-subbandlocationAndBandwidth-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-585a7a5402e39693,SBFD-Subband-Allocation-r19,secondDL-subbandlocationAndBandwidth-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-e8dabff8e60d62e2,SBFD-Subband-Allocation-r19,ul-subbandlocationAndBandwidth-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-e8dabff8e60d62e2,SBFD-Subband-Allocation-r19,ul-subbandlocationAndBandwidth-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-e45b43df68a2e7c8,SCellConfig,npn-IdentityInfoList-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,npn-IdentityInfoList
+W4-e45b43df68a2e7c8,SCellConfig,npn-IdentityInfoList-r17,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,shared_field_name,npn-IdentityInfoList
+W4-3febde0580b5bec9,SCellConfig,plmn-IdentityInfoList-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,plmn-IdentityInfoList
+W4-3febde0580b5bec9,SCellConfig,plmn-IdentityInfoList-r17,5.3.3,RRC connection establishment,5.3.3.7,T300 expiry,needs_context,shared_field_name,plmn-IdentityInfoList
+W4-8e3bb720849d0494,SCS-SpecificCarrier,carrierBandwidth,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-8e3bb720849d0494,SCS-SpecificCarrier,carrierBandwidth,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-22dd66347f632e7a,SCS-SpecificCarrier,offsetToCarrier,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-22dd66347f632e7a,SCS-SpecificCarrier,offsetToCarrier,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-dcef9a7a636a5954,SCS-SpecificCarrier,txDirectCurrentLocation,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-dcef9a7a636a5954,SCS-SpecificCarrier,txDirectCurrentLocation,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-dd7c2b995a8c77e9,SDAP-Config,defaultDRB,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-dd7c2b995a8c77e9,SDAP-Config,defaultDRB,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-473391189e68862f,SDAP-Config,mappedQoS-FlowsToAdd,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-473391189e68862f,SDAP-Config,mappedQoS-FlowsToAdd,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-030e3865a41b7b33,SDAP-Config,mappedQoS-FlowsToRelease,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-030e3865a41b7b33,SDAP-Config,mappedQoS-FlowsToRelease,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-a16af8ac8e7d254b,SDAP-Config,pdu-Session,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-a16af8ac8e7d254b,SDAP-Config,pdu-Session,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-ec08b637de7eb291,SDAP-Config,sdap-HeaderDL,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-ec08b637de7eb291,SDAP-Config,sdap-HeaderDL,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-9f5c2c90cc39ee5d,SDAP-Config,sdap-HeaderUL,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-9f5c2c90cc39ee5d,SDAP-Config,sdap-HeaderUL,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-56185a2843f398f1,SecurityAlgorithmConfig,cipheringAlgorithm,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-56185a2843f398f1,SecurityAlgorithmConfig,cipheringAlgorithm,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-d0cc1625a5e5f676,SecurityAlgorithmConfig,integrityProtAlgorithm,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-d0cc1625a5e5f676,SecurityAlgorithmConfig,integrityProtAlgorithm,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-12f8cf6284d32eec,SecurityConfig,securityAlgorithmConfig,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-12f8cf6284d32eec,SecurityConfig,securityAlgorithmConfig,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-dba6e46929eb05f2,ServingCellConfig,tag-Id,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,tag-Id
+W4-cda8ecc5654a1191,SIB12-r16,segmentContainer-r16,5.3.3,RRC connection establishment,5.3.3.1a,Conditions for establishing RRC Connection for NR sidelink communication/discovery/V2X sidelink communication/MP operation,needs_context,container,SIB12
+W4-070f97e3b95b7a46,SIB12-r16,segmentNumber-r16,5.3.3,RRC connection establishment,5.3.3.1a,Conditions for establishing RRC Connection for NR sidelink communication/discovery/V2X sidelink communication/MP operation,needs_context,container,SIB12
+W4-fb081341dd2cbd89,SIB12-r16,segmentType-r16,5.3.3,RRC connection establishment,5.3.3.1a,Conditions for establishing RRC Connection for NR sidelink communication/discovery/V2X sidelink communication/MP operation,needs_context,container,SIB12
+W4-9960dab223ee9715,SIB2,cellEquivalentSize-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-a67ea706fe219405,SIB2,cellReselectionInfoCommon,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-388922c7cdd2aff6,SIB2,cellReselectionInfoCommon.absThreshSS-BlocksConsolidation,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-6c1339b952216c08,SIB2,cellReselectionInfoCommon.nrofSS-BlocksToAverage,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-5eeb216fe767a848,SIB2,cellReselectionInfoCommon.q-Hyst,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-fdefbfe21ff06b63,SIB2,cellReselectionInfoCommon.rangeToBestCell,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-dfc892c644b4fd65,SIB2,cellReselectionInfoCommon.speedStateReselectionPars.q-HystSF,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,speedStateReselectionPars
+W4-734336caab0b449c,SIB2,cellReselectionServingFreqInfo,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-d5e8782d8a39c9e7,SIB2,cellReselectionServingFreqInfo.od-SIB1-CellReselectionPriority-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-f4f60dc354e4d802,SIB2,cellReselectionServingFreqInfo.od-SIB1-CellReselectionSubPriority-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-d6149a1ae699f4c8,SIB2,cellReselectionServingFreqInfo.s-NonIntraSearchP,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-64b64823baf318f2,SIB2,cellReselectionServingFreqInfo.s-NonIntraSearchQ,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-ad0973b34ed74b74,SIB2,cellReselectionServingFreqInfo.threshServingLowP,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-3ba90149bd224521,SIB2,cellReselectionServingFreqInfo.threshServingLowQ,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-4e4a71873df5b8ba,SIB2,intraFreqCellReselectionInfo,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-8ad025314d51e5f1,SIB2,intraFreqCellReselectionInfo.deriveSSB-IndexFromCell,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-ec5caa502f91890a,SIB2,intraFreqCellReselectionInfo.frequencyBandListAerial-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-df3baf2ca6a6d091,SIB2,intraFreqCellReselectionInfo.p-Max,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-5ff957cdf2636efb,SIB2,intraFreqCellReselectionInfo.q-QualMin,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-0e2de8b45851d5a2,SIB2,intraFreqCellReselectionInfo.q-RxLevMin,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-77fc9882cb656ef9,SIB2,intraFreqCellReselectionInfo.q-RxLevMinSUL,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-556d08bce4e4a8b1,SIB2,intraFreqCellReselectionInfo.refLocMapList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-d055bec8f68149f2,SIB2,intraFreqCellReselectionInfo.s-IntraSearchP,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-ad7d393047885d16,SIB2,intraFreqCellReselectionInfo.s-IntraSearchQ,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-e451c05f1615b811,SIB2,intraFreqCellReselectionInfo.smtc,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-a7807b1973201b3f,SIB2,intraFreqCellReselectionInfo.smtc2-LP-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-f29644209d264b37,SIB2,intraFreqCellReselectionInfo.smtc4list-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-482590c9c9682ecc,SIB2,intraFreqCellReselectionInfo.smtc5list-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-1fcd0d4dee7142d9,SIB2,intraFreqCellReselectionInfo.ssb-ToMeasure,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-6804bca83646f6fb,SIB2,intraFreqCellReselectionInfo.t-ReselectionNR,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-76a29c233cffe05b,SIB2,intraFreqCellReselectionInfo.t-ReselectionNR-SF,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-1ef165483cc7843c,SIB2,lowMobilityEvaluationLPWUS-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-0c8c68a70b31b6ab,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onLR-ForLR-OnLPSS-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-685234beb527c638,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onLR-ForLR-OnSSB-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-c949faf295442baa,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onMR-ForLR-OnLPSS-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-c01a39771d6c8bd8,SIB2,lowMobilityEvaluationLPWUS-r19.rsrp-Threshold2onMR-ForLR-OnSSB-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-a97c78c3f4d9dbce,SIB2,lowMobilityEvaluationLPWUS-r19.s-SearchDeltaP-LPWUS-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-a42b093e4e98fd5d,SIB2,lowMobilityEvaluationLPWUS-r19.t-SearchDeltaP-LPWUS-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-1846ba26e7453c14,SIB2,offloadMeasurementForServingCell-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-e775410f9058a9ac,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-dfe6d6696153b4a2,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19.rsrpThresholdLR5-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-b3787361a70cf805,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-Exit-r19.rsrqThresholdLR5-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-89c5dcb292ea3eb0,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrpThresholdLR3-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-493497cf00c88a95,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-d335803d53bb3d64,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19.rsrpThresholdLR6-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-cfb639b5ac253930,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-Exit-r19.rsrqThresholdLR6-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-5bbbf4bf6ace308e,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrpThresholdLR4-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-ec3169b1dc138626,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrqThresholdLR4-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-86458c53987aede4,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-a41125f4a1c81eb6,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdP6-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-094ef352a1951617,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdQ6-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-e698c9f578291825,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-9af511c407f42f93,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdP5-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-76cb013ac04b448c,SIB2,offloadMeasurementForServingCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdQ5-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-f46c4fce070a1bf7,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-85c77b21e9e066b9,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16.s-SearchThresholdP-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-fb74ac67423c4279,SIB2,relaxedMeasurement-r16.cellEdgeEvaluation-r16.s-SearchThresholdQ-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-d538973dfb162e18,SIB2,relaxedMeasurement-r16.combineRelaxedMeasCondition-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-209b976cd7e91bcc,SIB2,relaxedMeasurement-r16.highPriorityMeasRelax-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-cc1f7c36f07bce59,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-a37072f96c88b4f0,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16.s-SearchDeltaP-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-280e62b322b73303,SIB2,relaxedMeasurement-r16.lowMobilityEvaluation-r16.t-SearchDeltaP-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-900520a5d9af83f1,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-569017da0d80639e,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17.s-SearchThresholdP2-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-eeb64bacaedffdc9,SIB2,relaxedMeasurement-r17.cellEdgeEvaluationWhileStationary-r17.s-SearchThresholdQ2-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-352c584064c1c6c5,SIB2,relaxedMeasurement-r17.combineRelaxedMeasCondition2-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-8e86fdd39d6b45d8,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-767b598ea747bc36,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17.s-SearchDeltaP-Stationary-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-c4afdbe3c6190bae,SIB2,relaxedMeasurement-r17.stationaryMobilityEvaluation-r17.t-SearchDeltaP-Stationary-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-b4ba664ffd992394,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-7b4f675291d33e11,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrpThresholdLR-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-ab1401b4545a592d,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnLPSS-r19.rsrqThresholdLR-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-09ac34e8a57dd6fe,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrpThresholdLR2-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-4bf204413b25d807,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnLR-ForLR-OnSSB-r19.rsrqThresholdLR2-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-6da25a2441e0cc85,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-d24f1f9cbf60eb4d,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdP4-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-95b9e94e261309b1,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnLPSS-r19.s-SearchThresholdQ4-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-401381ce506f5515,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-3ecd3bfc9dfc4ce1,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdP3-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-b456b0043880e249,SIB2,relaxedMeasurementForServingAndNeighboringCell-r19.cellEdgeEvaluationOnMR-ForLR-OnSSB-r19.s-SearchThresholdQ3-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-af6a1eefb40cb145,SIB2,ssb-ToMeasureAltitudeBasedList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-4e22a80578bd6024,SIB2,uav-PrioritizedFrequency-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-57fc911765203255,SIB2,uav-PrioritizedFrequencyAltitudeRange-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-bbf1b07b1ed6a2c3,SL-DRX-ConfigUC-r17,sl-drx-CycleStartOffset-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-bbf1b07b1ed6a2c3,SL-DRX-ConfigUC-r17,sl-drx-CycleStartOffset-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-fa153a36e5daa5ae,SL-DRX-ConfigUC-r17,sl-drx-onDurationTimer-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-fa153a36e5daa5ae,SL-DRX-ConfigUC-r17,sl-drx-onDurationTimer-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-2c1d670cedb3df1e,SL-DRX-GC-BC-QoS-r17,sl-DRX-GC-BC-OnDurationTimer-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-2c1d670cedb3df1e,SL-DRX-GC-BC-QoS-r17,sl-DRX-GC-BC-OnDurationTimer-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-fa3ea6e8cef4efdf,SL-EventTriggerConfig-r16,sl-EventId-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-fa3ea6e8cef4efdf,SL-EventTriggerConfig-r16,sl-EventId-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-f2ce4f3a00a0c3da,SL-FreqConfigExt-v1800,sl-EnergyDetectionConfig-r18,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-f2ce4f3a00a0c3da,SL-FreqConfigExt-v1800,sl-EnergyDetectionConfig-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-d14ed159d07a449a,SL-MeasObject-r16,frequencyInfoSL-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-d14ed159d07a449a,SL-MeasObject-r16,frequencyInfoSL-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-d460c310e15f240f,SL-PRS-ResourceSharedSL-PRS-RP-r18,sl-PRS-CombSizeN-AndReOffset-r18,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-d460c310e15f240f,SL-PRS-ResourceSharedSL-PRS-RP-r18,sl-PRS-CombSizeN-AndReOffset-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-0bccd77bec33d389,SL-PRS-TxInfo-r18,sl-PRS-Bandwidth-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-b2e115ef48b75e88,SL-PRS-TxInfo-r18,sl-PRS-DelayBudget-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-aa7d4fc1d979e91f,SL-PRS-TxInfo-r18,sl-PRS-Periodicity-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-81caad0d09c30456,SL-PRS-TxInfo-r18,sl-PRS-Priority-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-7a9b0ba4857b67d4,SL-ReportConfig-r16,sl-ReportType-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-7a9b0ba4857b67d4,SL-ReportConfig-r16,sl-ReportType-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-e48fa21cc0ddd96f,SL-SDAP-Config-r16,sl-MappedQoS-Flows-r16,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-e48fa21cc0ddd96f,SL-SDAP-Config-r16,sl-MappedQoS-Flows-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-509b6f47e4c4bccb,SL-TrafficPatternInfo-r16,messageSize-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-a1a56a4c902030eb,SL-TrafficPatternInfo-r16,sl-QoS-FlowIdentity-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-2e4fb2990d5a293d,SL-TrafficPatternInfo-r16,timingOffset-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-52609f082c4a7466,SL-TrafficPatternInfo-r16,trafficPeriodicity-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-fc0c4c7f445ccc86,SpeedStateScaleFactors,sf-High,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-ee4264143dd747f2,SpeedStateScaleFactors,sf-Medium,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-3fbb1fa902ddfa07,SRB-ToAddMod,discardOnPDCP,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-3fbb1fa902ddfa07,SRB-ToAddMod,discardOnPDCP,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-3a4f22a1e9a681b8,SRB-ToAddMod,pdcp-Config,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-3a4f22a1e9a681b8,SRB-ToAddMod,pdcp-Config,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-2cad21c2c224364b,SRB-ToAddMod,reestablishPDCP,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-2cad21c2c224364b,SRB-ToAddMod,reestablishPDCP,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-9bb4a0e4d0761b41,SRS-PosRRC-InactiveConfig-r17,inactivePosSRS-TimeAlignmentTimer-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,inactivePosSRS-TimeAlignmentTimer
+W4-1560d9ef65c72ad3,SRS-PosRRC-InactiveEnhancedConfig-r18,srs-PosRRC-InactiveValidityAreaPreConfigList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,srs-PosRRC-InactiveValidityAreaPreConfigList
+W4-85ba415e6dc3c304,SRS-PosTx-Hopping-r18,inactivePosSRS-TimeAlignmentTimer-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,inactivePosSRS-TimeAlignmentTimer
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-cc767b26f99a03a4,SSB-MTC2-LP-r16,pci-List,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,SIB2
+W4-97550a98cd6608f7,TAG,tag-Id,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,shared_field_name,tag-Id
+W4-ff36cb070e86b80d,TDD-UL-DL-ConfigCommon,referenceSubcarrierSpacing,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-ff36cb070e86b80d,TDD-UL-DL-ConfigCommon,referenceSubcarrierSpacing,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-bfb9bc6481e647e0,TDD-UL-DL-Pattern,nrofDownlinkSlots,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-bfb9bc6481e647e0,TDD-UL-DL-Pattern,nrofDownlinkSlots,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-0dc515c995a53d16,TDD-UL-DL-Pattern,nrofDownlinkSymbols,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-0dc515c995a53d16,TDD-UL-DL-Pattern,nrofDownlinkSymbols,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-36412dcfa96bc958,TDD-UL-DL-Pattern,nrofUplinkSlots,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-36412dcfa96bc958,TDD-UL-DL-Pattern,nrofUplinkSlots,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-86fcfd6fe6b9a7b1,TDD-UL-DL-Pattern,nrofUplinkSymbols,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-86fcfd6fe6b9a7b1,TDD-UL-DL-Pattern,nrofUplinkSymbols,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-38d180994c26f4a0,TDD-UL-DL-Pattern,sbfd-EndingSlotIndex-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-38d180994c26f4a0,TDD-UL-DL-Pattern,sbfd-EndingSlotIndex-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-f3e4a7bd38222b67,TDD-UL-DL-Pattern,sbfd-EndingSymbolIndex-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-f3e4a7bd38222b67,TDD-UL-DL-Pattern,sbfd-EndingSymbolIndex-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-8ef9e6dcd13c63a5,TDD-UL-DL-Pattern,sbfd-StartingSlotIndex-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-8ef9e6dcd13c63a5,TDD-UL-DL-Pattern,sbfd-StartingSlotIndex-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-be91d1c9817b6b19,TDD-UL-DL-Pattern,sbfd-StartingSymbolIndex-r19,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-be91d1c9817b6b19,TDD-UL-DL-Pattern,sbfd-StartingSymbolIndex-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-94aab5ff8cdbdb89,TMGI-r17,serviceId-r17,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-94aab5ff8cdbdb89,TMGI-r17,serviceId-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-cfdd3221d3c1d672,UEAssistanceInformation-IEs,delayBudgetReport,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-2a3e5bb7b2647029,UEAssistanceInformation-v1610-IEs,minSchedulingOffsetPreference-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-1ace45fa89f88e33,UEAssistanceInformation-v1610-IEs,referenceTimeInfoPreference-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-e7f88d1892a028ea,UEAssistanceInformation-v1610-IEs,sl-UE-AssistanceInformationNR-r16,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-05b4a806f3c810c0,UEAssistanceInformation-v1700-IEs,bfd-MeasRelaxationState-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-b87e1334c1faf6d2,UEAssistanceInformation-v1700-IEs,minSchedulingOffsetPreferenceExt-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-2023a8df6aa44b95,UEAssistanceInformation-v1700-IEs,nonSDT-DataIndication-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-f2bd5a7fbbf43cd3,UEAssistanceInformation-v1700-IEs,nonSDT-DataIndication-r17.resumeCause-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-44730d1b81dfb2e0,UEAssistanceInformation-v1700-IEs,propagationDelayDifference-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-f91311d8458006d0,UEAssistanceInformation-v1700-IEs,rlm-MeasRelaxationState-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-01536b512827780c,UEAssistanceInformation-v1700-IEs,rrm-MeasRelaxationFulfilment-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-8ee69919f3fa3eaa,UEAssistanceInformation-v1800-IEs,multiRx-PreferenceFR2-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-b97034abac15ace8,UEAssistanceInformation-v1800-IEs,n3c-RelayUE-InfoList-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-ecf6f0024acec0ac,UEAssistanceInformation-v1900-IEs,applicabilityReportList-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-f55b5af785d76ae7,UEAssistanceInformation-v1900-IEs,assisted-SSB-MTC-MG-Report-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-96ba38ff0daa11c9,UEAssistanceInformation-v1900-IEs,fbs-Preference-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-52a068d6747d9ba5,UEAssistanceInformation-v1900-IEs,loggedDataCollectionAssistance-r19,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-869b689e3bd075ea,UECapabilityInformation-IEs,ue-CapabilityRAT-ContainerList,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UECapabilityInformation
+W4-07f2e44c5e649e9c,UL-GapFR2-Preference-r17,ul-GapFR2-PatternPreference-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,UEAssistanceInformation
+W4-32afd41b15a5447f,UplinkDataCompression-r17,drb-ContinueUDC,5.3.3,RRC connection establishment,5.3.3.1,General,needs_context,container,RRCSetup
+W4-32afd41b15a5447f,UplinkDataCompression-r17,drb-ContinueUDC,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,RRCSetup
+W4-76bb1374dcdc642e,VarMobilityHistoryReport-r17,visitedPSCellInfoList-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,VarMobilityHistoryReport
+W4-27b232489ba3c0ee,VarSuccessHO-Report-r17,successHO-Report-r17,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,VarSuccessHO-Report
+W4-ad7334c08835f840,VarSuccessPSCell-Report-r18,successPSCell-Report-r18,5.3.3,RRC connection establishment,5.3.3.4,Reception of the RRCSetup by the UE,needs_context,container,VarSuccessPSCell-Report

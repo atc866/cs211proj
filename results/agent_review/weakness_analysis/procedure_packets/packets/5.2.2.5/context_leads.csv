@@ -1,0 +1,16 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-75fb11151776b121,NTN-CovEnh-r18,numberOfMsg4HARQ-ACK-Repetitions-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-c67c18fcd3e36736,NTN-CovEnh-r18,rsrp-ThresholdMsg4HARQ-ACK-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-7abfbc0e601e9cb6,SatSwitchWithReSync-r18,ssb-TimeOffset-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-1940ddd66094313c,SatSwitchWithReSync-r18,t-ServiceStart-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-609bf457b76cf07b,SIB19-r17,distanceThresh-r17,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-a4ba4f76417f34d9,SIB19-r17,movingReferenceLocation-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-80707b89b6613cbd,SIB19-r17,ntn-NeighCellConfigList-r17,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-4fa53f05d24dab71,SIB19-r17,ntn-NeighCellConfigListExt-v1720,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-d04e58cd9031386d,SIB19-r17,referenceLocation-r17,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-5cd5a91f2c4c442c,SIB19-r17,refLocList-r19,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-2e4f2d91e3909d8c,SIB19-r17,satSwitchWithReSync-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-664c5681e2a74987,SIB19-r17,t-Service-r17,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB19
+W4-f104fc0d15f7eacd,SIB22-r18,atg-Config-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB22
+W4-ea4bf4cf76eaf9b3,SIB22-r18,atg-NeighCellConfigList-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB22
+W4-7e9647fc79c370c9,SIB22-r18,hs-ATG-CellReselectionSet-r18,5.2.2.5,Essential system information missing,5.2.2.5,Essential system information missing,needs_context,container,SIB22

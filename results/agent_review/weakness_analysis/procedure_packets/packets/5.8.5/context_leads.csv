@@ -1,0 +1,10 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-cda8ecc5654a1191,SIB12-r16,segmentContainer-r16,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.2,Initiation,needs_context,container,SIB12
+W4-cda8ecc5654a1191,SIB12-r16,segmentContainer-r16,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.3,Transmission of SLSS,needs_context,container,SIB12
+W4-070f97e3b95b7a46,SIB12-r16,segmentNumber-r16,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.2,Initiation,needs_context,container,SIB12
+W4-070f97e3b95b7a46,SIB12-r16,segmentNumber-r16,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.3,Transmission of SLSS,needs_context,container,SIB12
+W4-fb081341dd2cbd89,SIB12-r16,segmentType-r16,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.2,Initiation,needs_context,container,SIB12
+W4-fb081341dd2cbd89,SIB12-r16,segmentType-r16,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.3,Transmission of SLSS,needs_context,container,SIB12
+W4-ccf5d3c835848537,SIB23-r18,segmentContainer-r18,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.3,Transmission of SLSS,needs_context,container,SIB23
+W4-0610014a18d4bf1b,SIB23-r18,segmentNumber-r18,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.3,Transmission of SLSS,needs_context,container,SIB23
+W4-cee4d271bbc419a5,SIB23-r18,segmentType-r18,5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,5.8.5.3,Transmission of SLSS,needs_context,container,SIB23

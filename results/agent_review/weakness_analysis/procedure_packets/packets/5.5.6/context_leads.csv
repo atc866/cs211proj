@@ -1,0 +1,2 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-e868a0e53ca06698,NR-PRS-MeasurementInfo-r16,nr-MeasPRS-RepetitionAndOffset-r16,5.5.6,Location measurement indication,5.5.6.3,Actions related to transmission of LocationMeasurementIndication message,needs_context,container,LocationMeasurementIndication

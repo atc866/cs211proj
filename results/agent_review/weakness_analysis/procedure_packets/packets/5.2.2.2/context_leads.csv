@@ -1,0 +1,52 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-5730c761bda27624,NPN-IdentityInfo-r16,cellReservedForOperatorUse-r16,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,NPN-IdentityInfoList
+W4-17753b6da4f62126,NPN-IdentityInfo-r16,iab-Support-r16,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,NPN-IdentityInfoList
+W4-7e1023dfbabeb3e7,NPN-IdentityInfo-r16,mobileIAB-Support-r18,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,NPN-IdentityInfoList
+W4-2952faa5392a50ed,NPN-IdentityInfo-r16,npn-IdentityList-r16,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,NPN-IdentityInfoList
+W4-af5e3460e6ae9f3c,NPN-IdentityInfo-r16,ranac-r16,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,NPN-IdentityInfoList
+W4-c21071754f3398f2,NPN-IdentityInfo-r16,trackingAreaCode-r16,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,NPN-IdentityInfoList
+W4-be54d57fb9d8f9da,PLMN-Identity,mcc,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,PLMN-Identity
+W4-7d02c1e141b42af0,PLMN-Identity,mnc,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,PLMN-Identity
+W4-b1a74bfce98f57e3,PLMN-IdentityInfo,gNB-ID-Length-r17,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,PLMN-IdentityInfoList
+W4-7b303325091d53c6,PLMN-IdentityInfo,iab-Support-r16,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,PLMN-IdentityInfoList
+W4-b60adaaacfcec698,PLMN-IdentityInfo,mobileIAB-Support-r18,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,PLMN-IdentityInfoList
+W4-007a13d18a48a583,PLMN-IdentityInfo,plmn-IdentityList,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,PLMN-IdentityInfoList
+W4-32dabaa312eba256,PLMN-IdentityInfo,trackingAreaCode,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,PLMN-IdentityInfoList
+W4-7a559dc7de5d2f19,PLMN-IdentityInfo,trackingAreaList-r17,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,PLMN-IdentityInfoList
+W4-5feb6680d03cf607,SIB6,messageIdentifier,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB6
+W4-5feb6680d03cf607,SIB6,messageIdentifier,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB6
+W4-a36bb3794640d91d,SIB6,serialNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB6
+W4-a36bb3794640d91d,SIB6,serialNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB6
+W4-bdb0073bd63f0939,SIB6,warningAreaCoordinates-r19,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB6
+W4-bdb0073bd63f0939,SIB6,warningAreaCoordinates-r19,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB6
+W4-d59738de3ab03444,SIB6,warningType,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB6
+W4-d59738de3ab03444,SIB6,warningType,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB6
+W4-189a2b94c9c2b543,SIB7,dataCodingScheme,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB7
+W4-189a2b94c9c2b543,SIB7,dataCodingScheme,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB7
+W4-3456a624e3878a5f,SIB7,messageIdentifier,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB7
+W4-3456a624e3878a5f,SIB7,messageIdentifier,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB7
+W4-67ae04fdb1ba4bac,SIB7,serialNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB7
+W4-67ae04fdb1ba4bac,SIB7,serialNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB7
+W4-0a6809bf0fb23ee7,SIB7,warningMessageSegment,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB7
+W4-0a6809bf0fb23ee7,SIB7,warningMessageSegment,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB7
+W4-fedfc6f07effe51b,SIB7,warningMessageSegmentNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB7
+W4-fedfc6f07effe51b,SIB7,warningMessageSegmentNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB7
+W4-c30661cea5a98d38,SIB7,warningMessageSegmentType,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB7
+W4-c30661cea5a98d38,SIB7,warningMessageSegmentType,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB7
+W4-f877f9b9337eecd4,SIB8,dataCodingScheme,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB8
+W4-f877f9b9337eecd4,SIB8,dataCodingScheme,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB8
+W4-2bdbea47e2844fd6,SIB8,messageIdentifier,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB8
+W4-2bdbea47e2844fd6,SIB8,messageIdentifier,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB8
+W4-f46959e7026c70a7,SIB8,serialNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB8
+W4-f46959e7026c70a7,SIB8,serialNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB8
+W4-69f36e2dd0f6b71b,SIB8,warningAreaCoordinatesSegment,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB8
+W4-69f36e2dd0f6b71b,SIB8,warningAreaCoordinatesSegment,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB8
+W4-757f7c8fc6f77bd5,SIB8,warningMessageSegment,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB8
+W4-757f7c8fc6f77bd5,SIB8,warningMessageSegment,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB8
+W4-170b585e17746379,SIB8,warningMessageSegmentNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB8
+W4-170b585e17746379,SIB8,warningMessageSegmentNumber,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB8
+W4-3a86d677bef6643f,SIB8,warningMessageSegmentType,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.1,SIB validity,needs_context,container,SIB8
+W4-3a86d677bef6643f,SIB8,warningMessageSegmentType,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,container,SIB8
+W4-654fa2d7ed841e79,SSB-MTC-AdditionalPCI-r17,periodicity-r17,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,shared_field_name,periodicity
+W4-31f7a9adacab3242,SSB-MTC2,periodicity,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,shared_field_name,periodicity
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.2.2.2,SIB validity and need to (re)-acquire SIB,5.2.2.2.2,SI change indication and PWS notification,needs_context,shared_field_name,periodicity

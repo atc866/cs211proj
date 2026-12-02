@@ -1,0 +1,12 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-65551b9de0d01e9f,CGI-InfoNR,npn-IdentityInfoList-r16,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,shared_field_name,npn-IdentityInfoList
+W4-4abb17013eedef3b,InterFreqCAG-CellListPerPLMN-r16,plmn-IdentityIndex-r16,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,shared_field_name,plmn-IdentityIndex
+W4-6eaaa4ca93305027,IntraFreqCAG-CellListPerPLMN-r16,plmn-IdentityIndex-r16,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,shared_field_name,plmn-IdentityIndex
+W4-cfb77d80d69e905b,PLMN-IdentityInfo,cellIdentity,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,container,PLMN-IdentityInfo
+W4-b1a74bfce98f57e3,PLMN-IdentityInfo,gNB-ID-Length-r17,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,container,PLMN-IdentityInfo
+W4-7b303325091d53c6,PLMN-IdentityInfo,iab-Support-r16,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,container,PLMN-IdentityInfo
+W4-b60adaaacfcec698,PLMN-IdentityInfo,mobileIAB-Support-r18,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,container,PLMN-IdentityInfo
+W4-007a13d18a48a583,PLMN-IdentityInfo,plmn-IdentityList,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,container,PLMN-IdentityInfo
+W4-32dabaa312eba256,PLMN-IdentityInfo,trackingAreaCode,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,container,PLMN-IdentityInfo
+W4-7a559dc7de5d2f19,PLMN-IdentityInfo,trackingAreaList-r17,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,container,PLMN-IdentityInfo
+W4-e45b43df68a2e7c8,SCellConfig,npn-IdentityInfoList-r17,5.3.14,Unified Access Control,5.3.14.2,Initiation,needs_context,shared_field_name,npn-IdentityInfoList

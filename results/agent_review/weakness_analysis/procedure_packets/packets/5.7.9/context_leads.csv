@@ -1,0 +1,2 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-76bb1374dcdc642e,VarMobilityHistoryReport-r17,visitedPSCellInfoList-r17,5.7.9,Mobility history information,5.7.9.3,Release of Mobility History Information,needs_context,container,VarMobilityHistoryReport

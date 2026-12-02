@@ -33,3 +33,9 @@ There are 6,968 parameter records and 6,931 screening leads. The 6,931 generated
 - `archive/` holds superseded notes and material kept for reference.
 
 Most people only need this page, [the results](docs/RESULTS.md), and the `run_pipeline.py` command. The pipeline folders contain implementation details.
+
+## Agent-reviewed classifications
+
+The [agent review archive](results/agent_review/README.md) preserves the separate 2,617-field batch classification, calibration artifacts, source evidence, and audit flags. Read its [process README](results/agent_review/classification/README.md) for the method and scope. These results are not yet consumed by `run_pipeline.py`.
+
+The archive also includes [agent weakness-analysis results](results/agent_review/weakness_analysis/README.md) from the pilot and rounds 2–3, with separate Codex/Gemini run counts and supporting evidence.

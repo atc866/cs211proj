@@ -1,0 +1,6 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-c22d1c3f5c949f14,LTM-NZP-CSI-RS-ResourceSet-r19,repetition-r19,5.2.1,Introduction,5.2.1,Introduction,needs_context,shared_field_name,repetition
+W4-59c0772a158e2142,NZP-CSI-RS-ResourceSet,repetition,5.2.1,Introduction,5.2.1,Introduction,needs_context,shared_field_name,repetition
+W4-654fa2d7ed841e79,SSB-MTC-AdditionalPCI-r17,periodicity-r17,5.2.1,Introduction,5.2.1,Introduction,needs_context,shared_field_name,periodicity
+W4-31f7a9adacab3242,SSB-MTC2,periodicity,5.2.1,Introduction,5.2.1,Introduction,needs_context,shared_field_name,periodicity
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.2.1,Introduction,5.2.1,Introduction,needs_context,shared_field_name,periodicity

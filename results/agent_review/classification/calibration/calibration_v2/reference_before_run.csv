@@ -1,0 +1,13 @@
+candidate_id,group,structure,field_path,primary_category,secondary_category,reference_rationale
+W4-f94d26ba1e91d69e,borderline,MinSchedulingOffsetPreference-r16,preferredK2-r16.preferredK2-SCS-120kHz-r16,functional,,The UE reports desired K2. The value does not directly set the network schedule.
+W4-33c5387e2ba894f0,borderline,MUSIM-Cell-SCG-ToRelease-r18,musim-CellToRelease-r18,functional,,The release list carries the UE preference. Its entries identify requested cells in the reporting procedure.
+W4-2ae29248aa7f8936,borderline,NeedForGapsInfoNR-r16,intraFreq-needForGap-r16,functional,operational,Its immediate role is to carry gap requirements. A no-gap entry also gates inclusion of interruption information.
+W4-d2d3d020eade6727,borderline,RRCReestablishment-v1700-IEs,sl-L2RemoteUE-Config-r17,operational,functional,The setup/release wrapper directs configuration or removal. The setup payload supplies the parameters used to configure SRAP behavior.
+W4-42e613f393164f07,borderline,ApplicabilityReportConfig-r19,applicabilityConfigToAddModList-r19,operational,functional,A nonempty list is an explicit gate for including report entries in the reconfiguration response. The list also supplies sets of prediction-related parameters. Primary judgment is scoped to the supplied reception procedure.
+W4-74b5959102563a72,borderline,RadioBearerConfig,srb-ToAddModList,operational,functional,List presence invokes bearer addition/reconfiguration and new identities lead to entity establishment. The entries also identify the bearers and supply their configuration.
+W4-d3b215b3561b17dd,borderline,CondTriggerConfig-r16,condEventId.condEventA5,operational,,"CondEventA5 is used to evaluate fulfillment for conditional reconfiguration, which can initiate its execution. This use is in the conditional reconfiguration procedure."
+W4-293b1d476ca5e1c7,borderline,SRS-CarrierSwitching,monitoringCells,functional,,The direct description identifies which serving cells are monitored. It does not show a separate operational decision.
+W4-5e58e000894a1c4e,clear,ReconfigurationWithSync,t304,operational,,The procedure starts T304 with this value as the timer duration.
+W4-3beb2c032d92ebde,clear,SuccessHO-Report-r17,targetCellInfo-r17.targetCellMeas-r17,functional,,The field supplies target-cell measurements included in the successful handover report.
+W4-72344aa04f126d43,clear,ServingCellConfigCommon,physCellId,functional,,This field identifies the physical cell the serving-cell configuration applies to.
+W4-b8b70c8cd2ae53f3,clear,EventTriggerConfig,eventId.eventD2-r18.hysteresisLocation-r18,operational,,Event D2 uses the field as Hys in entry and exit conditions. Clause 5.5.4.15a is the exact event scope.

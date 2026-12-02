@@ -1,0 +1,188 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-d13ac4470d24c788,CandidateTCI-State-r18,tci-StateId-r18,5.5.2,Measurement configuration,5.5.2.10a,RSSI measurement timing configuration,needs_context,shared_field_name,tci-StateId
+W4-11ecf73039ec39a9,CellIndividualOffsetList-r18,ssbFrequency-r18,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,ssbFrequency
+W4-11ecf73039ec39a9,CellIndividualOffsetList-r18,ssbFrequency-r18,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,ssbFrequency
+W4-88e8b029ab8b1a5b,CellsToAddMod,cellIndividualOffset,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-7a885af97518f969,CellsToAddMod,physCellId,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-c687614ff806d2b3,CellsToAddModExt-v1800,ntn-NeighbourCellInfo-r18,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,container,resources
+W4-669063d1c8150ead,CondTriggerConfig-r16,condEventId.condEventT1-r17.duration-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,duration
+W4-669063d1c8150ead,CondTriggerConfig-r16,condEventId.condEventT1-r17.duration-r17,5.5.2,Measurement configuration,5.5.2.10a,RSSI measurement timing configuration,needs_context,shared_field_name,duration
+W4-bb64b7cb29ff7ca4,ControlResourceSet,duration,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,duration
+W4-bb64b7cb29ff7ca4,ControlResourceSet,duration,5.5.2,Measurement configuration,5.5.2.10a,RSSI measurement timing configuration,needs_context,shared_field_name,duration
+W4-cc4cb9bf5a0b23f4,CSI-IM-Resource,periodicityAndOffset,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicityAndOffset
+W4-e3e5ebf83b48e04b,CSI-RS-CellMobility,csi-rs-MeasurementBW.nrofPRBs,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,nrofPRBs
+W4-8494d6a3e01c6e02,CSI-RS-CellMobility,csi-rs-MeasurementBW.startPRB,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,startPRB
+W4-487dd5043b139f25,CSI-RS-CellMobility,csi-rs-ResourceList-Mobility,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-2e458cd2debf2b20,CSI-RS-CellMobility,density,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-40a05310ef07ba7d,CSI-RS-Resource-Mobility,associatedSSB,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-10755c21af6da2b5,CSI-RS-Resource-Mobility,csi-RS-Index,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-ac77bd408c9ce048,CSI-RS-Resource-Mobility,firstOFDMSymbolInTimeDomain,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-8ce9c8d484882fa9,CSI-RS-Resource-Mobility,sequenceGenerationConfig,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-86082f7453d56f70,CSI-RS-ResourceConfigMobility,csi-RS-CellList-Mobility,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-1f0602def99f5555,CSI-RS-ResourceConfigMobility,refServCellIndex,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-01d5c9f78245c9cf,EpochTime-r17,sfn-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-0d4ecdd7b0cd41a4,InterFreqCarrierFreqInfo,smtc,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc
+W4-0d4ecdd7b0cd41a4,InterFreqCarrierFreqInfo,smtc,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,smtc
+W4-4af4a173d311d727,InterFreqCarrierFreqInfo,ssb-ToMeasure,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-88c41e9f4d728954,InterFreqCarrierFreqInfo,ssbSubcarrierSpacing,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,ssbSubcarrierSpacing
+W4-1716ea40e2f613af,InterFreqCarrierFreqInfo-v1610,smtc2-LP-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,smtc2-LP
+W4-7d58b921828687f4,InterFreqCarrierFreqInfo-v1720,smtc4list-r17,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc4list
+W4-77b704eadaf6c5c5,InterFreqCarrierFreqInfo-v1900,smtc5list-r19,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc5list
+W4-dd8d0cd179f0b21e,LoggedMeasurementConfiguration-r16-IEs,reportType,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,reportType
+W4-dd8d0cd179f0b21e,LoggedMeasurementConfiguration-r16-IEs,reportType,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,shared_field_name,reportType
+W4-dd8d0cd179f0b21e,LoggedMeasurementConfiguration-r16-IEs,reportType,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,shared_field_name,reportType
+W4-4fe865b08baccc6d,MeasConfig,measGapConfig,5.5.2,Measurement configuration,5.5.2.9,Measurement gap configuration,needs_context,classification_reference,5.5.2.9
+W4-d927ce1e5a9c4a15,MeasConfigMN,measGapConfig,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,measGapConfig
+W4-a98afb059895bd3c,MeasIdleCarrierNR-r16,ssb-MeasConfig-r16.smtc-r16,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc
+W4-a98afb059895bd3c,MeasIdleCarrierNR-r16,ssb-MeasConfig-r16.smtc-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,smtc
+W4-2ca5e7c634387443,MeasIdleCarrierNR-r16,ssb-MeasConfig-r16.ssb-ToMeasure-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-918c77abaeacf5fe,MeasIdleCarrierNR-r16,ssbSubcarrierSpacing-r16,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,ssbSubcarrierSpacing
+W4-63218b0d1b409f35,MeasObjectNR,absThreshCSI-RS-Consolidation,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-33d0d5d7851de1d0,MeasObjectNR,absThreshSS-BlocksConsolidation,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-d02aa5503ad303e6,MeasObjectNR,allowedCellsToAddModList,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-0852dd6e3d6f934e,MeasObjectNR,allowedCellsToRemoveList,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-0fc7102c75dfbc03,MeasObjectNR,associatedMeasGapCSIRS-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-7d95b3a11f43d078,MeasObjectNR,associatedMeasGapCSIRS2-v1720,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-da7df34a23633908,MeasObjectNR,associatedMeasGapSSB-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-d78f42d7ff7f6640,MeasObjectNR,associatedMeasGapSSB2-v1720,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-aca0a2a4c3cf6a92,MeasObjectNR,cellsToAddModList,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-d8f1f3f68e419e3b,MeasObjectNR,cellsToRemoveList,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-e9be745511214044,MeasObjectNR,excludedCellsToAddModList,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-8630536830fa1160,MeasObjectNR,excludedCellsToRemoveList,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-e75e0d5c8275ff1b,MeasObjectNR,freqBandIndicatorNR,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-51eb114c90e1467e,MeasObjectNR,measCyclePSCell-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-31ee2c579003862d,MeasObjectNR,measCycleSCell,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-b1940ef48fa23af0,MeasObjectNR,measSequence-r18,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-730ee4a166f03a56,MeasObjectNR,neighSCellMeasSkipping-r19,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-e3157715a3c12132,MeasObjectNR,nrofCSI-RS-ResourcesToAverage,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-0ca9882271038ccc,MeasObjectNR,nrofSS-BlocksToAverage,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-90c5ea1616199e41,MeasObjectNR,offsetMO,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-c676ce943a588bfe,MeasObjectNR,quantityConfigIndex,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-0c931d92ff3a0d2f,MeasObjectNR,referenceSignalConfig,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-351d172f003eb87e,MeasObjectNR,refFreqCSI-RS,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-1b643d5d9d5df84d,MeasObjectNR,smtc4list-r17,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc4list
+W4-289e143e646cd2ff,MeasObjectNR,smtc5list-r19,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc5list
+W4-d9ac12d04536b06a,MeasObjectNR,ssbFrequency,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,ssbFrequency
+W4-d9ac12d04536b06a,MeasObjectNR,ssbFrequency,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,ssbFrequency
+W4-2f4701243e194773,MeasObjectNR,ssbSubcarrierSpacing,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,ssbSubcarrierSpacing
+W4-2f4701243e194773,MeasObjectNR,ssbSubcarrierSpacing,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-ad06c37668e4b482,MeasObjectNR,t312-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-23b77c3f379505f6,MeasObjectToAddMod,measObject.measObjectEUTRA,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,container,measObject
+W4-23b77c3f379505f6,MeasObjectToAddMod,measObject.measObjectEUTRA,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,container,measObject
+W4-23b77c3f379505f6,MeasObjectToAddMod,measObject.measObjectEUTRA,5.5.2,Measurement configuration,5.5.2.5,Measurement object addition/modification,needs_context,container,measObject
+W4-a14d9a0de3170b67,MeasTiming,frequencyAndTiming.ssbSubcarrierSpacing,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,ssbSubcarrierSpacing
+W4-c0fe1e6b87a5477f,MeasTiming,ssb-ToMeasure,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-c1954ae99071f52d,NZP-CSI-RS-Resource,periodicityAndOffset,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicityAndOffset
+W4-ff5970b5e8da8afe,Orbital-r17,eccentricity-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-af200513d5a093c4,Orbital-r17,inclination-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-5b8429e7c4e833f5,Orbital-r17,longitude-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-96446513d691dcde,Orbital-r17,meanAnomaly-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-55c6159225cdb18e,Orbital-r17,periapsis-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-a8cc7aefaf0266c7,Orbital-r17,semiMajorAxis-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,setup
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.5.2,Measurement configuration,5.5.2.10a,RSSI measurement timing configuration,needs_context,container,setup
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.5.2,Measurement configuration,5.5.2.11,Measurement gap sharing configuration,needs_context,container,setup
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.5.2,Measurement configuration,5.5.2.12,Effective measurement window configuration,needs_context,container,setup
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.5.2,Measurement configuration,5.5.2.9,Measurement gap configuration,needs_context,container,setup
+W4-8c1f96a0df4c1732,PCI-Range,range,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-d424642f79c6ab29,PCI-Range,start,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-4d3fc7cb3229eafa,PCI-RangeElement,pci-Range,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-6ca5efe805333f66,PCI-RangeElement,pci-RangeIndex,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-b5a05e1173d1cc16,PositionVelocity-r17,positionX-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-50a92c3e595b6d95,PositionVelocity-r17,positionY-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-5f364405b0ca460e,PositionVelocity-r17,positionZ-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-6b52728a0c6746fb,PositionVelocity-r17,velocityVX-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-cc64dd63822f6f98,PositionVelocity-r17,velocityVY-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-fd75cb3f5e1cbef5,PositionVelocity-r17,velocityVZ-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-74f4f7237ae36aaa,ReconfigurationWithSync,smtc,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc
+W4-74f4f7237ae36aaa,ReconfigurationWithSync,smtc,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,smtc
+W4-fb5af2ea30fa0399,ReferenceSignalConfig,csi-rs-ResourceConfigMobility,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-f9e00df9f350383a,ReferenceSignalConfig,ssb-ConfigMobility,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-6db1e1c7c2eff5b8,ReportConfigInterRAT,reportType,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,reportType
+W4-6db1e1c7c2eff5b8,ReportConfigInterRAT,reportType,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,shared_field_name,reportType
+W4-6db1e1c7c2eff5b8,ReportConfigInterRAT,reportType,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,shared_field_name,reportType
+W4-8a16e1d8d4ede566,ReportConfigNR,reportType,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,shared_field_name,reportType
+W4-8a16e1d8d4ede566,ReportConfigNR,reportType,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,reportType
+W4-8a16e1d8d4ede566,ReportConfigNR,reportType,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,shared_field_name,reportType
+W4-1c4ebaf187fb6327,ReportConfigNR,reportType.cli-Periodical-r16,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,container,reportType
+W4-1c4ebaf187fb6327,ReportConfigNR,reportType.cli-Periodical-r16,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,container,reportType
+W4-1c4ebaf187fb6327,ReportConfigNR,reportType.cli-Periodical-r16,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,container,reportType
+W4-836a61dacaea1b94,ReportConfigNR,reportType.reportOnScellActivation-r18,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,container,reportType
+W4-6f12a84f96565e6a,ReportConfigNR,reportType.reportSFTD,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,container,reportType
+W4-379c4006df92161b,ReportConfigNR,reportType.rxTxPeriodical-r17,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,container,reportType
+W4-379c4006df92161b,ReportConfigNR,reportType.rxTxPeriodical-r17,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,container,reportType
+W4-379c4006df92161b,ReportConfigNR,reportType.rxTxPeriodical-r17,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,container,reportType
+W4-6805c738fbd22bb5,ReportConfigNR-SL-r16,reportType-r16,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,reportType
+W4-6805c738fbd22bb5,ReportConfigNR-SL-r16,reportType-r16,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,shared_field_name,reportType
+W4-6805c738fbd22bb5,ReportConfigNR-SL-r16,reportType-r16,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,shared_field_name,reportType
+W4-3ef2020ab3375684,ReportConfigToAddMod,reportConfig.reportConfigInterRAT,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,container,reportConfig
+W4-3ef2020ab3375684,ReportConfigToAddMod,reportConfig.reportConfigInterRAT,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,container,reportConfig
+W4-3ef2020ab3375684,ReportConfigToAddMod,reportConfig.reportConfigInterRAT,5.5.2,Measurement configuration,5.5.2.5,Measurement object addition/modification,needs_context,container,reportConfig
+W4-3ef2020ab3375684,ReportConfigToAddMod,reportConfig.reportConfigInterRAT,5.5.2,Measurement configuration,5.5.2.7,Reporting configuration addition/modification,needs_context,container,reportConfig
+W4-4df1986c90836418,ReportConfigToAddMod,reportConfig.reportConfigNR,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,container,reportConfig
+W4-4df1986c90836418,ReportConfigToAddMod,reportConfig.reportConfigNR,5.5.2,Measurement configuration,5.5.2.5,Measurement object addition/modification,needs_context,container,reportConfig
+W4-4df1986c90836418,ReportConfigToAddMod,reportConfig.reportConfigNR,5.5.2,Measurement configuration,5.5.2.7,Reporting configuration addition/modification,needs_context,container,reportConfig
+W4-41ca27a5557e0790,ReportConfigToAddMod,reportConfig.reportConfigNR-SL-r16,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,container,reportConfig
+W4-41ca27a5557e0790,ReportConfigToAddMod,reportConfig.reportConfigNR-SL-r16,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,container,reportConfig
+W4-41ca27a5557e0790,ReportConfigToAddMod,reportConfig.reportConfigNR-SL-r16,5.5.2,Measurement configuration,5.5.2.5,Measurement object addition/modification,needs_context,container,reportConfig
+W4-41ca27a5557e0790,ReportConfigToAddMod,reportConfig.reportConfigNR-SL-r16,5.5.2,Measurement configuration,5.5.2.7,Reporting configuration addition/modification,needs_context,container,reportConfig
+W4-aa97b76be6f29ecd,RMTC-Config-r16,ref-BWPId-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-035515afb2629efa,RMTC-Config-r16,rmtc-Bandwidth-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-276813f447ae5ff6,RMTC-Config-r16,rmtc-Frequency-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-709a1792b12a7610,RMTC-Config-r16,rmtc-Periodicity-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-11bab49eadb86816,RMTC-Config-r16,rmtc-SubframeOffset-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-02c936e0a799f422,RMTC-Config-r16,tci-StateInfo-r17.ref-ServCellId-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-b5fa646698b1b0c0,RMTC-Config-r16,tci-StateInfo-r17.tci-StateId-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-3e63ac56897ff1c2,RSSI-ResourceConfigCLI-r16,nrofPRBs-r16,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,nrofPRBs
+W4-141a28bb55d0cef2,RSSI-ResourceConfigCLI-r16,startPRB-r16,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,startPRB
+W4-98e30c125cf570ba,SCellConfig,smtc,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc
+W4-98e30c125cf570ba,SCellConfig,smtc,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,smtc
+W4-2ecb16fcc32b9d58,ServingCellConfigCommon,ssbSubcarrierSpacing,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,ssbSubcarrierSpacing
+W4-e451c05f1615b811,SIB2,intraFreqCellReselectionInfo.smtc,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc
+W4-f29644209d264b37,SIB2,intraFreqCellReselectionInfo.smtc4list-r17,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc4list
+W4-482590c9c9682ecc,SIB2,intraFreqCellReselectionInfo.smtc5list-r19,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,smtc5list
+W4-1fcd0d4dee7142d9,SIB2,intraFreqCellReselectionInfo.ssb-ToMeasure,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-af4803cd29219c1c,SRS-PosUplinkTransmissionWindowConfig-r18,duration-r18,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,duration
+W4-af4803cd29219c1c,SRS-PosUplinkTransmissionWindowConfig-r18,duration-r18,5.5.2,Measurement configuration,5.5.2.10a,RSSI measurement timing configuration,needs_context,shared_field_name,duration
+W4-0f9c8c53c1ae0551,SRS-PosUplinkTransmissionWindowConfig-r18,windowPeriodicityAndOffset-r18.periodicityAndOffset-r18,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicityAndOffset
+W4-7bb46e52ae58227c,SS-RSSI-Measurement,endSymbol,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-f878f2183f9e70d7,SS-RSSI-Measurement,measurementSlots,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-19ef418483f1c785,SSB-ConfigMobility,cca-CellsToAddModList-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-0a3b310cfb4a7ce6,SSB-ConfigMobility,cca-CellsToRemoveList-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-f2990fa14c91ea03,SSB-ConfigMobility,deriveSSB-IndexFromCell,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-19a2f3c47ef01394,SSB-ConfigMobility,deriveSSB-IndexFromCellInter-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-4760076161d8d17e,SSB-ConfigMobility,ssb-PositionQCL-Common-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-a9854f5407c7e38d,SSB-ConfigMobility,ssb-PositionQCL-Common-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-115551865aaff7f9,SSB-ConfigMobility,ssb-ToMeasure,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,ssb-ToMeasure
+W4-677e86099a1dc904,SSB-ConfigMobility,ssb-ToMeasureAltitudeBasedList-r18,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-fadf8238ca93fd0f,SSB-Configuration-r16,ssbSubcarrierSpacing-r16,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,ssbSubcarrierSpacing
+W4-9c60a2d7839ac902,SSB-MTC,duration,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,duration
+W4-9c60a2d7839ac902,SSB-MTC,duration,5.5.2,Measurement configuration,5.5.2.10a,RSSI measurement timing configuration,needs_context,shared_field_name,duration
+W4-4482ac0ab43a3386,SSB-MTC,periodicityAndOffset,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicityAndOffset
+W4-f6f6fd193fdd7be2,SSB-MTC-AdditionalPCI-r17,additionalPCI-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,SSB-MTC
+W4-654fa2d7ed841e79,SSB-MTC-AdditionalPCI-r17,periodicity-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicity
+W4-654fa2d7ed841e79,SSB-MTC-AdditionalPCI-r17,periodicity-r17,5.5.2,Measurement configuration,5.5.2.12,Effective measurement window configuration,needs_context,shared_field_name,periodicity
+W4-30953fabe40552de,SSB-MTC-AdditionalPCI-r17,ss-PBCH-BlockPower-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,SSB-MTC
+W4-868687c667757f4b,SSB-MTC-AdditionalPCI-r17,ssb-PositionsInBurst-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,SSB-MTC
+W4-96b33d1765679903,SSB-MTC2,pci-List,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,pci-List
+W4-31f7a9adacab3242,SSB-MTC2,periodicity,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicity
+W4-31f7a9adacab3242,SSB-MTC2,periodicity,5.5.2,Measurement configuration,5.5.2.12,Effective measurement window configuration,needs_context,shared_field_name,periodicity
+W4-cc767b26f99a03a4,SSB-MTC2-LP-r16,pci-List,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,pci-List
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicity
+W4-c81ce316d0d1abe9,SSB-MTC2-LP-r16,periodicity,5.5.2,Measurement configuration,5.5.2.12,Effective measurement window configuration,needs_context,shared_field_name,periodicity
+W4-16bc9c7e13d394d2,SSB-PositionQCL-CellsToAddMod-r16,physCellId-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-01ce0191b5d486e2,SSB-PositionQCL-CellsToAddMod-r16,ssb-PositionQCL-r16,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-bbaf12bb67c8a43d,SSB-ToMeasure,longBitmap,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-742b4b6d3c9f1f45,SSB-ToMeasure,mediumBitmap,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-d737f6e19fa78e07,SSB-ToMeasure,shortBitmap,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,container,MeasObjectNR
+W4-26b5d8871df5f1c6,TRS-ResourceSet-r17,periodicityAndOffset-r17,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicityAndOffset
+W4-a91517c9d8076794,TRS-ResourceSet-r18,periodicityAndOffset-r18,5.5.2,Measurement configuration,5.5.2.10,Reference signal measurement timing configuration,needs_context,shared_field_name,periodicityAndOffset
+W4-53b1c946f0a895a6,VarMeasConfig,quantityConfig,5.5.2,Measurement configuration,5.5.2.1,General,needs_context,shared_field_name,quantityConfig
+W4-0c2d989aad18ffde,VarMeasReport,numberOfReportsSent,5.5.2,Measurement configuration,5.5.2.2,Measurement identity removal,needs_context,container,VarMeasReportList
+W4-0c2d989aad18ffde,VarMeasReport,numberOfReportsSent,5.5.2,Measurement configuration,5.5.2.3,Measurement identity addition/modification,needs_context,container,VarMeasReportList
+W4-0c2d989aad18ffde,VarMeasReport,numberOfReportsSent,5.5.2,Measurement configuration,5.5.2.4,Measurement object removal,needs_context,container,VarMeasReportList
+W4-0c2d989aad18ffde,VarMeasReport,numberOfReportsSent,5.5.2,Measurement configuration,5.5.2.5,Measurement object addition/modification,needs_context,container,VarMeasReportList
+W4-0c2d989aad18ffde,VarMeasReport,numberOfReportsSent,5.5.2,Measurement configuration,5.5.2.6,Reporting configuration removal,needs_context,container,VarMeasReportList
+W4-0c2d989aad18ffde,VarMeasReport,numberOfReportsSent,5.5.2,Measurement configuration,5.5.2.7,Reporting configuration addition/modification,needs_context,container,VarMeasReportList
+W4-0c2d989aad18ffde,VarMeasReport,numberOfReportsSent,5.5.2,Measurement configuration,5.5.2.8,Quantity configuration,needs_context,container,VarMeasReportList

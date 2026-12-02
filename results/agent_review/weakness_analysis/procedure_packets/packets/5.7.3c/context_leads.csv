@@ -1,0 +1,2 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-b1305115f4fa3714,FailureReportIndirectPath-r18,failureTypeIndirectPath-r18,5.7.3c,Indirect path failure information,5.7.3c.2,Initiation,needs_context,container,IndirectPathFailureInformation

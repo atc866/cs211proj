@@ -1,0 +1,252 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-f5937d7f6e698e2b,ApplicabilityInfoReport-r19,applicabilityInfoReportId-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-609ff8d7989e53c4,ApplicabilityInfoReport-r19,releaseConfigurationPreference-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-c2a36e9ff7cb242a,ApplicabilityReport-r19,applicabilityCellId-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-cdfd504202a9bd74,ApplicabilityReport-r19,applicabilityInfoReportList-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-12a84e93f263bc93,AttemptedBWP-Info-r18,locationAndBandwidth-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,locationAndBandwidth
+W4-694bc1340fe60e4a,AttemptedBWP-Info-r18,subcarrierSpacing-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,subcarrierSpacing
+W4-4a3047688f0a7561,BeamFailureRecoveryConfig,msg1-SubcarrierSpacing,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,msg1-SubcarrierSpacing
+W4-d4bf1865d1968546,BeamFailureRecoveryConfig,rsrp-ThresholdSSB,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,rsrp-ThresholdSSB
+W4-f7dac339cfef8180,BFR-CSIRS-Resource,csi-RS,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,csi-RS
+W4-bbf02b7d0878189a,BWP,locationAndBandwidth,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,locationAndBandwidth
+W4-34cdc88d90b7e1a2,BWP,subcarrierSpacing,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,subcarrierSpacing
+W4-e143d249276ec92d,CandidateTCI-UL-State-r18,referenceSignal-r18.csi-RS-Index,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,csi-RS-Index
+W4-37fa9f10013cf9e8,CandidateTCI-UL-State-r18,referenceSignal-r18.ssb-Index,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,ssb-Index
+W4-9807181a32afd74f,CFRA,msg1-RepetitionNum-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-820695461b34048f,CFRA,occasions,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-604adf7aa9eda517,CFRA,occasions.rach-ConfigGeneric,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-988c7188be192a62,CFRA,occasions.ssb-perRACH-Occasion,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-75c1dfbbb56146ca,CFRA,ra-OccasionType-r19,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-045c6d3c04e8c318,CFRA,resources.ssb.ra-ssb-OccasionMaskIndex,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,resources
+W4-8e748a4ad421e192,CFRA,totalNumberOfRA-Preambles,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-2c8b27aaabce53d9,CFRA-CSIRS-Resource,csi-RS,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-48e0d90fe5841763,CFRA-CSIRS-Resource,ra-OccasionList,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-faa504e8c0ab67ed,CFRA-CSIRS-Resource,ra-PreambleIndex,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-67609c0dc63d31d4,CFRA-SSB-Resource,msgA-PUSCH-Resource-Index-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-4d67f80406dc2c15,CFRA-SSB-Resource,ra-PreambleIndex,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-fdcfa2c56a285c9d,CFRA-SSB-Resource,ssb,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-4340586b49720d28,CFRA-TwoStep-r16,msgA-CFRA-PUSCH-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-f31770364097c704,CFRA-TwoStep-r16,occasionsTwoStepRA-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-4eb6538686d05b3f,CFRA-TwoStep-r16,occasionsTwoStepRA-r16.rach-ConfigGenericTwoStepRA-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-6782da5983849556,CGI-Info-Logging-r16,plmn-Identity-r16,5.7.10,UE Information,5.7.10.3,Reception of the UEInformationRequest message,needs_context,shared_field_name,plmn-Identity
+W4-6782da5983849556,CGI-Info-Logging-r16,plmn-Identity-r16,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,shared_field_name,plmn-Identity
+W4-4ebd0fd1bb8172a1,CGI-InfoNR,plmn-IdentityInfoList,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,shared_field_name,plmn-IdentityInfoList
+W4-7271e4af53c6e9b1,CondExecutionCondToAddMod-r18,subsequentCondExecutionCond-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarConditionalReconfig
+W4-7271e4af53c6e9b1,CondExecutionCondToAddMod-r18,subsequentCondExecutionCond-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarConditionalReconfig
+W4-02af58d641e92749,CondExecutionCondToAddMod-r18,subsequentCondExecutionCondSCG-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarConditionalReconfig
+W4-02af58d641e92749,CondExecutionCondToAddMod-r18,subsequentCondExecutionCondSCG-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarConditionalReconfig
+W4-520041f108630faa,CondReconfigToAddMod-r16,condExecutionCondSCG-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarConditionalReconfig
+W4-520041f108630faa,CondReconfigToAddMod-r16,condExecutionCondSCG-r17,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarConditionalReconfig
+W4-31f5e88889d2fc16,CondReconfigToAddMod-r16,securityCellSetId-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarConditionalReconfig
+W4-31f5e88889d2fc16,CondReconfigToAddMod-r16,securityCellSetId-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarConditionalReconfig
+W4-306510a389dd2fc5,CondReconfigToAddMod-r16,subsequentCondReconfig-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarConditionalReconfig
+W4-306510a389dd2fc5,CondReconfigToAddMod-r16,subsequentCondReconfig-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarConditionalReconfig
+W4-f89db16851b00620,CondTriggerConfig-r16,condEventId.condEventA3.timeToTrigger,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,condEventA3
+W4-d15cf31cee463846,CondTriggerConfig-r16,condEventId.condEventA5.timeToTrigger,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,condEventA5
+W4-10755c21af6da2b5,CSI-RS-Resource-Mobility,csi-RS-Index,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,csi-RS-Index
+W4-31f973429261205d,CSI-RS-ResourceConfigMobility,subcarrierSpacing,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,subcarrierSpacing
+W4-bc462c0d65e3a7e0,EventTriggerConfig,measRSSI-ReportConfig-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measRSSI-ReportConfig
+W4-45d040cc98aea293,FeatureCombinationPreambles-r17,deltaPreamble-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-422b8edf5d6f1367,FeatureCombinationPreambles-r17,featureCombination-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-dec5751e8ec1abfb,FeatureCombinationPreambles-r17,groupBconfigured-r17.messagePowerOffsetGroupB-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-19698d4f268e5828,FeatureCombinationPreambles-r17,groupBconfigured-r17.numberOfRA-PreamblesGroupA-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-1fc239652a0de209,FeatureCombinationPreambles-r17,groupBconfigured-r17.ra-SizeGroupA-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-24f773160d966614,FeatureCombinationPreambles-r17,msg1-RepetitionNum-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-7e2677e52243f443,FeatureCombinationPreambles-r17,msg1-RepetitionTimeOffsetROGroup-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-4a9c0524501fd8af,FeatureCombinationPreambles-r17,msgA-RSRP-Threshold-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-786e4ffe7642ac3a,FeatureCombinationPreambles-r17,separateMsgA-PUSCH-Config-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-05adab57c4a6423b,FeatureCombinationPreambles-r17,ssb-SharedRO-MaskIndex-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,FeatureCombinationPreambles
+W4-20e90e8fec176ab8,FlightPathInfoReportConfig-r18,maxWayPointNumber-r18,5.7.10,UE Information,5.7.10.2,Initiation,needs_context,container,UEInformationRequest
+W4-b9deb16462f704c7,GroupB-ConfiguredTwoStepRA-r16,messagePowerOffsetGroupB-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-bec14a4c5fac4736,GroupB-ConfiguredTwoStepRA-r16,numberOfRA-PreamblesGroupA-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-b108be3eaba336da,GroupB-ConfiguredTwoStepRA-r16,ra-MsgA-SizeGroupA-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-a6e398f55895a83f,LTM-Candidate-r18,ltm-CandidateConfig-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-fa9c927a266c8c72,LTM-Candidate-r18,ltm-CandidateId-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-140adcd9cb544251,LTM-Candidate-r18,ltm-CandidatePCI-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-d5ae71a32fd704b7,LTM-Candidate-r18,ltm-ConfigComplete-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-156e2d73b0d43171,LTM-Candidate-r18,ltm-CSI-IM-ResourceSetToAddModList-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-50bd8b23415e58dc,LTM-Candidate-r18,ltm-CSI-IM-ResourceToAddModList-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-8ff22eefbb96fdf4,LTM-Candidate-r18,ltm-EarlyUL-SyncConfig-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-ccb01164d0028590,LTM-Candidate-r18,ltm-EarlyUL-SyncConfigSUL-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-5fa5419340fb6ef0,LTM-Candidate-r18,ltm-ExecutionCondition-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-92df7bf18884d21d,LTM-Candidate-r18,ltm-NoResetID-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-09d308f825d170e3,LTM-Candidate-r18,ltm-UE-MeasuredTA-ID-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-f7a23227ecb9e1a8,LTM-CandidateReportConfig-r19,candidateSpecificOffset-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-f8fedbdb0bfa7513,LTM-CandidateReportConfig-r19,ltm-CandidateReportConfigId-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-737b863a338c037d,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-2119e16f5cfc7371,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventId-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-fb494308198f11a6,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventId-r19.eventLTM2-r19.ltm2-Threshold-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-d8594012ff7ad584,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventId-r19.eventLTM3-r19.ltm3-Offset-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-8518ac8b29bdec03,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventId-r19.eventLTM3-r19.servingSpecificOffsetS-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-fa1a44942812abd3,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventId-r19.eventLTM4-r19.ltm4-Threshold-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-d7e4f8ff2af7c087,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventId-r19.eventLTM5-r19.ltm5-Threshold1-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-c5ea93c9fb88b4a4,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventId-r19.eventLTM5-r19.ltm5-Threshold2-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-a65fdc39eff9482b,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventTriggeredReportConfig-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-102b7f72bbbd9783,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventTriggeredReportConfig-r19.ltm-CandidateReportConfigList-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-d72f16ccc4670c20,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventTriggeredReportConfig-r19.ltm-EventTriggeredPeriodicReport-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-c85c1827bf2271e6,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventTriggeredReportConfig-r19.ltm-EventTriggeredReportContent-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-01c3b29b92229961,LTM-CSI-ReportConfig-r18,ltm-ReportConfigType-r18.eventTriggered-r19.eventTriggeredReportConfig-r19.reportOnLeave-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-935ee3942774b0e7,LTM-CSI-ReportConfig-r18,ltm-ResourcesForChannelMeasurement-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-dd21b1f096043690,LTM-EarlyCSI-ReportConfig-r19,ltm-ResourceForInterferenceMeasurements-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-8ae3f1db2b37daa6,LTM-EventTriggeredPeriodicReport-r19,reportAmount-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-a220398cb86a0341,LTM-EventTriggeredPeriodicReport-r19,reportInterval-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-474735140b90ee72,LTM-EventTriggeredReportContent-r19,allowReportAnyBeam-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-b095c9b27a5c6a13,LTM-EventTriggeredReportContent-r19,maxNumberOfReportedBeams-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-2535c3918c31cd3e,LTM-EventTriggeredReportContent-r19,reportCurrentBeam-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-36e4ce6829c25c59,LTM-ReportContent-r18,nrOfReportedCells-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-adf8ccf55cedcd08,LTM-ReportContent-r18,nrOfReportedRS-PerCell-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-312d4c6603e3d4e3,LTM-ReportContent-r18,spCellInclusion-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-84e7e0bcabe0da51,LTM-ReportContent-v1900,reportQuantity-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-CSI-ReportConfig
+W4-588c7c422f76b693,LTM-SSB-Config-r18,ss-PBCH-BlockPower-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-48d7ad89e67311ef,LTM-SSB-Config-r18,ssb-Periodicity-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-5f7563b1b3917ba3,LTM-SSB-Config-r18,ssb-PositionsInBurst-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,LTM-Candidate
+W4-85beecd7e9233c49,MeasResultL1-r19,resultsSSB-Indexes-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,resultsSSB-Indexes
+W4-801881dbbc8c4043,MeasResultNR,measResult.rsIndexResults,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,rsIndexResults
+W4-801881dbbc8c4043,MeasResultNR,measResult.rsIndexResults,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,rsIndexResults
+W4-da490fb873a8d50e,MeasResultNR,measResult.rsIndexResults.resultsCSI-RS-Indexes,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,rsIndexResults
+W4-da490fb873a8d50e,MeasResultNR,measResult.rsIndexResults.resultsCSI-RS-Indexes,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,rsIndexResults
+W4-4cbc8bdc7320a88e,MeasResultNR,measResult.rsIndexResults.resultsSSB-Indexes,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,resultsSSB-Indexes
+W4-4cbc8bdc7320a88e,MeasResultNR,measResult.rsIndexResults.resultsSSB-Indexes,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,rsIndexResults
+W4-dd8afcc6d464afdd,MeasResultRLFNR-r16,measResult-r16.rsIndexResults-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,rsIndexResults
+W4-dd8afcc6d464afdd,MeasResultRLFNR-r16,measResult-r16.rsIndexResults-r16,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,rsIndexResults
+W4-6e91f9c4d6bd4a9e,MeasResults,measResultNeighCells.measResultListEUTRA,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measResultListEUTRA
+W4-6e91f9c4d6bd4a9e,MeasResults,measResultNeighCells.measResultListEUTRA,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,measResultNeighCells
+W4-1cc28a11ec7e216e,MeasResults,measResultNeighCells.measResultListNR,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,measResultListNR
+W4-1cc28a11ec7e216e,MeasResults,measResultNeighCells.measResultListNR,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measResultListNR
+W4-881063979928ccd6,MeasResults,measResultNeighCells.measResultListUTRA-FDD-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,measResultNeighCells
+W4-881063979928ccd6,MeasResults,measResultNeighCells.measResultListUTRA-FDD-r16,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,measResultNeighCells
+W4-55bc0c418bd7ec12,MeasResults,measResultNeighCells.sl-MeasResultsCandRelay-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,measResultNeighCells
+W4-55bc0c418bd7ec12,MeasResults,measResultNeighCells.sl-MeasResultsCandRelay-r17,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,measResultNeighCells
+W4-cb1bb42001c402d9,MobilityFromNRCommand-IEs,nas-SecurityParamFromNR,5.7.10,UE Information,5.7.10.3,Reception of the UEInformationRequest message,needs_context,container,MobilityFromNRCommand
+W4-cb1bb42001c402d9,MobilityFromNRCommand-IEs,nas-SecurityParamFromNR,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,MobilityFromNRCommand
+W4-1125dba155a49d30,MobilityFromNRCommand-IEs,targetRAT-MessageContainer,5.7.10,UE Information,5.7.10.3,Reception of the UEInformationRequest message,needs_context,container,MobilityFromNRCommand
+W4-1125dba155a49d30,MobilityFromNRCommand-IEs,targetRAT-MessageContainer,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,MobilityFromNRCommand
+W4-977da5d0dff631c3,MobilityFromNRCommand-IEs,targetRAT-Type,5.7.10,UE Information,5.7.10.3,Reception of the UEInformationRequest message,needs_context,container,MobilityFromNRCommand
+W4-977da5d0dff631c3,MobilityFromNRCommand-IEs,targetRAT-Type,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,MobilityFromNRCommand
+W4-097d3339cbe3b875,MsgA-DMRS-Config-r16,msgA-DMRS-AdditionalPosition-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-b009cd1ef966b391,MsgA-DMRS-Config-r16,msgA-MaxLength-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-9bd6dbd7ac100b94,MsgA-DMRS-Config-r16,msgA-PUSCH-DMRS-CDM-Group-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-e2f77a9096fbf2cb,MsgA-DMRS-Config-r16,msgA-PUSCH-NrofPorts-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-be623dc5c9e2c315,MsgA-DMRS-Config-r16,msgA-ScramblingID0-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-112501fbbefe8bdc,MsgA-DMRS-Config-r16,msgA-ScramblingID1-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-db1cc8a5967bef37,MsgA-PUSCH-Resource-r16,guardBandMsgA-PUSCH-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-dff2ad7de33fd182,MsgA-PUSCH-Resource-r16,guardPeriodMsgA-PUSCH-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-d869174d711212ae,MsgA-PUSCH-Resource-r16,interlaceIndexFirstPO-MsgA-PUSCH-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-d093e37ba2e7df9f,MsgA-PUSCH-Resource-r16,mappingTypeMsgA-PUSCH-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-953712d00b410850,MsgA-PUSCH-Resource-r16,msgA-Alpha-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-5f7179f3aa6a479e,MsgA-PUSCH-Resource-r16,msgA-DMRS-Config-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-0ed469972e73695b,MsgA-PUSCH-Resource-r16,msgA-HoppingBits-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-f146050002b2b80b,MsgA-PUSCH-Resource-r16,msgA-IntraSlotFrequencyHopping-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-a095864fd15d38f7,MsgA-PUSCH-Resource-r16,msgA-PUSCH-TimeDomainOffset-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-f6fe7f77319ef240,MsgA-PUSCH-Resource-r16,nrofDMRS-Sequences-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-b0f61cf54460b0a7,MsgA-PUSCH-Resource-r16,nrofInterlacesPerMsgA-PO-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-5640a151c5f7e7b9,MsgA-PUSCH-Resource-r16,nrofMsgA-PO-PerSlot-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-187928270698fbea,MsgA-PUSCH-Resource-r16,nrofSlotsMsgA-PUSCH-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-766d0f69ddcd5657,MsgA-PUSCH-Resource-r16,startSymbolAndLengthMsgA-PO-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-ec96203e85e93554,NeedForGapNCSG-InfoEUTRA-r17,needForNCSG-EUTRA-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-8a3cfdccaaa93e0a,NeedForGapNCSG-InfoNR-r17,interFreq-needForNCSG-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-08d004b5a7c54d15,NeedForGapNCSG-InfoNR-r17,intraFreq-needForNCSG-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-944225e5b1f92024,NeedForGapsInfoNR-r16,interFreq-needForGap-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-2ae29248aa7f8936,NeedForGapsInfoNR-r16,intraFreq-needForGap-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-df46ba17c3383e00,NeedForGapsIntraFreq-r16,gapIndicationIntra-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-5c5f4bfea541a433,NeedForGapsIntraFreq-r16,servCellId-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-3478e501e740edf6,NeedForGapsNR-r16,bandNR-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-359a0806fb951661,NeedForGapsNR-r16,gapIndication-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-b9d329c1f7c5f320,NeedForInterruptionInfoNR-r18,interFreq-needForInterruption-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-10bad0ba114bc583,NeedForInterruptionInfoNR-r18,intraFreq-needForInterruption-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-780b9ef99dfed65a,NeedForInterruptionNR-r18,interruptionIndication-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-0d76a5efa26c69af,NeedForNCSG-EUTRA-r17,bandEUTRA-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-3abe6f7b81e9ba77,NeedForNCSG-EUTRA-r17,gapIndication-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-45c677da605e5e43,NeedForNCSG-IntraFreq-r17,gapIndicationIntra-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-9668221a3a36880b,NeedForNCSG-IntraFreq-r17,servCellId-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-a1bf6c12c491915b,NeedForNCSG-NR-r17,bandNR-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-d9c9de35370d699e,NeedForNCSG-NR-r17,gapIndication-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,RRCReconfigurationComplete
+W4-4170cf34ad78aeb5,NonServingInfo-r18,subcarrierSpacing-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,subcarrierSpacing
+W4-5730c761bda27624,NPN-IdentityInfo-r16,cellReservedForOperatorUse-r16,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,container,NPN-IdentityInfoList
+W4-17753b6da4f62126,NPN-IdentityInfo-r16,iab-Support-r16,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,container,NPN-IdentityInfoList
+W4-7e1023dfbabeb3e7,NPN-IdentityInfo-r16,mobileIAB-Support-r18,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,container,NPN-IdentityInfoList
+W4-2952faa5392a50ed,NPN-IdentityInfo-r16,npn-IdentityList-r16,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,container,NPN-IdentityInfoList
+W4-af5e3460e6ae9f3c,NPN-IdentityInfo-r16,ranac-r16,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,container,NPN-IdentityInfoList
+W4-c21071754f3398f2,NPN-IdentityInfo-r16,trackingAreaCode-r16,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,container,NPN-IdentityInfoList
+W4-1fb699e79742a2ab,NZP-CSI-RS-Resource,absoluteFrequencyPointA-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,absoluteFrequencyPointA
+W4-92e2bde385b95f41,NZP-CSI-RS-Resource,subcarrierSpacing-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,subcarrierSpacing
+W4-7629f17046c3fa38,PeriodicalReportConfig,measRSSI-ReportConfig-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measRSSI-ReportConfig
+W4-e2f4e09a301fc364,PLMN-RAN-AreaCell,plmn-Identity,5.7.10,UE Information,5.7.10.3,Reception of the UEInformationRequest message,needs_context,shared_field_name,plmn-Identity
+W4-e2f4e09a301fc364,PLMN-RAN-AreaCell,plmn-Identity,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,shared_field_name,plmn-Identity
+W4-9945a4efba28cecd,PLMN-RAN-AreaConfig,plmn-Identity,5.7.10,UE Information,5.7.10.3,Reception of the UEInformationRequest message,needs_context,shared_field_name,plmn-Identity
+W4-9945a4efba28cecd,PLMN-RAN-AreaConfig,plmn-Identity,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,shared_field_name,plmn-Identity
+W4-90db23f54b70d0bc,RA-AdaptConfig-r19,msg1-FDM-r19,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,msg1-FDM
+W4-f69e5b68e083d922,RA-InformationCommon-r16,locationAndBandwidth-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,locationAndBandwidth
+W4-8f97ab7108147952,RA-Prioritization,powerRampingStepHighPriority,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-ad854aad3b8eb0cd,RA-Prioritization,scalingFactorBI,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-8c10a0b6a80147a7,RACH-ConfigCommon,msg1-SubcarrierSpacing,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,msg1-SubcarrierSpacing
+W4-b775fb70b6259a2a,RACH-ConfigCommon,rsrp-ThresholdSSB,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,rsrp-ThresholdSSB
+W4-f24ea87b0459d4e7,RACH-ConfigCommonTwoStepRA-r16,featureCombinationPreamblesList-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-1d529aad24e229e0,RACH-ConfigCommonTwoStepRA-r16,groupB-ConfiguredTwoStepRA-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-9c8177c0588059d7,RACH-ConfigCommonTwoStepRA-r16,msgA-CB-PreamblesPerSSB-PerSharedRO-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-ebc0730b1ac44ac7,RACH-ConfigCommonTwoStepRA-r16,msgA-SSB-SharedRO-MaskIndex-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-9638a211a305ad1f,RACH-ConfigCommonTwoStepRA-r16,msgA-TotalNumberOfRA-Preambles-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-f9f68e4ab87eb82f,RACH-ConfigCommonTwoStepRA-r16,msgA-TransMax-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,msgA-TransMax | msgA-TransMax-r16
+W4-f1d85ec3148b2647,RACH-ConfigCommonTwoStepRA-r16,ra-PrioritizationForAccessIdentityTwoStep-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-e0ba308fcc1cc46f,RACH-ConfigCommonTwoStepRA-r16,ra-PrioritizationForAccessIdentityTwoStep-r16.ra-Prioritization-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-a269b4cee07a2a66,RACH-ConfigCommonTwoStepRA-r16,ra-PrioritizationForAccessIdentityTwoStep-r16.ra-PrioritizationForAI-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-cc6c6ddeec028ec6,RACH-ConfigCommonTwoStepRA-r16,ra-PrioritizationForSlicingTwoStep-r17,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-44f570dbde3958ec,RACH-ConfigCommonTwoStepRA-r16,rach-ConfigGenericTwoStepRA-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigCommonTwoStepRA
+W4-24e7b9578f8aaaca,RACH-ConfigDedicated,cfra,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-0d23a43f283f06a3,RACH-ConfigDedicated,cfra-TwoStep-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-520229872586aa83,RACH-ConfigDedicated,ra-PrioritizationTwoStep-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-605b32307300f5f3,RACH-ConfigGeneric,msg1-FDM,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,msg1-FDM
+W4-51a5e85e083e05e3,RACH-ConfigGeneric,powerRampingStep,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-ab1c8bb53f704d51,RACH-ConfigGeneric,prach-ConfigurationFrameOffset-IAB-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-0a0fdc7394458b54,RACH-ConfigGeneric,prach-ConfigurationPeriodScaling-IAB-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-3d40adb7bfabf692,RACH-ConfigGeneric,prach-ConfigurationSOffset-IAB-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-d18752ec531e355e,RACH-ConfigGeneric,preambleReceivedTargetPower,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-b275befc6909e831,RACH-ConfigGeneric,preambleTransMax,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-ef59f8fae5528e9b,RACH-ConfigGeneric,sbfd-RACH-SingleConfig-preambleReceivedTargetPower-r19,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-1c83809d5877f368,RACH-ConfigGeneric,zeroCorrelationZoneConfig,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-facb03a63d6b189f,RACH-ConfigGenericTwoStepRA-r16,msgB-ResponseWindow-r16,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,RACH-ConfigDedicated
+W4-e99772410e2b08ac,RACH-ConfigTwoTA-r18,msg1-SubcarrierSpacing-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,msg1-SubcarrierSpacing
+W4-8ee24311cf669767,RACH-LessHO-r18,beamIndication-r18.ssb-Index-r18,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,ssb-Index
+W4-fd7c83152093b99f,ReestabUE-Identity,c-RNTI,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,c-RNTI
+W4-fd7c83152093b99f,ReestabUE-Identity,c-RNTI,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,c-RNTI
+W4-ba69cc20e896003c,RLF-Report-r16,nr-RLF-Report-r16.c-RNTI-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,c-RNTI
+W4-ba69cc20e896003c,RLF-Report-r16,nr-RLF-Report-r16.c-RNTI-r16,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,c-RNTI
+W4-28626286870eacad,RLF-Report-r16,nr-RLF-Report-r16.measResultNeighCells-r16.measResultListEUTRA-r16,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measResultListEUTRA
+W4-5b9a30831ec7eb30,RLF-Report-r16,nr-RLF-Report-r16.measResultNeighFreqListRSSI-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measResultNeighFreqListRSSI
+W4-939f7490327806c6,S-NSSAI,sst,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,S-NSSAI
+W4-8ba543589503e782,S-NSSAI,sst-SD,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,container,S-NSSAI
+W4-3febde0580b5bec9,SCellConfig,plmn-IdentityInfoList-r17,5.7.10,UE Information,5.7.10.4,Actions for the Random Access report determination,needs_context,shared_field_name,plmn-IdentityInfoList
+W4-06fb6de2393e670b,SCS-SpecificCarrier,subcarrierSpacing,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,subcarrierSpacing
+W4-a4a48e725e0d85f4,SHR-Cause-r17,t304-cause-r17,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,t304-cause
+W4-8ca00e1dec46566e,SHR-Cause-r17,t310-cause-r17,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,t310-cause
+W4-0254d715e0a82b1c,SHR-Cause-r17,t312-cause-r17,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,t312-cause
+W4-b85f86524a60c850,SIB1-RequestConfig-r19,locationAndBandwidth-r19,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,locationAndBandwidth
+W4-046cbaabe5ca235e,SIB1-RequestConfig-r19,msg1-SubcarrierSpacing-r19,5.7.10,UE Information,5.7.10.5,RA information determination,needs_context,shared_field_name,msg1-SubcarrierSpacing
+W4-00d378bf8313df29,SK-CounterConfig-r18,securityCellSetId-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarConditionalReconfig
+W4-00d378bf8313df29,SK-CounterConfig-r18,securityCellSetId-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarConditionalReconfig
+W4-02fa997c466f69a5,SPR-Cause-r18,t304-cause-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,t304-cause
+W4-956904837836348e,SPR-Cause-r18,t310-cause-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,t310-cause
+W4-49f80b5be61bcf4b,SPR-Cause-r18,t312-cause-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,t312-cause
+W4-76c4d02708e547a3,SubsequentCondReconfig-r18,condExecutionCondToAddModList-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarConditionalReconfig
+W4-76c4d02708e547a3,SubsequentCondReconfig-r18,condExecutionCondToAddModList-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarConditionalReconfig
+W4-a272a707b026537d,SubsequentCondReconfig-r18,condExecutionCondToReleaseList-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarConditionalReconfig
+W4-a272a707b026537d,SubsequentCondReconfig-r18,condExecutionCondToReleaseList-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarConditionalReconfig
+W4-ebadcff759843a80,SuccessHO-Report-r17,c-RNTI-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,c-RNTI
+W4-ebadcff759843a80,SuccessHO-Report-r17,c-RNTI-r17,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,c-RNTI
+W4-60ca7ad85082a4e9,SuccessHO-Report-r17,eutra-TargetCellInfo-r18.targetCellMeas-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,targetCellMeas
+W4-af61519747ec1ed5,SuccessHO-Report-r17,measResultNeighCells-r17.measResultListNR-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measResultListNR
+W4-af61519747ec1ed5,SuccessHO-Report-r17,measResultNeighCells-r17.measResultListNR-r17,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,measResultListNR
+W4-c8b0678252d45a68,SuccessHO-Report-r17,measResultNeighFreqListRSSI-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measResultNeighFreqListRSSI
+W4-97fee4b27924ef46,SuccessHO-Report-r17,sourcePSCellInfo-r19.sourcePSCellId-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,sourcePSCellId
+W4-97fee4b27924ef46,SuccessHO-Report-r17,sourcePSCellInfo-r19.sourcePSCellId-r19,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,sourcePSCellId
+W4-ef7a244e1223abdd,SuccessHO-Report-r17,sourcePSCellInfo-r19.sourcePSCellMeas-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,sourcePSCellMeas
+W4-ef7a244e1223abdd,SuccessHO-Report-r17,sourcePSCellInfo-r19.sourcePSCellMeas-r19,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,sourcePSCellMeas
+W4-3eb0faed492de75b,SuccessPSCell-Report-r18,c-RNTI-r19,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,c-RNTI
+W4-38f2e2a7f45f2c13,SuccessPSCell-Report-r18,measResultNeighCells-r18.measResultListNR-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,measResultListNR
+W4-e82d52e02a699861,SuccessPSCell-Report-r18,sn-InitiatedPSCellChange-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,shared_field_name,sn-InitiatedPSCellChange
+W4-de588ce915edab94,SuccessPSCell-Report-r18,sourcePSCellInfo-r18.sourcePSCellId-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,sourcePSCellId
+W4-88117f00e6991b7c,SuccessPSCell-Report-r18,sourcePSCellInfo-r18.sourcePSCellMeas-r18,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,shared_field_name,sourcePSCellMeas
+W4-af12c32f80383b11,SuccessPSCell-Report-r18,targetPSCellInfo-r18.targetPSCellId-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,classification_reference,5.7.10.7
+W4-00dad2597c6cd271,UEInformationRequest-r16-IEs,idleModeMeasurementReq-r16,5.7.10,UE Information,5.7.10.2,Initiation,needs_context,container,UEInformationRequest
+W4-27b232489ba3c0ee,VarSuccessHO-Report-r17,successHO-Report-r17,5.7.10,UE Information,5.7.10.6,Actions for the successful handover report determination,needs_context,container,VarSuccessHO-Report
+W4-ad7334c08835f840,VarSuccessPSCell-Report-r18,successPSCell-Report-r18,5.7.10,UE Information,5.7.10.7,Actions for the successful PSCell change or addition report determination,needs_context,container,VarSuccessPSCell-Report

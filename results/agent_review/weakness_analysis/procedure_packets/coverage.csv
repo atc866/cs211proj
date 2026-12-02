@@ -1,0 +1,123 @@
+packet_clause,procedure_title,direct_fields,functional_view,operational_view,insufficient_primary,container_lead_fields,fields_with_context_leads,packet_folder
+5.1.2,General requirements,0,0,0,0,2,2,packets/5.1.2
+5.1.3,Requirements for UE in MR-DC,2,0,2,0,0,2,packets/5.1.3
+5.2.1,Introduction,1,1,0,0,0,5,packets/5.2.1
+5.2.2.1,General UE requirements,0,0,0,0,167,167,packets/5.2.2.1
+5.2.2.2,SIB validity and need to (re)-acquire SIB,4,4,1,0,31,34,packets/5.2.2.2
+5.2.2.3,Acquisition of System Information,9,7,5,0,51,74,packets/5.2.2.3
+5.2.2.4,Actions upon receipt of System Information,47,34,30,0,314,347,packets/5.2.2.4
+5.2.2.5,Essential system information missing,0,0,0,0,15,15,packets/5.2.2.5
+5.2.2.6,T430 expiry,0,0,0,0,12,12,packets/5.2.2.6
+5.3.1,Introduction,5,2,4,0,4,5,packets/5.3.1
+5.3.2,Paging,2,1,1,0,121,124,packets/5.3.2
+5.3.3,RRC connection establishment,41,33,23,0,317,334,packets/5.3.3
+5.3.4,Initial AS security activation,3,0,3,0,0,0,packets/5.3.4
+5.3.5.1,General,3,1,3,0,1,3,packets/5.3.5.1
+5.3.5.2,Initiation,2,1,2,0,1,1,packets/5.3.5.2
+5.3.5.3,Reception of an RRCReconfiguration by the UE,78,54,47,0,171,189,packets/5.3.5.3
+5.3.5.4,Secondary cell group release,5,5,3,0,61,63,packets/5.3.5.4
+5.3.5.5,Cell Group configuration,48,22,38,0,69,81,packets/5.3.5.5
+5.3.5.6,Radio Bearer configuration,27,8,24,0,52,57,packets/5.3.5.6
+5.3.5.7,AS Security key update,5,0,5,0,50,52,packets/5.3.5.7
+5.3.5.8,Reconfiguration failure,7,3,5,0,192,192,packets/5.3.5.8
+5.3.5.9,Other configuration,41,5,40,0,57,58,packets/5.3.5.9
+5.3.5.9a,MUSIM gap configuration,1,0,1,0,1,1,packets/5.3.5.9a
+5.3.5.10,MR-DC release,3,1,3,0,7,7,packets/5.3.5.10
+5.3.5.11,Full configuration,13,5,10,0,5,10,packets/5.3.5.11
+5.3.5.12,BAP configuration,4,3,4,0,1,2,packets/5.3.5.12
+5.3.5.12a,IAB Other Configuration,5,2,3,0,0,0,packets/5.3.5.12a
+5.3.5.13,Conditional Reconfiguration,41,30,36,0,255,263,packets/5.3.5.13
+5.3.5.13b,SCG deactivation,1,0,1,0,0,1,packets/5.3.5.13b
+5.3.5.13c,FR2 UL gap configuration,2,1,1,0,1,1,packets/5.3.5.13c
+5.3.5.13d,Application layer measurement configuration,1,1,0,0,1,5,packets/5.3.5.13d
+5.3.5.14,Sidelink dedicated configuration,3,3,1,0,76,76,packets/5.3.5.14
+5.3.5.15,L2 U2N or U2U Relay UE configuration,1,1,0,0,1,1,packets/5.3.5.15
+5.3.5.16,L2 U2N or U2U Remote UE configuration,3,3,2,0,77,78,packets/5.3.5.16
+5.3.5.17,MP configuration,1,0,1,0,1,1,packets/5.3.5.17
+5.3.5.18,LTM configuration and execution,37,26,28,0,274,282,packets/5.3.5.18
+5.3.5.19,T348 expiry,1,1,0,0,116,116,packets/5.3.5.19
+5.3.6,Counter check,4,4,1,0,3,3,packets/5.3.6
+5.3.7,RRC connection re-establishment,70,26,56,0,247,263,packets/5.3.7
+5.3.8,RRC connection release,35,22,24,0,124,139,packets/5.3.8
+5.3.9,RRC connection release requested by upper layers,2,1,1,0,0,0,packets/5.3.9
+5.3.10,Radio link failure related actions,60,59,9,0,67,88,packets/5.3.10
+5.3.11,UE actions upon going to RRC_IDLE,4,2,3,0,134,139,packets/5.3.11
+5.3.12,UE actions upon PUCCH/SRS release request,2,2,2,0,94,94,packets/5.3.12
+5.3.13,RRC connection resume,116,61,87,0,370,390,packets/5.3.13
+5.3.14,Unified Access Control,7,3,5,0,7,11,packets/5.3.14
+5.3.15,RRC connection reject,0,0,0,0,7,7,packets/5.3.15
+5.4.2,Handover to NR,2,1,1,0,0,0,packets/5.4.2
+5.4.3,Mobility from NR,8,6,4,0,88,90,packets/5.4.3
+5.5.1,Introduction,4,4,1,0,3,3,packets/5.5.1
+5.5.2,Measurement configuration,81,31,70,0,90,141,packets/5.5.2
+5.5.3,Performing measurements,50,24,39,0,391,420,packets/5.5.3
+5.5.4,Measurement report triggering,125,28,102,0,172,210,packets/5.5.4
+5.5.5,Measurement reporting,104,69,45,0,223,282,packets/5.5.5
+5.5.6,Location measurement indication,1,0,1,0,1,1,packets/5.5.6
+5.5.7,Measurement related actions,3,0,3,0,0,0,packets/5.5.7
+5.5a.1,Logged Measurement Configuration,5,4,1,0,5,8,packets/5.5a.1
+5.5a.2,Release of Logged Measurement Configuration,1,0,1,0,0,0,packets/5.5a.2
+5.5a.3,Measurements logging,6,5,1,0,96,100,packets/5.5a.3
+5.5c.1,Logged Measurement Configuration,2,0,2,0,0,0,packets/5.5c.1
+5.5c.2,Release of Network-Side Logged Measurement Configuration,1,0,1,0,0,0,packets/5.5c.2
+5.5c.3,Measurements logging,9,6,4,0,84,91,packets/5.5c.3
+5.6.1,UE capability transfer,6,6,3,0,4,4,packets/5.6.1
+5.7.1,DL information transfer,7,6,2,0,23,26,packets/5.7.1
+5.7.1a,DL information transfer for MR-DC,1,0,1,0,118,118,packets/5.7.1a
+5.7.2,UL information transfer,2,1,1,0,0,0,packets/5.7.2
+5.7.2a,UL information transfer for MR-DC,1,0,1,0,215,215,packets/5.7.2a
+5.7.2b,UL transfer of IRAT information,1,0,1,0,195,195,packets/5.7.2b
+5.7.3,SCG failure information,24,21,6,0,160,171,packets/5.7.3
+5.7.3a,EUTRA SCG failure information,6,5,2,0,30,31,packets/5.7.3a
+5.7.3b,MCG failure information,15,13,3,0,94,103,packets/5.7.3b
+5.7.3c,Indirect path failure information,4,3,1,0,1,1,packets/5.7.3c
+5.7.4,UE Assistance Information,0,0,0,0,0,1,packets/5.7.4
+5.7.4.1,General,2,1,1,0,1,1,packets/5.7.4.1
+5.7.4.2,Initiation,52,33,23,0,193,201,packets/5.7.4.2
+5.7.4.3,Actions related to transmission of UEAssistanceInformation message,114,110,12,0,44,64,packets/5.7.4.3
+5.7.4.3a,Setting the contents of OverheatingAssistance IE,12,12,0,0,0,2,packets/5.7.4.3a
+5.7.4.4,Relaxed measurement criterion for a stationary (e)RedCap UE,1,0,1,0,0,1,packets/5.7.4.4
+5.7.5,Failure information,4,3,1,0,3,5,packets/5.7.5
+5.7.6,DL message segment transfer,1,0,1,0,0,0,packets/5.7.6
+5.7.7,UL message segment transfer,3,0,3,0,1,3,packets/5.7.7
+5.7.8,Idle/inactive Measurements,21,15,12,0,286,305,packets/5.7.8
+5.7.9,Mobility history information,3,3,0,0,1,1,packets/5.7.9
+5.7.10,UE Information,125,112,31,0,165,223,packets/5.7.10
+5.7.13,RLM/BFD relaxation,2,1,1,0,0,2,packets/5.7.13
+5.7.14,UE Positioning Assistance Information,3,1,2,0,1,1,packets/5.7.14
+5.7.16,Application layer measurement reporting,2,1,1,0,76,76,packets/5.7.16
+5.7.17,Derivation of pathloss reference for TA validation of SRS for Positioning transmission and CG-SDT in RRC_INACTIVE,0,0,0,0,97,103,packets/5.7.17
+5.7.19,Satellite switch with resynchronization,4,2,4,0,10,10,packets/5.7.19
+5.7.20,Actions related to Transmission of SRS for Positioning in a validity area in RRC_INACTIVE,1,1,0,0,115,120,packets/5.7.20
+5.8.1,General,2,2,1,0,3,3,packets/5.8.1
+5.8.3,Sidelink UE information for NR sidelink communication/discovery/positioning,4,3,1,0,14,14,packets/5.8.3
+5.8.5,Sidelink synchronisation information transmission for NR sidelink communication/discovery/positioning,3,2,2,0,6,6,packets/5.8.5
+5.8.5a,Sidelink synchronisation information transmission for V2X sidelink communication,1,0,1,0,4,4,packets/5.8.5a
+5.8.6,Sidelink synchronisation reference,2,1,2,0,3,3,packets/5.8.6
+5.8.7,Sidelink communication reception,0,0,0,0,4,4,packets/5.8.7
+5.8.8,Sidelink communication transmission,2,2,1,0,119,119,packets/5.8.8
+5.8.9.1,Sidelink RRC reconfiguration,4,3,2,0,11,11,packets/5.8.9.1
+5.8.9.1a,Sidelink radio bearer management,2,2,1,0,9,9,packets/5.8.9.1a
+5.8.9.1b,Sidelink Carrier Configuration,1,1,1,0,9,9,packets/5.8.9.1b
+5.8.9.3a,End-to-end PC5 connection failure related actions performed by L2 U2U Remote UE,0,0,0,0,1,1,packets/5.8.9.3a
+5.8.9.3b,End-to-end PC5 connection failure/release related actions performed by L2 U2U Relay UE,0,0,0,0,1,1,packets/5.8.9.3b
+5.8.9.4,Sidelink common control information,1,1,0,0,3,5,packets/5.8.9.4
+5.8.9.5a,Actions related to end-to-end PC5-RRC connection release performed by L2 U2U Remote UE,0,0,0,0,1,1,packets/5.8.9.5a
+5.8.9.6,Sidelink UE assistance information,2,1,1,0,2,2,packets/5.8.9.6
+5.8.9.7,PC5 Relay RLC channel management for L2 U2N or U2U relay,1,1,1,0,9,9,packets/5.8.9.7
+5.8.9.8,Remote UE information,1,1,0,0,2,2,packets/5.8.9.8
+5.8.9.9,Uu message transfer in sidelink,2,1,1,0,0,0,packets/5.8.9.9
+5.8.9.11,UE information transfer on sidelink,1,0,1,0,0,0,packets/5.8.9.11
+5.8.10,Sidelink measurement,5,2,3,0,6,6,packets/5.8.10
+5.8.11,Zone identity calculation,2,2,0,0,0,0,packets/5.8.11
+5.8.13,NR sidelink discovery,3,2,2,0,119,119,packets/5.8.13
+5.8.15,NR sidelink U2N Remote UE operation,1,1,1,0,3,3,packets/5.8.15
+5.8.17,NR sidelink U2U Remote UE operation,1,1,1,0,3,3,packets/5.8.17
+5.8.18,NR sidelink positioning,3,2,2,0,122,122,packets/5.8.18
+5.9.1,Introduction,1,1,1,0,19,30,packets/5.9.1
+5.9.2,MCCH information acquisition,2,2,1,0,9,11,packets/5.9.2
+5.9.3,Broadcast MRB configuration,4,4,2,0,4,6,packets/5.9.3
+5.9.4,MBS Interest Indication,8,7,3,0,10,17,packets/5.9.4
+5.10.1,Introduction,1,1,1,0,129,140,packets/5.10.1
+5.10.2,Multicast MCCH information acquisition,0,0,0,0,121,123,packets/5.10.2
+5.10.3,MRB configuration,6,6,3,0,120,122,packets/5.10.3
