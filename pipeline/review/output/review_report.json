@@ -7,6 +7,9 @@
     "unresolved": 6873
   },
   "confirmed_weakness_count": 1,
+  "supplemental_source_audit_confirmed_count": 2,
+  "confirmed_cases_across_screen_and_supplemental_audit": 3,
+  "supplemental_source_audit_file": "source_audit_findings.json",
   "potential_weakness_leads_unresolved": 6873,
   "screening_leads_rejected": 57,
   "weakness_categories": [
@@ -61,7 +64,7 @@
     "potential_redundancy_or_overlap::unresolved": 200
   },
   "confirmed_findings": 1,
-  "confirmed_finding_basis": "The single confirmed finding is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2.",
+  "confirmed_finding_basis": "The single confirmed generated lead is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2. Two additional confirmed cases from a separate source audit are listed in source_audit_findings.json.",
   "unresolved_findings": 6873,
   "rejected_screening_leads": 57,
   "evidence_records": 6931,

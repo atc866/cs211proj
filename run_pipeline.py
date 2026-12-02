@@ -57,6 +57,7 @@ def main() -> None:
     for source, target in (
         (review_output / "reviewed_findings.csv.gz", RESULTS / "findings.csv.gz"),
         (review_output / "review_report.json", RESULTS / "summary.json"),
+        (review_output / "source_audit_findings.json", RESULTS / "source_audit_findings.json"),
     ):
         shutil.copy2(source, target)
     print("\nDone. Open results/README.md for the findings; details are in results/run.log.", flush=True)

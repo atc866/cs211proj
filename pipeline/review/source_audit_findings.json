@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_snapshot": "3GPP TS 38.331 v19.3.0",
+  "scope_note": "These findings were found by a separate source audit and are not among the 6,931 generated screening leads. Keep their count separate from the screening denominator.",
+  "findings": [
+    {
+      "finding_id": "SA-CONFLICT-REDCAP-R17",
+      "status": "confirmed",
+      "category": "Conflict",
+      "title": "RedCap 1Rx and 2Rx cell-barring rules",
+      "fields": [
+        {"candidate_id": "W4-a1768bf7f943660c", "field": "cellBarredRedCap1Rx-r17", "path": "RedCap-ConfigCommonSIB-r17.cellBarredRedCap-r17.cellBarredRedCap1Rx-r17"},
+        {"candidate_id": "W4-06595451d67942e9", "field": "cellBarredRedCap2Rx-r17", "path": "RedCap-ConfigCommonSIB-r17.cellBarredRedCap-r17.cellBarredRedCap2Rx-r17"}
+      ],
+      "scenario": "A RedCap UE supports both 1Rx and 2Rx branches on the selected band. SIB1 signals cellBarredRedCap1Rx=barred and cellBarredRedCap2Rx=notBarred.",
+      "evidence": [
+        {"clause": "6.2.2", "finding": "The 1Rx field description says a 2Rx-supporting UE shall ignore it when the 2Rx field is notBarred. The 2Rx description has the reciprocal rule."},
+        {"clause": "5.2.2.4.2", "finding": "The cell-barring procedure separately evaluates the 1Rx barred field when the UE supports 1Rx, or the 2Rx barred field when it supports 2Rx. It does not repeat the cross-ignore exception in this condition."}
+      ],
+      "reasoning": "For a UE that supports both branches, the field description directs it to ignore the 1Rx barred value while the procedure's 1Rx disjunct still matches. The same inconsistency occurs with the values reversed. The conditions are not stated as mutually exclusive.",
+      "impact_domain": "availability / cell access",
+      "impact_severity": "High, scenario-specific",
+      "impact": "The UE may evaluate the cell as barred despite the other supported branch being explicitly notBarred, preventing access or causing cell reselection. TS 38.304 governs the final cell-barring criteria and should be checked when preparing an implementation-specific impact claim.",
+      "review_method": "Direct comparison of complete local TS 38.331 clauses 6.2.2 and 5.2.2.4.2. This is the r17 counterpart of the documented eRedCap r18 conflict."
+    },
+    {
+      "finding_id": "SA-AMBIGUITY-MUSIM-GAP-PRESENCE",
+      "status": "confirmed",
+      "category": "Ambiguity / inconsistent presence condition",
+      "title": "MUSIM aperiodic-gap field presence",
+      "affected_field_path": "MUSIM-GapInfo-r17.musim-Starting-SFN-AndSubframe-r17",
+      "context_candidates": [
+        {"candidate_id": "W4-4c5c0bf0433f947d", "field": "musim-GapConfig-r17", "structure": "RRCReconfiguration-v1700-IEs"},
+        {"candidate_id": "W4-c6fd7c0cc2d26f0d", "field": "musim-GapPreferenceList-r17", "structure": "MUSIM-Assistance-r17"}
+      ],
+      "scenario": "The same MUSIM-GapInfo field is used for a UE assistance preference and for network MUSIM gap configuration. The field description says it is optional for the aperiodic preference indication, while the shared conditional-presence table says it is mandatory for aperiodic gap configuration and absent otherwise.",
+      "evidence": [
+        {"clause": "6.3.2", "finding": "The MUSIM-GapInfo field description and its conditional-presence table give different presence instructions for the field when the IE is used in UE assistance versus RRC reconfiguration contexts."},
+        {"reference": "3GPP CR 4554 (R2-2400759), TS 38.331, clause 6.3.2", "url": "https://portal.3gpp.org/DesktopModules/CRs/CrDetails.aspx?CrId=517773", "finding": "The CR submission identifies this same optional-versus-mandatory/absent inconsistency and explains that UE and network may use different presence logic. The portal lists the CR as NotPursued, so this corroborates the issue report but is not an adopted correction."}
+      ],
+      "reasoning": "The local v19.3.0 text still contains both instructions. Because MUSIM-GapInfo is reused for assistance and configuration messages, a reader can apply conflicting presence rules depending on whether the general field description or the conditional table governs.",
+      "impact_domain": "interoperability / MUSIM gap signaling",
+      "impact_severity": "Moderate, scenario-specific",
+      "impact": "A UE and network may disagree on whether the start-time field is optional, mandatory, or absent in the relevant message, so the requested aperiodic gap timing may not be represented consistently. The confirmed impact is a signaling interoperability risk; broader service effects are not established.",
+      "review_method": "Compared the complete local TS 38.331 v19.3.0 IE definition and conditional-presence table; cross-checked the reported discrepancy and impact against the 3GPP CR rationale."
+    }
+  ]
+}

@@ -374,11 +374,19 @@ def main():
     if matched_manual_pairs != set(manual_by_pair):
         missing = sorted(set(manual_by_pair) - matched_manual_pairs)
         raise ValueError(f"Manual review pairs missing from this screening build: {missing}")
+    source_audit_path = ROOT / "pipeline" / "review" / "source_audit_findings.json"
+    source_audit = json.loads(source_audit_path.read_text(encoding="utf-8"))
+    (args.out / "source_audit_findings.json").write_text(
+        json.dumps(source_audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    source_audit_confirmed = sum(item.get("status") == "confirmed" for item in source_audit["findings"])
     report = {
         "report_version": 1,
         "screening_candidates_reviewed": len(table_rows),
         "review_status_counts": dict(counts),
         "confirmed_weakness_count": counts["confirmed"],
+        "supplemental_source_audit_confirmed_count": source_audit_confirmed,
+        "confirmed_cases_across_screen_and_supplemental_audit": counts["confirmed"] + source_audit_confirmed,
+        "supplemental_source_audit_file": "source_audit_findings.json",
         "potential_weakness_leads_unresolved": counts["unresolved"],
         "screening_leads_rejected": counts["rejected"],
         "weakness_categories": sorted({r["weakness_category"] for r in table_rows}),
@@ -399,7 +407,7 @@ def main():
         "manually_checked_screening_leads": len(matched_manual_pairs),
         "finding_type_status_counts": {f"{k[0]}::{k[1]}": v for k, v in sorted(type_counts.items())},
         "confirmed_findings": counts["confirmed"],
-        "confirmed_finding_basis": "The single confirmed finding is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2.",
+        "confirmed_finding_basis": "The single confirmed generated lead is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2. Two additional confirmed cases from a separate source audit are listed in source_audit_findings.json.",
         "unresolved_findings": counts["unresolved"],
         "rejected_screening_leads": counts["rejected"],
         "evidence_records": len(evidence_rows),
