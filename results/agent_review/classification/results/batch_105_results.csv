@@ -1,0 +1,18 @@
+candidate_id,structure,field_path,primary_category,primary_rationale,primary_reference,secondary_category,secondary_rationale,secondary_reference
+W4-76bb1374dcdc642e,VarMobilityHistoryReport-r17,visitedPSCellInfoList-r17,functional,It supplies stored PSCell mobility history entries for inclusion in the mobility history report.,"TS 38.331 5.7.9.2, 5.7.10.3",,,
+W4-c760105d0ae3721d,VarResumeMAC-Input,source-c-RNTI,functional,It provides the source C-RNTI input value associated with the suspended connection for resume MAC calculation.,"TS 38.331 7.4, 5.3.13.3",,,
+W4-fec632b11c88d608,VarResumeMAC-Input,sourcePhysCellId,functional,It identifies the source PCell by its physical cell identity in the resume input context.,TS 38.331 7.4; PhysCellId definition,,,
+W4-19ccdd238b2528c9,VarResumeMAC-Input,targetCellIdentity,functional,It provides the target cell identity used as an input to resumeMAC-I calculation.,TS 38.331 7.4,,,
+W4-388286a3b552f46d,VarServingSecurityCellSetID,servingSecurityCellSetId-r18,operational,"When the configured securityCellSetId is absent from the stored value or differs from it, the UE selects an sk-Counter and performs the security key update procedure.",TS 38.331 5.3.5.13.8,functional,It identifies the security cell set of the serving PSCell stored in the UE variable.,TS 38.331 7.4
+W4-e637dd1b32521ff0,VarShortMAC-Input,source-c-RNTI,functional,It provides the source C-RNTI associated with the connection before reestablishment for the Short MAC input.,"TS 38.331 7.4, 5.3.7.4",,,
+W4-eed72f0905bc27f4,VarShortMAC-Input,sourcePhysCellId,functional,It identifies the source PCell by its physical cell identity in the reestablishment input context.,TS 38.331 7.4; PhysCellId definition,,,
+W4-23f69c47e2033a78,VarShortMAC-Input,targetCellIdentity,functional,It provides the target cell identity used as an input to shortMAC-I calculation.,TS 38.331 7.4,,,
+W4-27b232489ba3c0ee,VarSuccessHO-Report-r17,successHO-Report-r17,functional,It carries information about the successful handover for delivery in a UEInformationResponse report.,TS 38.331 5.7.10.3,,,
+W4-ad7334c08835f840,VarSuccessPSCell-Report-r18,successPSCell-Report-r18,functional,It carries information about successful PSCell change or addition for delivery in a UEInformationResponse report.,TS 38.331 5.7.10.3,,,
+W4-8ab3ea1dd279bd6c,VisitedPSCellInfo-r17,scgActiveDuration-r19,functional,It reports the accumulated duration for which the SCG was activated during the PSCell stay.,"TS 38.331 5.7.9.2, 5.7.10.3",,,
+W4-eda012d5ee40a509,WLAN-Identifiers-r16,bssid-r16,functional,It identifies the WLAN basic service set associated with the reported WLAN information.,TS 38.331 6.3.4,,,
+W4-4bc04da349247ff2,WLAN-Identifiers-r16,hessid-r16,functional,It identifies the homogeneous extended service set associated with the reported WLAN information.,TS 38.331 6.3.4,,,
+W4-d954d222a33047c9,WLAN-Identifiers-r16,ssid-r16,functional,It provides the service set identifier for the reported WLAN network.,TS 38.331 6.3.4,,,
+W4-b37d37cdb29968dc,WLAN-RTT-r16,rttAccuracy-r16,functional,It provides the estimated accuracy of the reported WLAN round-trip-time measurement.,TS 38.331 6.3.4,,,
+W4-72d78dbee5be2dc4,WLAN-RTT-r16,rttUnits-r16,functional,It specifies the units used to interpret the WLAN round-trip-time value and its accuracy.,TS 38.331 6.3.4,,,
+W4-3caf059e7c0b4a3b,WLAN-RTT-r16,rttValue-r16,functional,It reports the round-trip-time measurement between the target device and WLAN access point.,TS 38.331 6.3.4,,,

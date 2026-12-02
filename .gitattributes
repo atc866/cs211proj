@@ -1,0 +1,6 @@
+# Preserve archived CSV/text exports exactly, including original line endings
+# and whitespace in quoted specification evidence. Generated READMEs still
+# receive the normal whitespace checks.
+results/agent_review/**/*.csv -text -whitespace
+results/agent_review/**/*.txt -text -whitespace
+results/agent_review/weakness_analysis/procedure_packets/** -text -whitespace

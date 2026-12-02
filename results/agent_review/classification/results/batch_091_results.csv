@@ -1,0 +1,26 @@
+candidate_id,structure,field_path,primary_category,primary_rationale,primary_reference,secondary_category,secondary_rationale,secondary_reference
+W4-08d22823f5064e1e,SIB3,intraFreqOD-SIB1-ExcludedCellList-r19,functional,The list identifies which intra-frequency neighbouring cells are excluded for a UE supporting OD-SIB1.,TS 38.331 6.3.1 lines 382-383,,,
+W4-915714a78b612f5e,SIB5,idleModeMeasVoiceFallback-r17,operational,Its inclusion lets the UE choose to measure and report SIB5 E-UTRA carriers even without NE-DC support.,TS 38.331 5.7.8.2a Note 4,functional,The value communicates whether E-UTRA idle or inactive measurements and reporting are available for EPS fallback.,TS 38.331 6.3.1 lines 744-745
+W4-53246af53c9b47af,SIB5,t-ReselectionEUTRA,operational,This timer parameter controls the timing of E-UTRA cell reselection.,TS 38.331 6.3.1 lines 756-757; TS 38.331 6.3.2 T-Reselection,,,
+W4-20a441d161034089,SIB5,t-ReselectionEUTRA-SF,operational,This speed-dependent factor scales the E-UTRA reselection timer according to UE mobility state.,TS 38.331 6.3.1 lines 768-769; TS 38.331 6.3.2 SpeedStateScaleFactors,,,
+W4-5feb6680d03cf607,SIB6,messageIdentifier,functional,The field identifies the source and type of the ETWS notification.,TS 38.331 6.3.1 lines 790-791,,,
+W4-a36bb3794640d91d,SIB6,serialNumber,functional,The field identifies a variation of the ETWS notification.,TS 38.331 6.3.1 lines 792-793,,,
+W4-bdb0073bd63f0939,SIB6,warningAreaCoordinates-r19,functional,The coordinates identify the geographical area where the ETWS warning is valid.,TS 38.331 6.3.1 lines 794-795,,,
+W4-d59738de3ab03444,SIB6,warningType,functional,The field identifies the ETWS warning type and conveys emergency alert and popup information.,TS 38.331 6.3.1 lines 796-797,,,
+W4-189a2b94c9c2b543,SIB7,dataCodingScheme,functional,"The field identifies the alphabet, coding, and language used for variations of the warning notification.",TS 38.331 6.3.1 lines 819-820,,,
+W4-3456a624e3878a5f,SIB7,messageIdentifier,functional,The field identifies the source and type of the ETWS notification.,TS 38.331 6.3.1 lines 821-822,operational,The received identifier selects the ETWS assembly context and a changed identifier causes buffered segments to be discarded.,TS 38.331 5.2.2.4.8 Actions upon reception of SIB7
+W4-67ae04fdb1ba4bac,SIB7,serialNumber,functional,The field identifies a variation of the ETWS notification.,TS 38.331 6.3.1 lines 823-824,operational,A changed serial number changes the ETWS assembly context and causes previously buffered segments to be discarded.,TS 38.331 5.2.2.4.8 Actions upon reception of SIB7
+W4-0a6809bf0fb23ee7,SIB7,warningMessageSegment,functional,The field carries a segment of the warning message contents.,TS 38.331 6.3.1 lines 827-828,,,
+W4-fedfc6f07effe51b,SIB7,warningMessageSegmentNumber,functional,The field identifies the segment position within the warning message.,TS 38.331 6.3.1 lines 829-830,,,
+W4-c30661cea5a98d38,SIB7,warningMessageSegmentType,functional,The field indicates whether the included warning message segment is the last segment.,TS 38.331 6.3.1 lines 831-832,,,
+W4-f877f9b9337eecd4,SIB8,dataCodingScheme,functional,"The field identifies the alphabet, coding, and language used for variations of the CMAS notification.",TS 38.331 6.3.1 lines 854-855,,,
+W4-2bdbea47e2844fd6,SIB8,messageIdentifier,functional,The field identifies the source and type of the CMAS notification.,TS 38.331 6.3.1 lines 856-857,operational,The received identifier selects the CMAS assembly context and determines whether the UE starts or continues assembly for that message.,TS 38.331 5.2.2.4.9 Actions upon reception of SIB8
+W4-f46959e7026c70a7,SIB8,serialNumber,functional,The field identifies a variation of the CMAS notification.,TS 38.331 6.3.1 lines 858-859,operational,The serial number pairs with the message identifier to select whether the UE starts or continues CMAS assembly.,TS 38.331 5.2.2.4.9 Actions upon reception of SIB8
+W4-69f36e2dd0f6b71b,SIB8,warningAreaCoordinatesSegment,functional,The field carries a segment of the geographical area where the CMAS warning is valid.,TS 38.331 6.3.1 lines 860-861,,,
+W4-757f7c8fc6f77bd5,SIB8,warningMessageSegment,functional,The field carries a segment of the CMAS warning message contents.,TS 38.331 6.3.1 lines 862-863,,,
+W4-170b585e17746379,SIB8,warningMessageSegmentNumber,functional,The field identifies the segment position within the warning message.,TS 38.331 6.3.1 lines 864-865,,,
+W4-3a86d677bef6643f,SIB8,warningMessageSegmentType,functional,The field indicates whether the included warning message segment is the last segment.,TS 38.331 6.3.1 lines 866-867,,,
+W4-7036d246eba470e3,SIB9,timeInfo.dayLightSavingTime,functional,The field conveys whether and how daylight-saving time is applied in deriving local time.,TS 38.331 6.3.1 lines 895-896,,,
+W4-85d59ad1b972a043,SIB9,timeInfo.leapSeconds,functional,The field conveys the leap-second offset used to relate GPS time and UTC.,TS 38.331 6.3.1 lines 899-900,,,
+W4-ec22ec45fac52aff,SIB9,timeInfo.localTimeOffset,functional,The field conveys the offset used to calculate local time from UTC.,TS 38.331 6.3.1 lines 901-902,,,
+W4-9d2dc9682f7bdf88,SIB9,timeInfo.timeInfoUTC,functional,The field conveys the UTC time associated with the SIB9 transmission window.,TS 38.331 6.3.1 lines 903-904,,,

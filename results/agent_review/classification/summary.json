@@ -1,0 +1,43 @@
+{
+  "field_count": 2617,
+  "batch_count": 105,
+  "primary_categories": {
+    "functional": 1276,
+    "operational": 1331,
+    "insufficient_evidence": 10
+  },
+  "secondary_categories": {
+    "functional": 204,
+    "operational": 75
+  },
+  "audit_flags": 36,
+  "comparison_to_main_baseline": [
+    {
+      "baseline": "functional",
+      "agent_review": "functional",
+      "count": 1130
+    },
+    {
+      "baseline": "functional",
+      "agent_review": "insufficient_evidence",
+      "count": 10
+    },
+    {
+      "baseline": "functional",
+      "agent_review": "operational",
+      "count": 999
+    },
+    {
+      "baseline": "operational",
+      "agent_review": "functional",
+      "count": 146
+    },
+    {
+      "baseline": "operational",
+      "agent_review": "operational",
+      "count": 332
+    }
+  ],
+  "audit_applied": false,
+  "pipeline_uses_agent_results": false
+}

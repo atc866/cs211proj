@@ -1,0 +1,128 @@
+[
+  {
+    "candidate_id": "W4-33c5387e2ba894f0",
+    "structure": "MUSIM-Cell-SCG-ToRelease-r18",
+    "field_path": "musim-CellToRelease-r18",
+    "sources": {
+      "declaration": {
+        "text": "[TS 38.331 6.2.2, lines 3450-3450 — Message definitions]\nmusim-CellToRelease-r18 MUSIM-CellToRelease-r18 OPTIONAL,",
+        "locator": "parameter_review.csv / W4-33c5387e2ba894f0 / declaration"
+      },
+      "purpose_evidence": {
+        "text": "Indicates the UE's preference on the temporary capability restriction on the serving cell(s) to release, except PCell, for MUSIM operation.",
+        "locator": "parameter_review.csv / W4-33c5387e2ba894f0 / purpose_evidence"
+      },
+      "field_specific_evidence": {
+        "text": "direct field description: MUSIM-Cell-SCG-ToRelease-r18 / musim-CellToRelease-r18\n[TS 38.331 6.2.2, lines 3691-3692 — Message definitions]\nmusim-CellToRelease\nIndicates the UE's preference on the temporary capability restriction on the serving cell(s) to release, except PCell, for MUSIM operation.\n\nlinked description: ServCellIndex\n[TS 38.331 6.3.2, lines 15402-15403 — Radio resource control information elements]\nThe IE ServCellIndex concerns a short identity, used to uniquely identify a serving cell (i.e. the PCell, the PSCell or an SCell) across the cell groups. Value 0 applies for the PCell, while the SCellIndex that has previously been assigned applies for SCells.\nServCellIndex information element",
+        "locator": "parameter_review.csv / W4-33c5387e2ba894f0 / field_specific_evidence"
+      },
+      "TS 38.331 §5.7.4.3, lines 161–197": {
+        "text": "1> if transmission of the UEAssistanceInformation message is initiated to provide a release preference according to 5.7.4.2 or 5.3.5.3:\n2> include releasePreference in the UEAssistanceInformation message;\n2> set preferredRRC-State to the desired RRC state on transmission of the UEAssistanceInformation message;\n1> if transmission of the UEAssistanceInformation message is initiated to provide an indication of preference in being provisioned with reference time information according to 5.7.4.2 or 5.3.5.3:\n2> if the UE has a preference in being provisioned with reference time information:\n3> set referenceTimeInfoPreference to true;\n2> else:\n3> set referenceTimeInfoPreference to false.\n1> if transmission of the UEAssistanceInformation message is initiated to provide preference on FR2 UL gap according to 5.7.4.2 or 5.3.5.3:\n2> if the UE has a preference for FR2 UL gap configuration:\n3> set ul-GapFR2-PatternPreference to the preferred FR2 UL gap pattern;\n2> else (if the UE has no preference for the FR2 UL gap configuration):\n3> do not include ul-GapFR2-PatternPreference in the UL-GapFR2-Preference IE.\n1> if transmission of the UEAssistanceInformation message is initiated to provide musim-GapPreferenceList and/or musim-GapPriorityPreferenceList and/or musim-GapKeepPreference, or provide MUSIM assistance information for leaving RRC_CONNECTED according to 5.7.4.2 or 5.3.5.3:\n2> if the UE has a preference for MUSIM periodic gap(s):\n3> include musim-GapPreferenceList with an entry for each periodic gap the UE prefers to be configured;\n4> set musim-GapLength and musim-GapRepetitionAndOffset in the musim-GapInfo IE to the values of the length and the repetition/offset of the gap(s), respectively, the UE prefers to be configured with;\n4> if UE has a preference for MUSIM gap priority;\n5> include the musim-GapPriorityPreferenceList the UE prefers to be configured;\n2> if the UE has a preference for MUSIM aperiodic gap:\n3> include the field musim-GapPreferenceList, with one entry for the aperiodic gap the UE prefers to be configured;\n4> include musim-GapLength in the musim-GapInfo IE and set it to the values of the length of the gap the UE prefers to be configured with;\n4> optionally include musim-Starting-SFN-AndSubframe in the musim-GapInfo IE and set it to the starting SFN/subframe of the gap the UE prefers to be configured with;\n2> if the UE has a preference to keep all colliding MUSIM gaps:\n3> include the musim-GapKeepPreference;\n2> if the UE has no longer preference for the periodic/aperiodic gaps:\n3> do not include musim-GapPreferenceList, musim-GapPriorityPreferenceList and musim-GapKeepPreference in the musim-Assistance IE;\n2> if UE has a preference to leave RRC_CONNECTED state:\n3> set musim-PreferredRRC-State to the preferred RRC state.\n1> if transmission of the UEAssistanceInformation message is initiated to provide musim-CapRestriction according to 5.7.4.2 or 5.3.5.3:\n2> if UE has a preference for temporary capability restriction:\n3> if UE has a preference for serving cell(s), except PCell, and/or SCG to be released:\n4> include the musim-Cell-SCG-ToRelease;\n5> set musim-CellToRelease to include the serving cell(s) the UE prefers to be released;\n5> set scg-ReleasePreference to scgReleasePreferred if the UE prefers the SCG to be released;\n3> if UE has a preference to indicate the serving cells with restricted capabilities:\n4> include the musim-CellToAffectList the UE prefers to be configured;",
+        "locator": "TS 38.331 §5.7.4.3, lines 161–197 (Actions related to transmission of UEAssistanceInformation message)"
+      }
+    }
+  },
+  {
+    "candidate_id": "W4-2ae29248aa7f8936",
+    "structure": "NeedForGapsInfoNR-r16",
+    "field_path": "intraFreq-needForGap-r16",
+    "sources": {
+      "declaration": {
+        "text": "[TS 38.331 6.3.2, lines 8895-8895 — Radio resource control information elements]\nintraFreq-needForGap-r16 NeedForGapsIntraFreqList-r16,",
+        "locator": "parameter_review.csv / W4-2ae29248aa7f8936 / declaration"
+      },
+      "purpose_evidence": {
+        "text": "Indicates the measurement gap requirement information for NR intra-frequency measurement.",
+        "locator": "parameter_review.csv / W4-2ae29248aa7f8936 / purpose_evidence"
+      },
+      "field_specific_evidence": {
+        "text": "direct field description: NeedForGapsInfoNR-r16 / intraFreq-needForGap-r16\n[TS 38.331 6.3.2, lines 8911-8912 — Radio resource control information elements]\nintraFreq-needForGap\nIndicates the measurement gap requirement information for NR intra-frequency measurement.\n\nlinked description: NeedForGapsIntraFreq-r16 / servCellId-r16\n[TS 38.331 6.3.2, lines 8916-8917 — Radio resource control information elements]\nservCellId\nIndicates the serving cell which contains the target SSB (associated with the initial DL BWP) to be measured.\n\nlinked description: NeedForGapsIntraFreq-r16 / gapIndicationIntra-r16\n[TS 38.331 6.3.2, lines 8918-8919 — Radio resource control information elements]\ngapIndicationIntra\nIndicates whether measurement gap is required for the UE to perform intra-frequency SSB based measurements on the concerned serving cell. Value gap indicates that a measurement gap is needed if any of the UE configured BWPs (except the BWP(s) configured with servingCellMO associated with NCD-SSB) do not contain the frequency domain resources of the SSB associated to the initial DL BWP (CD-SSB). Value no-gap indicates a measurement gap is not needed to measure the SSB associated to the initial DL BWP (CD-SSB) for all configured BWPs (except the BWP(s) configured with servingCellMO associated with NCD-SSB), no matter the SSB is within the configured BWP or not. This field shall be set to 'no-gap' for the serving cell(s) belonging to the corresponding band(s) where bwpOperationMeasWithoutInterrupt-r18 is supported by the UE.\n\nlinked description: ServCellIndex\n[TS 38.331 6.3.2, lines 15402-15403 — Radio resource control information elements]\nThe IE ServCellIndex concerns a short identity, used to uniquely identify a serving cell (i.e. the PCell, the PSCell or an SCell) across the cell groups. Value 0 applies for the PCell, while the SCellIndex that has previously been assigned applies for SCells.\nServCellIndex information element",
+        "locator": "parameter_review.csv / W4-2ae29248aa7f8936 / field_specific_evidence"
+      },
+      "TS 38.331 §5.3.13.4, lines 182–199": {
+        "text": "3> include successHO-InfoAvailable in the RRCResumeComplete message;\n2> if the UE supports storage of mobility history information and the UE has mobility history information available in VarMobilityHistoryReport:\n3> include the mobilityHistoryAvail in the RRCResumeComplete message;\n2> if speedStateReselectionPars is configured in the SIB2:\n3> include the mobilityState in the RRCResumeComplete message and set it to the mobility state (as specified in TS 38.304 [20]) of the UE just prior to entering RRC_CONNECTED state;\n2> if the UE has at least one stored application layer measurement configuration with appLayerIdleInactiveConfig configured:\n3> include measConfigReportAppLayerAvailable in the RRCResumeComplete message;\n2> if the UE is configured to provide the measurement gap requirement information of NR target bands:\n3> include the NeedForGapsInfoNR and set the contents as follows:\n4> include intraFreq-needForGap and set the gap requirement information of intra-frequency measurement for each NR serving cell;\n4> if requestedTargetBandFilterNR is configured, for each supported NR band that is also included in requestedTargetBandFilterNR, include an entry in interFreq-needForGap and set the gap requirement information for that band; otherwise, include an entry in interFreq-needForGap and set the corresponding gap requirement information for each supported NR band;\n3> if the needForInterruptionConfigNR is enabled:\n4> include the needForInterruptionInfoNR and set the contents as follows:\n5> include intraFreq-needForInterruption with the same number of entries, and listed in the same order, as in intraFreq-needForGap;\n5> for each entry in intraFreq-needForInterruption:\n6> include interruptionIndication and set the interruption requirement information if the corresponding entry in intraFreq-needForGap is set to no-gap;\n5> include interFreq-needForInterruption with the same number of entries, and listed in the same order, as in interFreq-needForGap;\n5> for each entry in interFreq-needForInterruption:",
+        "locator": "TS 38.331 §5.3.13.4, lines 182–199 (Reception of the RRCResume by the UE)"
+      }
+    }
+  },
+  {
+    "candidate_id": "W4-42e613f393164f07",
+    "structure": "ApplicabilityReportConfig-r19",
+    "field_path": "applicabilityConfigToAddModList-r19",
+    "sources": {
+      "declaration": {
+        "text": "[TS 38.331 6.3.4, lines 666-666 — Other information elements]\napplicabilityConfigToAddModList-r19 SEQUENCE (SIZE (1..maxNrofServingCells)) OF ApplicabilityConfig-r19 OPTIONAL, -- Need N",
+        "locator": "parameter_review.csv / W4-42e613f393164f07 / declaration"
+      },
+      "purpose_evidence": {
+        "text": "Indicates the list of sets of prediction related parameters configured for UE applicability reporting in the serving cell.",
+        "locator": "parameter_review.csv / W4-42e613f393164f07 / purpose_evidence"
+      },
+      "field_specific_evidence": {
+        "text": "direct field description: ApplicabilityReportConfig-r19 / applicabilityConfigToAddModList-r19\n[TS 38.331 6.3.4, lines 764-765 — Other information elements]\napplicabilityConfigToAddModList\nIndicates the list of sets of prediction related parameters configured for UE applicability reporting in the serving cell.\n\nmember description: ApplicabilityConfig-r19 / applicabilityConfigCellId-r19\n[TS 38.331 6.3.4, lines 762-763 — Other information elements]\napplicabilityConfigCellId\nIndicates the serving cell that the applicabilitySetConfigCSI-ToAddModList and applicabilitySetConfigCSI-ToReleaseList refer to.\n\nmember description: ApplicabilityConfig-r19 / applicabilitySetConfigCSI-ToAddModList-r19\n[TS 38.331 6.3.4, lines 770-771 — Other information elements]\napplicabilitySetConfigCSI-ToAddModList\nIndicates for each serving cell the list of sets of prediction related parameters configured for UE applicability reporting. The Network always configures the fields resourcesForChannelMeasurement and resourcesForChannelPrediction.\n\nmember description: ApplicabilitySetConfigCSI-r19 / applicabilitySetConfigId-r19\n[TS 38.331 6.3.4, lines 768-769 — Other information elements]\napplicabilitySetConfigId\nIndicates the ID of a set of prediction related parameters.\n\nlinked description: ServCellIndex\n[TS 38.331 6.3.2, lines 15402-15403 — Radio resource control information elements]\nThe IE ServCellIndex concerns a short identity, used to uniquely identify a serving cell (i.e. the PCell, the PSCell or an SCell) across the cell groups. Value 0 applies for the PCell, while the SCellIndex that has previously been assigned applies for SCells.\nServCellIndex information element\n\nlinked description: CSI-ResourceConfigId\n[TS 38.331 6.3.2, lines 4189-4190 — Radio resource control information elements]\nThe IE CSI-ResourceConfigId is used to identify a CSI-ResourceConfig.\nCSI-ResourceConfigId information element",
+        "locator": "parameter_review.csv / W4-42e613f393164f07 / field_specific_evidence"
+      },
+      "TS 38.331 §5.3.5.3, lines 279–298": {
+        "text": "2> if the UE is configured in this RRCReconfiguration message to provide closest reference location information for assisted SMTC and measurement gap configuration in RRC_CONNECTED state, if location information is available:\n3> set assisted-SSB-MTC-MG-Report with an indication of the closest reference locations to the current UE’s position determined by closestLocsToReport;\n2> if, for at least one serving cell, the RRCReconfiguration message includes in csi-ReportConfigToAddModList at least one CSI-ReportConfig including csi-InferencePrediction, or, if disableApplicabilityCSI-ReportConfig in applicabilityReportConfig is not configured, including configurationForBM-PredictionAndDataCollection with reportQuantity-r19 set to p-CRI or p-SSB-Index or p-CRI-RSRP or p-SSB-Index-RSRP; or\n2> if the RRCReconfiguration message includes at least one entry in applicabilityConfigToAddModList within applicabilityReportConfig; or\n2> if, for at least one serving cell, the UE is configured with at least one reportConfigId associated to a CSI-ReportConfig including csi-InferencePrediction, or, if disableApplicabilityCSI-ReportConfig in applicabilityReportConfig is not configured, including configurationForBM-PredictionAndDataCollection with reportQuantity-r19 set to p-CRI or p-SSB-Index or p-CRI-RSRP or p-SSB-Index-RSRP, for which the applicability status has changed since the last transmission of a message containing applicabilityReportList (in RRCReconfigurationComplete or in UEAssistanceInformation or in RRCResumeComplete); or\n2> if the UE is configured with at least one ApplicabilitySetConfigCSI configuration for which the applicability status has changed since the last transmission of a message containing applicabilityReportList (either in RRCReconfigurationComplete or in UEAssistanceInformation):\n3> for each serving cell associated with any of the configurations above, include an entry in the applicabilityReportList and set the content as follows:\n4> set the applicabilityCellId to the serving cell index of the cell;\n4> for each configured reportConfigId associated to a CSI-ReportConfig including csi-InferencePrediction, or, if disableApplicabilityCSI-ReportConfig in applicabilityReportConfig is not configured, including configurationForBM-PredictionAndDataCollection with reportQuantity-r19 set to p-CRI or p-SSB-Index or p-CRI-RSRP or p-SSB-Index-RSRP, that is included in the RRCReconfiguration message or for which the applicability status has changed since the last transmission of a message containing applicabilityReportList (in RRCReconfigurationComplete or in UEAssistanceInformation or in RRCResumeComplete):\n5> include an entry in the applicabilityInfoReportList and set the content as follows:\n6> set the csi-ReportConfigId within applicabilityInfoReportId to the corresponding reportConfigId;\n6> set the applicabilityStatus to the applicability status of the configuration corresponding to the applicabilityInfoReportId;\n6> if the applicabilityStatus is set to inapplicable:\n7> if the UE prefers to release the concerned CSI-ReportConfig, include releaseConfigurationPreference;\n4> for each ApplicabilitySetConfigCSI configuration stored at the UE, associated with the concerned serving cell, that is included in the RRCReconfiguration message or for which the applicability status has changed since the last transmission of a message containing applicabilityReportList (either in RRCReconfigurationComplete or in UEAssistanceInformation):\n5> include an entry in the applicabilityInfoReportList and set the content as follows:\n6> set the applicabilitySetId within applicabilityInfoReportId to the corresponding applicabilitySetConfigId;\n6> set the applicabilityStatus to the applicability status of the configuration corresponding to the applicabilityInfoReportId;\n6> if the applicabilityStatus is set to inapplicable:\n7> if the UE prefers to release the concerned configuration, include releaseConfigurationPreference;",
+        "locator": "TS 38.331 §5.3.5.3, lines 279–298 (Reception of an RRCReconfiguration by the UE)"
+      }
+    }
+  },
+  {
+    "candidate_id": "W4-293b1d476ca5e1c7",
+    "structure": "SRS-CarrierSwitching",
+    "field_path": "monitoringCells",
+    "sources": {
+      "declaration": {
+        "text": "[TS 38.331 6.3.2, lines 16680-16680 — Radio resource control information elements]\nmonitoringCells SEQUENCE (SIZE (1..maxNrofServingCells)) OF ServCellIndex OPTIONAL, -- Need M",
+        "locator": "parameter_review.csv / W4-293b1d476ca5e1c7 / declaration"
+      },
+      "purpose_evidence": {
+        "text": "A set of serving cells for monitoring PDCCH conveying SRS DCI format with CRC scrambled by TPC-SRS-RNTI (see TS 38.212 [17], TS 38.213 [13], clause 7.3.1, 11.4).",
+        "locator": "parameter_review.csv / W4-293b1d476ca5e1c7 / purpose_evidence"
+      },
+      "field_specific_evidence": {
+        "text": "direct field description: SRS-CarrierSwitching / monitoringCells\n[TS 38.331 6.3.2, lines 16698-16699 — Radio resource control information elements]\nmonitoringCells\nA set of serving cells for monitoring PDCCH conveying SRS DCI format with CRC scrambled by TPC-SRS-RNTI (see TS 38.212 [17], TS 38.213 [13], clause 7.3.1, 11.4).\n\ndeclared type description: ServCellIndex\n[TS 38.331 6.3.2, lines 15402-15403 — Radio resource control information elements]\nThe IE ServCellIndex concerns a short identity, used to uniquely identify a serving cell (i.e. the PCell, the PSCell or an SCell) across the cell groups. Value 0 applies for the PCell, while the SCellIndex that has previously been assigned applies for SCells.\nServCellIndex information element",
+        "locator": "parameter_review.csv / W4-293b1d476ca5e1c7 / field_specific_evidence"
+      }
+    }
+  },
+  {
+    "candidate_id": "W4-afa8a65e372c6aa0",
+    "structure": "MUSIM-Cell-SCG-ToRelease-r18",
+    "field_path": "scg-ReleasePreference-r18",
+    "sources": {
+      "declaration": {
+        "text": "[TS 38.331 6.2.2, lines 3451-3451 — Message definitions]\nscg-ReleasePreference-r18 ENUMERATED {true} OPTIONAL",
+        "locator": "parameter_review.csv / W4-afa8a65e372c6aa0 / declaration"
+      },
+      "TS 38.331 §5.7.4.3, lines 188–197": {
+        "text": "2> if UE has a preference to leave RRC_CONNECTED state:\n3> set musim-PreferredRRC-State to the preferred RRC state.\n1> if transmission of the UEAssistanceInformation message is initiated to provide musim-CapRestriction according to 5.7.4.2 or 5.3.5.3:\n2> if UE has a preference for temporary capability restriction:\n3> if UE has a preference for serving cell(s), except PCell, and/or SCG to be released:\n4> include the musim-Cell-SCG-ToRelease;\n5> set musim-CellToRelease to include the serving cell(s) the UE prefers to be released;\n5> set scg-ReleasePreference to scgReleasePreferred if the UE prefers the SCG to be released;\n3> if UE has a preference to indicate the serving cells with restricted capabilities:\n4> include the musim-CellToAffectList the UE prefers to be configured;",
+        "locator": "TS 38.331 §5.7.4.3, lines 188–197 (Actions related to transmission of UEAssistanceInformation message)"
+      }
+    }
+  },
+  {
+    "candidate_id": "W4-944225e5b1f92024",
+    "structure": "NeedForGapsInfoNR-r16",
+    "field_path": "interFreq-needForGap-r16",
+    "sources": {
+      "declaration": {
+        "text": "[TS 38.331 6.3.2, lines 8896-8896 — Radio resource control information elements]\ninterFreq-needForGap-r16 NeedForGapsBandListNR-r16",
+        "locator": "parameter_review.csv / W4-944225e5b1f92024 / declaration"
+      },
+      "purpose_evidence": {
+        "text": "Indicates the measurement gap requirement information for NR inter-frequency measurement.",
+        "locator": "parameter_review.csv / W4-944225e5b1f92024 / purpose_evidence"
+      },
+      "field_specific_evidence": {
+        "text": "direct field description: NeedForGapsInfoNR-r16 / interFreq-needForGap-r16\n[TS 38.331 6.3.2, lines 8913-8914 — Radio resource control information elements]\ninterFreq-needForGap\nIndicates the measurement gap requirement information for NR inter-frequency measurement.\n\nlinked description: NeedForGapsNR-r16 / bandNR-r16\n[TS 38.331 6.3.2, lines 8921-8922 — Radio resource control information elements]\nbandNR\nIndicates the NR target band to be measured.\n\nlinked description: NeedForGapsNR-r16 / gapIndication-r16\n[TS 38.331 6.3.2, lines 8923-8924 — Radio resource control information elements]\ngapIndication\nIndicates whether measurement gap is required for the UE to perform SSB based measurements on the concerned NR target band while NR-DC or NE-DC is not configured. The UE determines this information based on the resultant configuration of the RRCReconfiguration or RRCResume message that triggers this response. Value gap indicates that a measurement gap is needed, value no-gap indicates a measurement gap is not needed.\n\nlinked description: FreqBandIndicatorNR\n[TS 38.331 6.3.2, lines 5596-5597 — Radio resource control information elements]\nThe IE FreqBandIndicatorNR is used to convey an NR frequency band number as defined in TS 38.101-1 [15], TS 38.101-2 [39] and TS 38.101-5 [75].\nFreqBandIndicatorNR information element",
+        "locator": "parameter_review.csv / W4-944225e5b1f92024 / field_specific_evidence"
+      },
+      "TS 38.331 §5.3.13.4, lines 189–200": {
+        "text": "2> if the UE is configured to provide the measurement gap requirement information of NR target bands:\n3> include the NeedForGapsInfoNR and set the contents as follows:\n4> include intraFreq-needForGap and set the gap requirement information of intra-frequency measurement for each NR serving cell;\n4> if requestedTargetBandFilterNR is configured, for each supported NR band that is also included in requestedTargetBandFilterNR, include an entry in interFreq-needForGap and set the gap requirement information for that band; otherwise, include an entry in interFreq-needForGap and set the corresponding gap requirement information for each supported NR band;\n3> if the needForInterruptionConfigNR is enabled:\n4> include the needForInterruptionInfoNR and set the contents as follows:\n5> include intraFreq-needForInterruption with the same number of entries, and listed in the same order, as in intraFreq-needForGap;\n5> for each entry in intraFreq-needForInterruption:\n6> include interruptionIndication and set the interruption requirement information if the corresponding entry in intraFreq-needForGap is set to no-gap;\n5> include interFreq-needForInterruption with the same number of entries, and listed in the same order, as in interFreq-needForGap;\n5> for each entry in interFreq-needForInterruption:\n6> include interruptionIndication and set the interruption requirement information if the corresponding entry in interFreq-needForGap is set to no-gap;",
+        "locator": "TS 38.331 §5.3.13.4, lines 189–200 (Reception of the RRCResume by the UE)"
+      }
+    }
+  }
+]
