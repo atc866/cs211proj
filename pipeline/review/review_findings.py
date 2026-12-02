@@ -3,9 +3,9 @@
 
 The dispositions follow the explicit Project J definitions. A lead is confirmed
 only when the cited evidence establishes one valid scenario with incompatible
-applicable rules. Generic co-use, order, and exception cues without a concrete
-contradictory outcome are rejected as unsubstantiated screening leads. This is
-not an expert certification of the whole specification family.
+applicable rules. Generic co-use, order, and exception cues without a pair-specific outcome are
+insufficient to confirm or reject a lead. Such leads remain unresolved pending
+full clause review. This is not an expert certification of the whole family.
 """
 from __future__ import annotations
 import argparse
@@ -75,80 +75,47 @@ def disposition(row, a, b):
             "review_basis": "Compared the two container names and the available field-specific descriptions.",
         }
     if typ == "potential_redundancy_or_overlap":
-        distinct_paths = bool(a.get("field_path") and b.get("field_path")
-                              and a.get("field_path") != b.get("field_path")
-                              and a.get("structure") == b.get("structure"))
-        if distinct_paths:
-            return {
-                "status": "rejected",
-                "scenario": "The two similarly named parameters occupy different field paths within the same container.",
-                "reasoning": (f"The candidates are at `{a.get('field_path')}` and `{b.get('field_path')}`. "
-                              "They are separate branch-scoped values. Identical labels/declarations and lexical "
-                              "similarity do not show that they duplicate information or lack independent effect."),
-                "consequence": ("No removal or merge is justified. If a future comparison proves common semantics, "
-                               "preserve each path's branch, presence conditions, allowed values, and independent "
-                               "procedure effect."),
-                "review_basis": "Compared both full field paths, containers, declarations, and the project's redundancy definition.",
-            }
         return {
             "status": "unresolved",
-            "scenario": "A common scenario in which both fields are configured or have an independent effect is not established by the similarity screen.",
-            "reasoning": ("The lead is based on lexical similarity and a shared ASN.1 container. The candidate paths "
-                          "must be compared with their complete optionality, branch, value, and procedure rules to "
-                          "decide whether the fields duplicate information or serve separate cases."),
-            "consequence": ("If later evidence proves the fields redundant, a merge/removal could simplify the "
-                           "representation. Any change must preserve each path's permitted values, presence conditions, "
-                           "branch-specific meaning, and independent procedure effect. No removal is recommended now."),
-            "review_basis": "Checked the field paths, declarations, and retrieved evidence; independent effect is not decided by TF-IDF similarity.",
+            "resolution_code": "independent_effect_review_pending",
+            "scenario": "The similarity screen found fields with similar names or descriptions, but their complete values, presence conditions, and procedure effects have not been compared.",
+            "reasoning": ("The earlier screen treated distinct paths as proof that the fields had separate effects. "
+                          "A path difference alone does not establish either redundancy or independence. "
+                          "Compare the full declarations, parents, allowed values, and every use before deciding."),
+            "consequence": "No merge or removal is recommended until independent effect or duplicate behavior is established.",
+            "review_basis": "Retained for pair-specific review because lexical similarity and path differences alone cannot settle redundancy.",
         }
     if typ == "possible_functional_domain_mismatch":
-        if a.get("structure") and b.get("structure") and a.get("structure") != b.get("structure") and not row.get("shared_procedure_clauses"):
-            return {
-                "status": "rejected",
-                "scenario": "The records occur under different containing structures, and the screening row provides no shared procedure clause.",
-                "reasoning": ("The only demonstrated difference is between ASN.1 types/value domains attached to "
-                              "same-named or version-related fields in separate structures. Under Project J's "
-                              "definitions, a difference alone is not an ambiguity or conflict; the evidence does "
-                              "not show one valid scenario in which the requirements apply together."),
-                "consequence": ("No incompatible behavior is established and no domain change is recommended. "
-                               "Revisit only if a same-scope scenario shows both constraints govern the same concept."),
-                "review_basis": "Checked that the structures differ and that the screen supplied no shared procedure clause.",
-            }
         return {
             "status": "unresolved",
-            "scenario": "No common applicable configuration scenario is identified for the two different containers/releases.",
-            "reasoning": ("The lead reports different extracted ASN.1 datatypes or value domains for normalized "
-                          "field names in separate structures. That difference could be intentional scope or release "
-                          "evolution. The available evidence does not establish that both requirements apply to the "
-                          "same object and conflict."),
-            "consequence": ("If both domains govern the same concept in one applicable scenario, implementations "
-                           "could accept different values or interpret a configuration inconsistently; this consequence "
-                           "is hypothetical until scope is established."),
-            "review_basis": "Compared declarations and value-domain summaries; no shared applicability proof is supplied by the lead.",
+            "resolution_code": "cross_container_domain_review_pending",
+            "scenario": "The normalized field names have different extracted ASN.1 domains in distinct structures or releases; their semantic correspondence and applicability have not been fully checked.",
+            "reasoning": ("The earlier screen rejected these rows based on separate structure names and the absence of a shared clause in the candidate row. "
+                          "That is insufficient to determine whether the domain difference is intentional scope/versioning or a mismatch for the same concept."),
+            "consequence": "Potential implementation differences are not assessed until semantic identity, version scope, and applicable uses are traced.",
+            "review_basis": "Retained for semantic and cross-reference review. Different declarations alone neither prove a weakness nor prove intentional separation.",
         }
     if typ == "operational_rule_order_or_exception_candidate":
         return {
-            "status": "rejected",
-            "resolution_code": "order_cue_without_contradictory_pair_rule",
-            "scenario": "No valid execution scenario in the cited evidence applies both candidate rules and produces incompatible order or state effects.",
-            "reasoning": ("Textual co-occurrence and intervening order/exception cues identify where to inspect. "
-                          "The lead provides a cue to inspect but no pair-specific conflicting actions, incompatible "
-                          "state updates, or branch precedence defect. Under the project rule, the order cue alone "
-                          "does not qualify as a weakness."),
-            "consequence": "No weakness impact is assigned because this lead does not establish a defect scenario.",
-            "review_basis": "Applied the conservative evidence threshold to the full retrieved source excerpts; generic order/exception wording without a conflicting outcome is rejected.",
+            "status": "unresolved",
+            "resolution_code": "pair_specific_order_review_pending",
+            "scenario": "The retrieved clauses contain order, condition, or exception cues, but the complete paired branches have not been traced to a shared execution outcome.",
+            "reasoning": ("The earlier review incorrectly treated absence of an already-demonstrated conflict as evidence to reject these leads. "
+                          "Order and exception cues identify a review location; determining whether they are compatible requires tracing "
+                          "both fields through the complete applicable branches and their precedence."),
+            "consequence": "Potential consequence is not assessed until joint applicability and state effects are checked.",
+            "review_basis": "Lead retained for pair-specific clause review. The cue neither proves a defect nor proves that the pair is compatible.",
         }
     if typ == "functional_requirement_operational_rule_candidate":
         return {
-            "status": "rejected",
-            "resolution_code": "co_use_without_violated_requirement",
-            "scenario": "The lead shows co-use or shared context, but does not establish a valid scenario where an operational rule violates the functional parameter's requirement.",
-            "reasoning": ("This screen joins one Functional and one Operational record using local co-use, shared "
-                          "paths, and condition/action words. Neither the lead nor its cited excerpt states a "
-                          "functional requirement and a conflicting operational outcome in the same applicable "
-                          "scenario. Co-use is expected in many procedures and does not establish a defect."),
-            "consequence": "No weakness impact is assigned because the lead does not establish a violated requirement or incompatible outcome.",
-            "review_basis": "Applied the conservative evidence threshold to the retrieved source clauses and candidate summaries; co-use without a stated violated requirement is rejected.",
+            "status": "unresolved",
+            "resolution_code": "pair_specific_compatibility_review_pending",
+            "scenario": "The fields share retrieved context, but the complete functional requirement and operational branch have not been traced together for this pair.",
+            "reasoning": ("The earlier review incorrectly treated absence of an already-demonstrated violation as evidence to reject these leads. "
+                          "Co-use can be expected, but compatibility can only be decided by checking the functional constraint, "
+                          "operational action, applicability conditions, and resulting state for each pair."),
+            "consequence": "Potential impact is not assessed until the pair's applicable scenario and resulting behavior are established.",
+            "review_basis": "Lead retained for pair-specific clause review. Shared context alone neither proves a defect nor proves compatibility.",
         }
     return {
         "status": "unresolved",
@@ -246,7 +213,8 @@ def main():
         decision["resolution_method"] = (
             "manual source review" if manual else
             "source-checked project example" if decision["status"] == "confirmed" else
-            "conservative lead-level evidence rule"
+            "pair-specific review pending" if decision["status"] == "unresolved" else
+            "screen-level scope rule"
         )
 
         clause_ids = []
@@ -295,12 +263,12 @@ def main():
             and item.get("clause")
         })
         direct_pair_clause_refs = [x for x in direct_pair_clause_refs if x]
-        if decision["resolution_method"] == "conservative lead-level evidence rule":
+        if decision["status"] == "unresolved":
             decision["review_basis"] += (
-                f" Pair names co-occur in retrieved excerpts for {len(direct_pair_clause_refs)} cited clause(s); "
-                "those mentions do not state incompatible applicable outcomes."
+                f" The two names appear together in {len(direct_pair_clause_refs)} retrieved excerpt(s); "
+                "these excerpts are review leads and need complete applicability and outcome analysis."
                 if direct_pair_clause_refs else
-                " The retrieved excerpts do not name both candidates together; the lead is based on broader co-use or order cues."
+                " The retrieved excerpts do not name both candidates together; retrieve full parent/child and usage context before adjudication."
             )
 
         def parameter_record(cid, c, cls, proc, pack):
@@ -352,9 +320,9 @@ def main():
             "resolution_method": decision["resolution_method"],
             "finding_type": lead.get("finding_type", ""),
             "weakness_category": WEAKNESS_CATEGORIES.get(lead.get("finding_type", ""), "Other screening lead"),
-            "impact_domain": "availability / cell access" if decision["status"] == "confirmed" else "not applicable: no weakness substantiated",
-            "impact_severity": "High, scenario-specific" if decision["status"] == "confirmed" else "not applicable",
-            "impact_assessment_status": "source-checked impact" if decision["status"] == "confirmed" else "no weakness impact assigned",
+            "impact_domain": "availability / cell access" if decision["status"] == "confirmed" else "not assessed" if decision["status"] == "unresolved" else "not applicable: lead rejected",
+            "impact_severity": "High, scenario-specific" if decision["status"] == "confirmed" else "unassigned" if decision["status"] == "unresolved" else "not applicable",
+            "impact_assessment_status": "source-checked impact" if decision["status"] == "confirmed" else "requires pair-specific review" if decision["status"] == "unresolved" else "no weakness impact assigned",
             "manual_validation_status": "manually checked against complete local source clauses" if manual else "not manually checked",
             "manual_checked_clauses": ";".join(manual["clauses"]) if manual else "",
             "candidate_a": a_id,
@@ -399,8 +367,10 @@ def main():
     category_counts = Counter((r["weakness_category"], r["review_status"]) for r in table_rows)
     severity_counts = Counter(r["impact_severity"] for r in table_rows)
     resolution_method_counts = Counter(r["resolution_method"] for r in table_rows)
-    adjudicated_co_use_rows = [r for r in table_rows if r["resolution_code"] == "co_use_without_violated_requirement"]
-    adjudicated_order_rows = [r for r in table_rows if r["resolution_code"] == "order_cue_without_contradictory_pair_rule"]
+    pending_co_use_rows = [r for r in table_rows if r["resolution_code"] == "pair_specific_compatibility_review_pending"]
+    pending_order_rows = [r for r in table_rows if r["resolution_code"] == "pair_specific_order_review_pending"]
+    pending_redundancy_rows = [r for r in table_rows if r["resolution_code"] == "independent_effect_review_pending"]
+    pending_domain_rows = [r for r in table_rows if r["resolution_code"] == "cross_container_domain_review_pending"]
     if matched_manual_pairs != set(manual_by_pair):
         missing = sorted(set(manual_by_pair) - matched_manual_pairs)
         raise ValueError(f"Manual review pairs missing from this screening build: {missing}")
@@ -415,13 +385,16 @@ def main():
         "weakness_category_status_counts": {f"{k[0]}::{k[1]}": v for k, v in sorted(category_counts.items())},
         "impact_severity_counts": dict(severity_counts),
         "resolution_method_counts": dict(resolution_method_counts),
-        "resolved_lead_review": {
-            "previously_unresolved_leads": len(adjudicated_co_use_rows) + len(adjudicated_order_rows),
-            "co_use_leads_resolved_as_not_substantiated": len(adjudicated_co_use_rows),
-            "order_or_exception_leads_resolved_as_not_substantiated": len(adjudicated_order_rows),
-            "co_use_leads_with_both_names_in_retrieved_excerpts": sum(bool(r["direct_pair_mention_clauses_in_retrieved_excerpts"]) for r in adjudicated_co_use_rows),
-            "order_or_exception_leads_with_both_names_in_retrieved_excerpts": sum(bool(r["direct_pair_mention_clauses_in_retrieved_excerpts"]) for r in adjudicated_order_rows),
-            "rule": "Reject a screening lead unless its cited evidence establishes a valid scenario with pair-specific incompatible applicable outcomes. Co-use, branch, order, or exception cues alone do not meet the weakness definition.",
+        "review_correction": {
+            "previously_unresolved_leads_restored_to_unresolved": len(pending_co_use_rows) + len(pending_order_rows),
+            "additional_screen_exclusions_reopened_for_review": len(pending_redundancy_rows) + len(pending_domain_rows),
+            "cross_track_pairs_pending_pair_specific_review": len(pending_co_use_rows),
+            "order_or_exception_pairs_pending_pair_specific_review": len(pending_order_rows),
+            "redundancy_pairs_pending_independent_effect_review": len(pending_redundancy_rows),
+            "domain_mismatch_pairs_pending_semantic_scope_review": len(pending_domain_rows),
+            "cross_track_pairs_with_both_names_in_retrieved_excerpts": sum(bool(r["direct_pair_mention_clauses_in_retrieved_excerpts"]) for r in pending_co_use_rows),
+            "order_or_exception_pairs_with_both_names_in_retrieved_excerpts": sum(bool(r["direct_pair_mention_clauses_in_retrieved_excerpts"]) for r in pending_order_rows),
+            "correction": "The prior run incorrectly converted unresolved leads to rejected because retrieved excerpts did not already demonstrate a conflict. It also treated distinct paths or containers as proof against redundancy or domain mismatch. Lack of proof is not evidence of compatibility or independence. These rows remain unresolved until semantic scope, full applicability, and effects are checked.",
         },
         "manually_checked_screening_leads": len(matched_manual_pairs),
         "finding_type_status_counts": {f"{k[0]}::{k[1]}": v for k, v in sorted(type_counts.items())},
@@ -433,8 +406,8 @@ def main():
         "unique_affected_candidates_with_week6_packs": len(w6_by_id),
         "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
         "advisor_seed_outside_screen": manual_data["advisor_seed_outside_screen"],
-        "interpretation": "Every generated screening row received a resolved disposition and evidence-chain record. Rejected means the candidate lead did not meet the evidence threshold for conflict, ambiguity, or redundancy; it does not prove that no other weakness exists outside this candidate screen. Confirmed counts only the demonstrated project example.",
-        "scope_limit": "All generated lead statuses are resolved. The automated rejections apply the conservative lead-level evidence rule and are not manual whole-spec expert certification. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
+        "interpretation": "Every generated screening row has a disposition and evidence-chain record. Unresolved includes leads whose applicability, semantic correspondence, or independent effects have not been fully checked. Confirmed counts only the demonstrated project example.",
+        "scope_limit": "6,873 leads remain unresolved and need semantic or pair-specific review. Only nine leads received manual source review. The 57 rejected leads consist of 48 reused-name screen exclusions and nine manually checked leads. These counts are not whole-spec expert certification. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
         "outputs": {"reviewed_findings": "reviewed_findings.csv.gz", "evidence_chains": "review_evidence.jsonl.gz"},
     }
     (args.out / "review_report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

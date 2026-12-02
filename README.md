@@ -17,7 +17,7 @@ The run command handles the pipeline stages in order, refreshes the searchable e
 
 ## Current finding count
 
-There are 6,968 parameter records and 6,931 screening leads. The reviewed leads are **1 confirmed, 6,930 rejected as not substantiated by the cited evidence, and 0 unresolved**. Leads are items to investigate; they are not all weaknesses. The one confirmed result is a high, scenario-specific cell-access issue. Rejected means the cited evidence did not meet the confirmation threshold, not that the full specification was certified defect-free. No security or handshake failure is confirmed.
+There are 6,968 parameter records and 6,931 screening leads. Current dispositions are **1 confirmed, 57 rejected, and 6,873 unresolved**. The previous review treated missing evidence of conflict as proof of compatibility and treated distinct paths or containers as proof against redundancy or domain mismatch. Those 6,873 leads remain open pending semantic and pair-specific clause review. Only the confirmed example has a high, scenario-specific cell-access impact. No security or handshake failure is confirmed.
 
 ## How the project is organized
 

@@ -3,11 +3,12 @@
   "screening_candidates_reviewed": 6931,
   "review_status_counts": {
     "confirmed": 1,
-    "rejected": 6930
+    "rejected": 57,
+    "unresolved": 6873
   },
   "confirmed_weakness_count": 1,
-  "potential_weakness_leads_unresolved": 0,
-  "screening_leads_rejected": 6930,
+  "potential_weakness_leads_unresolved": 6873,
+  "screening_leads_rejected": 57,
   "weakness_categories": [
     "Ambiguity from reused name",
     "Conflict",
@@ -19,41 +20,50 @@
   "weakness_category_status_counts": {
     "Ambiguity from reused name::rejected": 48,
     "Conflict::confirmed": 1,
-    "Functional domain mismatch::rejected": 2781,
-    "Functional-operational compatibility::rejected": 3792,
-    "Operational order or exception::rejected": 109,
-    "Redundancy or overlap::rejected": 200
+    "Functional domain mismatch::unresolved": 2781,
+    "Functional-operational compatibility::rejected": 3,
+    "Functional-operational compatibility::unresolved": 3789,
+    "Operational order or exception::rejected": 6,
+    "Operational order or exception::unresolved": 103,
+    "Redundancy or overlap::unresolved": 200
   },
   "impact_severity_counts": {
     "High, scenario-specific": 1,
-    "not applicable": 6930
+    "not applicable": 57,
+    "unassigned": 6873
   },
   "resolution_method_counts": {
     "source-checked project example": 1,
-    "conservative lead-level evidence rule": 6921,
-    "manual source review": 9
+    "manual source review": 9,
+    "screen-level scope rule": 48,
+    "pair-specific review pending": 6873
   },
-  "resolved_lead_review": {
-    "previously_unresolved_leads": 3892,
-    "co_use_leads_resolved_as_not_substantiated": 3789,
-    "order_or_exception_leads_resolved_as_not_substantiated": 103,
-    "co_use_leads_with_both_names_in_retrieved_excerpts": 378,
-    "order_or_exception_leads_with_both_names_in_retrieved_excerpts": 9,
-    "rule": "Reject a screening lead unless its cited evidence establishes a valid scenario with pair-specific incompatible applicable outcomes. Co-use, branch, order, or exception cues alone do not meet the weakness definition."
+  "review_correction": {
+    "previously_unresolved_leads_restored_to_unresolved": 3892,
+    "additional_screen_exclusions_reopened_for_review": 2981,
+    "cross_track_pairs_pending_pair_specific_review": 3789,
+    "order_or_exception_pairs_pending_pair_specific_review": 103,
+    "redundancy_pairs_pending_independent_effect_review": 200,
+    "domain_mismatch_pairs_pending_semantic_scope_review": 2781,
+    "cross_track_pairs_with_both_names_in_retrieved_excerpts": 378,
+    "order_or_exception_pairs_with_both_names_in_retrieved_excerpts": 9,
+    "correction": "The prior run incorrectly converted unresolved leads to rejected because retrieved excerpts did not already demonstrate a conflict. It also treated distinct paths or containers as proof against redundancy or domain mismatch. Lack of proof is not evidence of compatibility or independence. These rows remain unresolved until semantic scope, full applicability, and effects are checked."
   },
   "manually_checked_screening_leads": 9,
   "finding_type_status_counts": {
-    "functional_requirement_operational_rule_candidate::rejected": 3792,
+    "functional_requirement_operational_rule_candidate::rejected": 3,
+    "functional_requirement_operational_rule_candidate::unresolved": 3789,
     "known_example_conflict_retrieved::confirmed": 1,
-    "operational_rule_order_or_exception_candidate::rejected": 109,
+    "operational_rule_order_or_exception_candidate::rejected": 6,
+    "operational_rule_order_or_exception_candidate::unresolved": 103,
     "possible_ambiguity_from_reused_name::rejected": 48,
-    "possible_functional_domain_mismatch::rejected": 2781,
-    "potential_redundancy_or_overlap::rejected": 200
+    "possible_functional_domain_mismatch::unresolved": 2781,
+    "potential_redundancy_or_overlap::unresolved": 200
   },
   "confirmed_findings": 1,
   "confirmed_finding_basis": "The single confirmed finding is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2.",
-  "unresolved_findings": 0,
-  "rejected_screening_leads": 6930,
+  "unresolved_findings": 6873,
+  "rejected_screening_leads": 57,
   "evidence_records": 6931,
   "unique_affected_candidates_with_week6_packs": 2311,
   "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
@@ -88,8 +98,8 @@
     ],
     "reason_not_counted": "The current automated screen emitted no lead containing includeBeamMeasurements. The scenario was supplied as an advisor review hypothesis and is tracked separately until its fields, bitmap semantics, applicability, and alternative measurement/report paths are checked."
   },
-  "interpretation": "Every generated screening row received a resolved disposition and evidence-chain record. Rejected means the candidate lead did not meet the evidence threshold for conflict, ambiguity, or redundancy; it does not prove that no other weakness exists outside this candidate screen. Confirmed counts only the demonstrated project example.",
-  "scope_limit": "All generated lead statuses are resolved. The automated rejections apply the conservative lead-level evidence rule and are not manual whole-spec expert certification. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
+  "interpretation": "Every generated screening row has a disposition and evidence-chain record. Unresolved includes leads whose applicability, semantic correspondence, or independent effects have not been fully checked. Confirmed counts only the demonstrated project example.",
+  "scope_limit": "6,873 leads remain unresolved and need semantic or pair-specific review. Only nine leads received manual source review. The 57 rejected leads consist of 48 reused-name screen exclusions and nine manually checked leads. These counts are not whole-spec expert certification. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
   "outputs": {
     "reviewed_findings": "reviewed_findings.csv.gz",
     "evidence_chains": "review_evidence.jsonl.gz"
