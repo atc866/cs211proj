@@ -31,6 +31,8 @@ Nine generated leads were manually checked against the full relevant local TS 38
 
 ## Files
 
+- [`results/evidence_review.html`](../results/evidence_review.html): searchable field-by-field reader with current procedure context for all 6,968 records.
+
 - `results/findings.csv.gz`: complete reviewed lead list, including category, decision, impact, severity, and manual-check status.
 - `results/summary.json`: latest totals by status and category.
 - `pipeline/review/manual_review_overrides.json`: the nine checked cases and the separate advisor scenario.

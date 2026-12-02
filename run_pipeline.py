@@ -44,6 +44,7 @@ def main() -> None:
     run("Classify and compare parameters", "pipeline/analyze/build_pipeline.py", "--top-k", "8")
     run("Check generated coverage", "pipeline/analyze/audit_outputs.py")
     run("Review potential weaknesses", "pipeline/review/review_findings.py")
+    run("Refresh searchable evidence review", "pipeline/review/build_evidence_review.py")
 
     if args.browse:
         run("Build linked evidence browser data", "pipeline/retrieve/local_context/evidence.py", "build")

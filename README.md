@@ -11,9 +11,9 @@ Project J looks for possible weaknesses in 3GPP TS 38.331. It finds parameter re
    python3 run_pipeline.py
    ```
 
-3. Open [results/](results/) to see the generated summary and complete findings list.
+3. Open the [searchable evidence review](results/evidence_review.html) to browse field-by-field context, or open [results/](results/README.md) for the summary and complete findings list.
 
-The run command handles the pipeline stages in order and puts shareable outputs in `results/`. Add `--browse` to also build the optional offline field evidence browser. Add `--skip-source-refresh` only when you want to reuse the parsed source snapshot already on disk.
+The run command handles the pipeline stages in order, refreshes the searchable evidence review with current procedure context, and puts shareable outputs in `results/`. Add `--browse` to also build the optional offline field evidence browser. Add `--skip-source-refresh` only when you want to reuse the parsed source snapshot already on disk.
 
 ## Current finding count
 
@@ -26,7 +26,7 @@ There are 6,968 parameter records and 6,931 screening leads. The reviewed leads 
 - `pipeline/retrieve/` gathers clause, procedure, and cross-reference context.
 - `pipeline/analyze/` classifies parameters and finds possible interactions.
 - `pipeline/review/` records the evidence-based decision for each lead.
-- `results/` holds the latest generated results.
+- `results/` holds the searchable evidence review and latest generated results.
 - `docs/` explains the method, findings, and limits.
 - `data/source/` holds the supplied specification and inventory inputs.
 - `deliverables/` holds the [project presentation](deliverables/projectj.pptx).
