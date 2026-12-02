@@ -1,3 +1,3 @@
-# Archived project material
+# Archive
 
-This folder holds superseded group handoff/status documents, the earlier Week 4 work packages, and the original slide deck. The active build path and current results are documented in the repository root README and `guidance/`. Generated Week 4 prototype pages and prompt batches were removed because they can be regenerated from the tracked source inputs and are not part of the current pipeline.
+This folder contains superseded project notes, earlier component instructions, group work packages, diagrams, and the original presentation. These are reference material; the supported workflow and current interpretation live in the root README and `docs/`.

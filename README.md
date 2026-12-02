@@ -1,37 +1,35 @@
-# Project J: specification weakness analysis
+# Project J
 
-This repository builds a traceable screen for possible weaknesses in 3GPP TS 38.331. It organizes field records, retrieves nearby clause and procedure context, compares related parameters, and records review decisions. A screening lead is not automatically a defect: a weakness must have an applicable scenario and evidence of a real ambiguity, conflict, or redundancy.
+Project J looks for possible weaknesses in 3GPP TS 38.331. It finds parameter relationships, gathers the relevant specification clauses, and checks whether any relationship points to a real conflict, ambiguity, or redundancy.
 
-## Current results
+## Start here
 
-The inventory contains **6,968 parameter records** (899 original indexed records plus 6,069 added records). The latest screen produced **6,931 leads**. After review, **1 is confirmed, 3,892 are unresolved, and 3,038 are rejected**. These are lead dispositions, not counts of verified weaknesses. The current high-impact result is scenario-specific cell-access barring; no security or handshake failure is confirmed. See [the weakness analysis](guidance/WEAKNESS_ANALYSIS.md) and [Week 8 review notes](guidance/WEEK8_REVIEW.md).
+1. Read [the current results](docs/RESULTS.md).
+2. To rebuild the analysis, use Python 3.9 or newer and run this from the project folder:
 
-## Run the current pipeline
+   ```sh
+   python3 run_pipeline.py
+   ```
 
-Use Python 3.11 or newer from the repository root. Rebuild the source snapshot, clause index, and evidence in order:
+3. Open [results/](results/) to see the generated summary and complete findings list.
 
-```sh
-python3 parser_test/rebuild_38331_snapshot.py
-python3 week5_tool/lookup.py build
-python3 week6_tool/build_evidence_packs.py
-python3 week7_tool/build_pipeline.py --top-k 8
-python3 week7_tool/audit_outputs.py
-python3 week8_tool/review_findings.py
-```
+The run command handles the pipeline stages in order and puts shareable outputs in `results/`. Add `--browse` to also build the optional offline field evidence browser. Add `--skip-source-refresh` only when you want to reuse the parsed source snapshot already on disk.
 
-The commands rebuild the searchable clause database and current review outputs. The Week 7 builder assigns Functional or Operational labels, retrieves sparse top-K evidence, follows parent-child paths, assembles procedure context, creates comparison groups, and emits potential interaction leads. Week 8 applies review rules and manual dispositions while retaining evidence chains. No network or model API call is needed.
+## Current finding count
 
-Open `week8_tool/output/reviewed_findings.csv` to review the full lead list. Each row separates category, disposition, impact domain, severity, and manual-check status. The matching detailed record is in `week8_tool/output/review_evidence.jsonl.gz`.
+There are 6,968 parameter records and 6,931 screening leads. The reviewed leads are **1 confirmed, 3,892 unresolved, and 3,038 rejected**. Leads are items to investigate; they are not all weaknesses. The one confirmed result is a high, scenario-specific cell-access issue. No security or handshake failure is confirmed.
 
-## Project map
+## How the project is organized
 
-- `week4_tool/`: original candidate extraction and the combined-inventory build step.
-- `week5_tool/`: clause index creation and lookup.
-- `week6_tool/`: evidence packs and internal-reference resolution.
-- `week7_tool/`: classification, sparse retrieval, comparisons, and lead generation.
-- `week8_tool/`: review rules, manual overrides, impact classification, and evidence chains.
-- `tree_tool/`: linked field and procedure evidence browser.
-- `guidance/`: current pipeline, review, and weakness-analysis instructions.
-- `archive/`: superseded group guides and status documents retained for reference.
+- `run_pipeline.py` is the normal way to run the project.
+- `pipeline/prepare/` creates the candidate inventory and searchable source index.
+- `pipeline/retrieve/` gathers clause, procedure, and cross-reference context.
+- `pipeline/analyze/` classifies parameters and finds possible interactions.
+- `pipeline/review/` records the evidence-based decision for each lead.
+- `results/` holds the latest generated results.
+- `docs/` explains the method, findings, and limits.
+- `data/source/` holds the supplied specification and inventory inputs.
+- `deliverables/` holds the [project presentation](deliverables/projectj.pptx).
+- `archive/` holds superseded notes and material kept for reference.
 
-The input snapshot is TS 38.331 v19.3.0. Some cross-specification source texts are not included, so external references and full end-to-end impacts remain to be checked before claiming broader effects. Future extensions such as deeper semantic retrieval remain out of scope for this pass.
+Most people only need this page, [the results](docs/RESULTS.md), and the `run_pipeline.py` command. The pipeline folders contain implementation details.

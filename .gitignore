@@ -12,7 +12,7 @@ venv/
 .env.*
 !.env.example
 
-# Editor, operating system, and temporary files
+# Editor and temporary files
 .vscode/
 .idea/
 .DS_Store
@@ -21,34 +21,37 @@ Thumbs.db
 *.tmp
 *.swp
 *.log
-
-# Temporary Python and test output
 .coverage
 htmlcov/
 *.egg-info/
 
-# Large deterministic Week 6 output (rebuild from tracked Week 4/5 inputs)
-week6_tool/output/evidence_packs.jsonl
-# Rebuildable Week 7 output. Track the compact final classification and summary;
-# keep large retrieval/graph artifacts local and reproducible.
-week7_tool/output/
-!week7_tool/output/
-week7_tool/output/*
-!week7_tool/output/build_report.json
-!week7_tool/output/candidate_classifications.csv
-!week7_tool/output/functional_candidates.csv
-!week7_tool/output/operational_candidates.csv
-!week7_tool/output/procedure_descriptions.csv.gz
-!week7_tool/output/candidate_review_checklist.csv
-!week7_tool/output/quality_audit.json
-# Week 8 reviewed findings are shared in compressed, traceable form.
-week8_tool/output/
-!week8_tool/output/
-week8_tool/output/*
-!week8_tool/output/reviewed_findings.csv.gz
-!week8_tool/output/review_evidence.jsonl.gz
-!week8_tool/output/review_report.json
+# Rebuildable retrieval and analysis artifacts
+pipeline/retrieve/evidence/output/evidence_packs.jsonl
+pipeline/retrieve/local_context/output/
+pipeline/analyze/output/
+!pipeline/analyze/output/
+pipeline/analyze/output/*
+!pipeline/analyze/output/build_report.json
+!pipeline/analyze/output/candidate_classifications.csv
+!pipeline/analyze/output/functional_candidates.csv
+!pipeline/analyze/output/operational_candidates.csv
+!pipeline/analyze/output/procedure_descriptions.csv.gz
+!pipeline/analyze/output/candidate_review_checklist.csv
+!pipeline/analyze/output/quality_audit.json
+
+# Compact shareable review outputs are tracked; intermediate graph export is local.
+pipeline/review/output/
+!pipeline/review/output/
+pipeline/review/output/*
+!pipeline/review/output/reviewed_findings.csv.gz
+!pipeline/review/output/review_evidence.jsonl.gz
+!pipeline/review/output/review_report.json
+pipeline/retrieve/browser/tree.html
+pipeline/retrieve/browser/tree.json
+pipeline/retrieve/browser/output/
+results/run.log
+
 build/
 dist/
-/tree_tool/output/field_evidence.jsonl
-/week6_tool_local/output/
+
+results/run.log
