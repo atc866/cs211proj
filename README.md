@@ -39,3 +39,5 @@ Most people only need this page, [the results](docs/RESULTS.md), and the `run_pi
 The [agent review archive](results/agent_review/README.md) preserves the separate 2,617-field batch classification, calibration artifacts, source evidence, and audit flags. Read its [process README](results/agent_review/classification/README.md) for the method and scope. These results are not yet consumed by `run_pipeline.py`.
 
 The archive also includes [agent weakness-analysis results](results/agent_review/weakness_analysis/README.md) from the pilot and rounds 2–4, with separate Codex/Gemini run counts and supporting evidence. The impact analyses are separate, row-based consequences and do not change the current generated-lead or source-audit totals.
+
+The [100-claim evidence audit](results/agent_review/manual_batch_100/README.md) checks saved candidate citations and manually resolves a 24-record sample. It is a separate review batch, not 100 confirmed weaknesses; its counts are not added to the main baseline.
