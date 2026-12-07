@@ -1,0 +1,8 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-17e653f51f0a5238,OtherConfig,delayBudgetReportingConfig.setup.delayBudgetReportingProhibitTimer,5.3.15,RRC connection reject,5.3.15.2,Reception of the RRCReject by the UE,needs_context,container,setup
+W4-6f18e10bfa58e112,RRCResumeRequest-IEs,resumeCause,5.3.15,RRC connection reject,5.3.15.2,Reception of the RRCReject by the UE,needs_context,container,RRCResumeRequest
+W4-80b9057a2712e26b,RRCResumeRequest-IEs,resumeIdentity,5.3.15,RRC connection reject,5.3.15.2,Reception of the RRCReject by the UE,needs_context,container,RRCResumeRequest
+W4-112d132f00a5e0f8,RRCResumeRequest-IEs,resumeMAC-I,5.3.15,RRC connection reject,5.3.15.2,Reception of the RRCReject by the UE,needs_context,container,RRCResumeRequest
+W4-e58d48743ca0aeed,RRCResumeRequest1-IEs,resumeCause,5.3.15,RRC connection reject,5.3.15.2,Reception of the RRCReject by the UE,needs_context,container,RRCResumeRequest1
+W4-04e5966ae0e27791,RRCResumeRequest1-IEs,resumeIdentity,5.3.15,RRC connection reject,5.3.15.2,Reception of the RRCReject by the UE,needs_context,container,RRCResumeRequest1
+W4-800aece9f2b16b7d,RRCResumeRequest1-IEs,resumeMAC-I,5.3.15,RRC connection reject,5.3.15.2,Reception of the RRCReject by the UE,needs_context,container,RRCResumeRequest1

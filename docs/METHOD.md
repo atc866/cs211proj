@@ -2,13 +2,14 @@
 
 The pipeline turns the specification and parameter inventory into a shortlist of possible issues. The automated steps organize and retrieve evidence; a lead is only a weakness when its actual conditions and effects are supported by the source.
 
-## Main analysis and Week 9 procedure review
+## Main analysis and supplemental reviews
 
 1. **Prepare:** read the parameter inventory and build a searchable index of the local TS 38.331 clauses.
 2. **Retrieve:** gather each parameter's definition, likely usage clauses, parent/child path, procedure branches, and explicit cross-references. Retrieval is sparse and capped at the top eight clauses per record for the main comparisons.
 3. **Analyze:** assign one project label, Functional or Operational, to each record. Compare related records within and across those labels. Shared words or containers produce review leads, not proof that two rules apply at the same time.
 4. **Review:** attach source references and a reason to every lead. Confirm only when the source supports a valid scenario with incompatible outcomes, a materially ambiguous instruction, or duplicate behavior with no independent effect. The automated review closes screen-only leads as rejected when their cited evidence shows only co-use, similarity, name reuse, or cross-container domain differences without a demonstrated defect. Rejection means the lead did not meet the confirmation threshold; it is not whole-spec certification.
-5. **Procedure pilot:** carry forward the Week 9 measurement-reporting and beam-failure candidate sets, compare two reviewer result files, merge duplicate claims, and check the strongest claims against complete local TS 38.331 clauses. Keep claims unresolved when their validity depends on external procedures that have not been checked. The pilot is a targeted sample, separate from the 6,931-row generated screen.
+5. **Week 9 procedure pilot:** carry forward the measurement-reporting and beam-failure candidate sets, compare reviewer result files, merge duplicates within the pilot, and check selected claims against complete local TS 38.331 clauses. Keep unresolved claims where external rules or scope checks are missing. This is a separate sample, not part of the generated-screen totals.
+6. **Agent impact summaries:** reports in `results/agent_review/impact_analysis/` classify possible consequences for supported reviewer rows. They do not revalidate the weakness claims, and their source-row severity counts include overlaps. Do not use them as unique weakness counts until claims are reconciled across providers and rounds.
 
 ## What counts as a weakness
 

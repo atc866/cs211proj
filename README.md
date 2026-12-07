@@ -17,7 +17,7 @@ The run command handles the pipeline stages in order, refreshes the searchable e
 
 ## Current finding count
 
-There are 6,968 parameter records and 6,931 generated leads. The generated screen now has **2 confirmed, 6,929 rejected, and 0 unresolved** leads. A separate source audit and the Week 9 procedure pilot add eight further confirmed cases, for **10 confirmed cases across 9 issue patterns**. The RedCap and eRedCap cell-barring findings are related manifestations of one pattern. The procedure pilot still has nine unresolved issue groups, including beam-failure cases that depend on external specifications. No security compromise or handshake failure is confirmed.
+There are 6,968 parameter records and 6,931 screening leads. The latest main baseline has **1 confirmed, 57 rejected, and 6,873 unresolved** leads. A separate source audit adds two findings, for **3 source-audited cases**. The Week 9 pilot and agent rounds are maintained separately until their overlapping claims are reconciled. No key leak or security exploit is confirmed.
 
 ## How the project is organized
 
@@ -26,10 +26,16 @@ There are 6,968 parameter records and 6,931 generated leads. The generated scree
 - `pipeline/retrieve/` gathers clause, procedure, and cross-reference context.
 - `pipeline/analyze/` classifies parameters and finds possible interactions.
 - `pipeline/review/` records the evidence-based decision for each lead.
-- `results/` holds the searchable evidence review, generated lead table, and the Week 9 procedure-pilot findings.
+- `results/` holds the searchable evidence review, latest main results, and separately scoped Week 9 and agent-review outputs.
 - `docs/` explains the method, findings, and limits.
 - `data/source/` holds the supplied specification and inventory inputs.
 - `deliverables/` holds the [project presentation](deliverables/projectj.pptx).
 - `archive/` holds superseded notes and material kept for reference.
 
 Most people only need this page, [the results](docs/RESULTS.md), and the `run_pipeline.py` command. The pipeline folders contain implementation details.
+
+## Agent-reviewed classifications
+
+The [agent review archive](results/agent_review/README.md) preserves the separate 2,617-field batch classification, calibration artifacts, source evidence, and audit flags. Read its [process README](results/agent_review/classification/README.md) for the method and scope. These results are not yet consumed by `run_pipeline.py`.
+
+The archive also includes [agent weakness-analysis results](results/agent_review/weakness_analysis/README.md) from the pilot and rounds 2–4, with separate Codex/Gemini run counts and supporting evidence. The impact analyses are separate, row-based consequences and do not change the current generated-lead or source-audit totals.

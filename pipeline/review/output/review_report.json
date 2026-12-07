@@ -2,18 +2,16 @@
   "report_version": 1,
   "screening_candidates_reviewed": 6931,
   "review_status_counts": {
-    "confirmed": 2,
-    "rejected": 6929
+    "confirmed": 1,
+    "rejected": 57,
+    "unresolved": 6873
   },
-  "confirmed_weakness_count": 2,
+  "confirmed_weakness_count": 1,
   "supplemental_source_audit_confirmed_count": 2,
-  "week9_procedure_pilot_confirmed_unique": 7,
-  "week9_procedure_pilot_additional_confirmed_outside_generated_screen": 6,
-  "week9_procedure_pilot_unresolved_unique": 3,
-  "confirmed_cases_across_screen_and_supplemental_audit": 10,
+  "confirmed_cases_across_screen_and_supplemental_audit": 3,
   "supplemental_source_audit_file": "source_audit_findings.json",
-  "potential_weakness_leads_unresolved": 0,
-  "screening_leads_rejected": 6929,
+  "potential_weakness_leads_unresolved": 6873,
+  "screening_leads_rejected": 57,
   "weakness_categories": [
     "Ambiguity from reused name",
     "Conflict",
@@ -25,48 +23,50 @@
   "weakness_category_status_counts": {
     "Ambiguity from reused name::rejected": 48,
     "Conflict::confirmed": 1,
-    "Functional domain mismatch::rejected": 2781,
-    "Functional-operational compatibility::confirmed": 1,
-    "Functional-operational compatibility::rejected": 3791,
-    "Operational order or exception::rejected": 109,
-    "Redundancy or overlap::rejected": 200
+    "Functional domain mismatch::unresolved": 2781,
+    "Functional-operational compatibility::rejected": 3,
+    "Functional-operational compatibility::unresolved": 3789,
+    "Operational order or exception::rejected": 6,
+    "Operational order or exception::unresolved": 103,
+    "Redundancy or overlap::unresolved": 200
   },
   "impact_severity_counts": {
-    "Moderate, scenario-specific": 1,
     "High, scenario-specific": 1,
-    "not applicable": 6929
+    "not applicable": 57,
+    "unassigned": 6873
   },
   "resolution_method_counts": {
-    "manual source review": 10,
     "source-checked project example": 1,
-    "automated source-scope adjudication": 6872,
-    "screen-level scope rule": 48
+    "manual source review": 9,
+    "screen-level scope rule": 48,
+    "pair-specific review pending": 6873
   },
   "review_correction": {
-    "previously_unresolved_leads_restored_to_unresolved": 0,
-    "additional_screen_exclusions_reopened_for_review": 0,
-    "cross_track_pairs_pending_pair_specific_review": 0,
-    "order_or_exception_pairs_pending_pair_specific_review": 0,
-    "redundancy_pairs_pending_independent_effect_review": 0,
-    "domain_mismatch_pairs_pending_semantic_scope_review": 0,
-    "cross_track_pairs_with_both_names_in_retrieved_excerpts": 0,
-    "order_or_exception_pairs_with_both_names_in_retrieved_excerpts": 0,
+    "previously_unresolved_leads_restored_to_unresolved": 3892,
+    "additional_screen_exclusions_reopened_for_review": 2981,
+    "cross_track_pairs_pending_pair_specific_review": 3789,
+    "order_or_exception_pairs_pending_pair_specific_review": 103,
+    "redundancy_pairs_pending_independent_effect_review": 200,
+    "domain_mismatch_pairs_pending_semantic_scope_review": 2781,
+    "cross_track_pairs_with_both_names_in_retrieved_excerpts": 378,
+    "order_or_exception_pairs_with_both_names_in_retrieved_excerpts": 9,
     "correction": "The prior run incorrectly converted unresolved leads to rejected because retrieved excerpts did not already demonstrate a conflict. It also treated distinct paths or containers as proof against redundancy or domain mismatch. Lack of proof is not evidence of compatibility or independence. These rows remain unresolved until semantic scope, full applicability, and effects are checked."
   },
-  "manually_checked_screening_leads": 10,
+  "manually_checked_screening_leads": 9,
   "finding_type_status_counts": {
-    "functional_requirement_operational_rule_candidate::confirmed": 1,
-    "functional_requirement_operational_rule_candidate::rejected": 3791,
+    "functional_requirement_operational_rule_candidate::rejected": 3,
+    "functional_requirement_operational_rule_candidate::unresolved": 3789,
     "known_example_conflict_retrieved::confirmed": 1,
-    "operational_rule_order_or_exception_candidate::rejected": 109,
+    "operational_rule_order_or_exception_candidate::rejected": 6,
+    "operational_rule_order_or_exception_candidate::unresolved": 103,
     "possible_ambiguity_from_reused_name::rejected": 48,
-    "possible_functional_domain_mismatch::rejected": 2781,
-    "potential_redundancy_or_overlap::rejected": 200
+    "possible_functional_domain_mismatch::unresolved": 2781,
+    "potential_redundancy_or_overlap::unresolved": 200
   },
-  "confirmed_findings": 2,
-  "confirmed_finding_basis": "Generated-screen confirmations include the eRedCap cell-barring example and the useT312/numberOfTriggeringCells procedure conflict. Two additional source-audit findings and six additional procedure-pilot issue groups are outside the generated-screen denominator. See source_audit_findings.json and week9_pilot_findings.csv.",
-  "unresolved_findings": 0,
-  "rejected_screening_leads": 6929,
+  "confirmed_findings": 1,
+  "confirmed_finding_basis": "The single confirmed generated lead is the project-deck eRedCap example, checked against local TS 38.331 v19.3.0 clauses 6.2.2 and 5.2.2.4.2. Two additional confirmed cases from a separate source audit are listed in source_audit_findings.json.",
+  "unresolved_findings": 6873,
+  "rejected_screening_leads": 57,
   "evidence_records": 6931,
   "unique_affected_candidates_with_week6_packs": 2311,
   "source_snapshot": "TS 38.331 v19.3.0; other specifications are not fully loaded.",
@@ -101,12 +101,10 @@
     ],
     "reason_not_counted": "The current automated screen emitted no lead containing includeBeamMeasurements. The scenario was supplied as an advisor review hypothesis and is tracked separately until its fields, bitmap semantics, applicability, and alternative measurement/report paths are checked."
   },
-  "interpretation": "Every generated screening row has a closed disposition. A rejected row means its screening evidence does not meet the project's confirmation threshold; it does not mean the entire specification or external cross-references were exhaustively certified. The project reports two confirmed generated leads, two earlier source-audit findings, and six additional source-checked Week 9 pilot issue groups. Reviewer duplicates are deduplicated by canonical issue group.",
-  "scope_limit": "The automated source-scope review resolves generated leads but is not whole-spec expert certification. The Week 9 procedure pilot adds six source-supported issue groups and leaves three unique pilot groups unresolved, including the QCL-SSB preamble-mapping case and claims needing additional scope or value-range review. The 2,617-field classification run has 36 open audit flags and does not cover the full inventory. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
+  "interpretation": "Every generated screening row has a disposition and evidence-chain record. Unresolved includes leads whose applicability, semantic correspondence, or independent effects have not been fully checked. Confirmed counts only the demonstrated project example.",
+  "scope_limit": "6,873 leads remain unresolved and need semantic or pair-specific review. Only nine leads received manual source review. The 57 rejected leads consist of 48 reused-name screen exclusions and nine manually checked leads. These counts are not whole-spec expert certification. The advisor beam scenario remains a separate unvalidated seed outside the generated lead count.",
   "outputs": {
     "reviewed_findings": "reviewed_findings.csv.gz",
-    "evidence_chains": "review_evidence.jsonl.gz",
-    "week9_pilot_findings": "week9_pilot_findings.csv",
-    "week9_pilot_report": "week9_pilot_report.json"
+    "evidence_chains": "review_evidence.jsonl.gz"
   }
 }

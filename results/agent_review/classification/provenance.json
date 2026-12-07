@@ -1,0 +1,2229 @@
+{
+  "source_snapshot": "TS 38.331 v19.3.0",
+  "base_main_commit": "f5e24eb87d0a2388c6ef243a6f8d3ae6282575b3",
+  "local_source_commit": "c7040d40df2527ad9d05a64b3ab0e4da05ba5eb6",
+  "original_parameter_review": {
+    "path": "Downloads/checkout/week8_tool/output/parameter_review.csv",
+    "sha256": "ff0a4260f033e4437b5be839faa225b720f4553b48bee3f8239f4c299ee69ca6",
+    "rows": 2617,
+    "storage_note": "Not duplicated: ordered batch inputs contain the same 2617 IDs and source columns."
+  },
+  "source_reconciliation": "All 632 non-DS_Store files from the local Week 9 output also exist byte-identically in Documents. Documents is the canonical copy.",
+  "selection_limit": "The retained parameter_review.csv has 2617 rows. The exact selection settings that produced it from the 6968-field inventory were not retained with this run.",
+  "files": [
+    {
+      "path": "classification/inputs/batch_001.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_001.csv",
+      "source_bytes": 724361,
+      "source_sha256": "2e5e5f0adbcce4c15f8d63a4d6316fcdf43951a43e50313627b0a765a69708d0",
+      "stored_bytes": 80260,
+      "stored_sha256": "eac6f938a770bfef8b3ec6e0f42667a1452d68f6bee7e6af8b712ab9b9eaf6fe",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_001_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_001_results.csv",
+      "source_bytes": 6377,
+      "source_sha256": "cf96314718e9ebbbc80bcb8dae2f8a35bb2dfa29566e61e4ca30a0cf84c6bfb0",
+      "stored_bytes": 6377,
+      "stored_sha256": "cf96314718e9ebbbc80bcb8dae2f8a35bb2dfa29566e61e4ca30a0cf84c6bfb0",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_002.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_002.csv",
+      "source_bytes": 856501,
+      "source_sha256": "7edd73153af8b4d484905f89bc5b84d60f5941e6ba1515501c64efd060828a54",
+      "stored_bytes": 71566,
+      "stored_sha256": "68ac6cd8d816ac7a2d7bdb7aad73acfc00c9204f65478abddf7c44db9f65618d",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_002_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_002_results.csv",
+      "source_bytes": 6089,
+      "source_sha256": "3fa9336b81f30336493b29d9b9f493eadbeb65d5aed291fcb86c5c8bd9d9eb77",
+      "stored_bytes": 6089,
+      "stored_sha256": "3fa9336b81f30336493b29d9b9f493eadbeb65d5aed291fcb86c5c8bd9d9eb77",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_003.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_003.csv",
+      "source_bytes": 692664,
+      "source_sha256": "420371e597d86210f6d133ea6f07f3472a1c2494aebbe1eeee795367a133f53a",
+      "stored_bytes": 65909,
+      "stored_sha256": "7d61d1af0e37500647fd73c50fa11118907f18f542395678beaddb8206d38690",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_003_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_003_results.csv",
+      "source_bytes": 6833,
+      "source_sha256": "257374b970c74075c5e2ed41549f0e032c416f1c63d01a773ee5df7553c58afb",
+      "stored_bytes": 6833,
+      "stored_sha256": "257374b970c74075c5e2ed41549f0e032c416f1c63d01a773ee5df7553c58afb",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_004.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_004.csv",
+      "source_bytes": 3577892,
+      "source_sha256": "d20c8f3ae0a396175db9056bed2083f253dd65af82e65f57dd2cf475876bebc3",
+      "stored_bytes": 206991,
+      "stored_sha256": "507da2ce34b37eddd301969dc2b73722a5d426cfd2e87219843a832368611b5d",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_004_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_004_results.csv",
+      "source_bytes": 6689,
+      "source_sha256": "8e10f1ec93d69bf5ce8d6126f035476a7bdaa9122784f8b8e225d7764f244409",
+      "stored_bytes": 6689,
+      "stored_sha256": "8e10f1ec93d69bf5ce8d6126f035476a7bdaa9122784f8b8e225d7764f244409",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_005.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_005.csv",
+      "source_bytes": 2860730,
+      "source_sha256": "13c65d835de9398add9adef3c325f7306d45a6814f9b560728c24ddf9c857dfa",
+      "stored_bytes": 162808,
+      "stored_sha256": "e2d7bee79599b786223633ee4fec637a9dfb7f14e5e30126962e0f643b04d270",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_005_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_005_results.csv",
+      "source_bytes": 6333,
+      "source_sha256": "a36d3f48b0bb0440b5c92ac027593a6609ef574bc7db0b0765d231622ceaa935",
+      "stored_bytes": 6333,
+      "stored_sha256": "a36d3f48b0bb0440b5c92ac027593a6609ef574bc7db0b0765d231622ceaa935",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_006.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_006.csv",
+      "source_bytes": 2246939,
+      "source_sha256": "497cf74c99595c575ee0f57c103f19e1d16bf3b94c970bac5d4cac94ae891a63",
+      "stored_bytes": 199682,
+      "stored_sha256": "f0dbe3f94b56255b6e61bfd4834fadb7f1f51a4f7cac92264bb1b5cd61487174",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_006_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_006_results.csv",
+      "source_bytes": 5443,
+      "source_sha256": "81f2ce1783d478ad99b49c941302db1d2be0283f7a56ea5dce9e94c7483fc432",
+      "stored_bytes": 5443,
+      "stored_sha256": "81f2ce1783d478ad99b49c941302db1d2be0283f7a56ea5dce9e94c7483fc432",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_007.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_007.csv",
+      "source_bytes": 2336682,
+      "source_sha256": "58957a1ec9b8d4603e66e9b2e24e301770c313ac9d47c3f889092aa79ed8b154",
+      "stored_bytes": 204199,
+      "stored_sha256": "fd7ca72a4804b3bf2adf0f00e20d19a5bfc600326d7cc5ac4485a766048c5121",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_007_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_007_results.csv",
+      "source_bytes": 7126,
+      "source_sha256": "18fd8b0dfeedf5b9f37a53dc9a09656e2b05d2dde463d68f18d8e4a400484c21",
+      "stored_bytes": 7126,
+      "stored_sha256": "18fd8b0dfeedf5b9f37a53dc9a09656e2b05d2dde463d68f18d8e4a400484c21",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_008.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_008.csv",
+      "source_bytes": 2596678,
+      "source_sha256": "b05f68913d4ddac5fc5fcc690078963893d6c53a788d14deee65c788fca382d8",
+      "stored_bytes": 216294,
+      "stored_sha256": "86b004fc32eb864371a89e39710c3dc3d0dffb83760a2b8439b9e1e9334f76e5",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_008_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_008_results.csv",
+      "source_bytes": 6818,
+      "source_sha256": "789fe80af3953070b07976e7ffc9ff949108c2e4f4d2bcd0dfe75db66ee47883",
+      "stored_bytes": 6818,
+      "stored_sha256": "789fe80af3953070b07976e7ffc9ff949108c2e4f4d2bcd0dfe75db66ee47883",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_009.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_009.csv",
+      "source_bytes": 1690820,
+      "source_sha256": "d5810823ab0d8a79dc93fc730deeadee21c04bbfc692b3e7028c7b8156b67d39",
+      "stored_bytes": 136822,
+      "stored_sha256": "fb22e17219ee644d6dd5a0ed90e6c2ffab0af225adce9433ca2baa110c869480",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_009_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_009_results.csv",
+      "source_bytes": 6160,
+      "source_sha256": "9eb02a08caaa0e2c75ceed1bfd3b27c73f995da27628ea74cc898505504e2031",
+      "stored_bytes": 6160,
+      "stored_sha256": "9eb02a08caaa0e2c75ceed1bfd3b27c73f995da27628ea74cc898505504e2031",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_010.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_010.csv",
+      "source_bytes": 440166,
+      "source_sha256": "2c10950651bf9967736a9bd42a4657f253332f7d4fed1f032c587fce66ccec2e",
+      "stored_bytes": 26074,
+      "stored_sha256": "52817c88b64c1d49128c8c4fccacb02aef2403fd12085e8dbfed4abfbbfa30f0",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_010_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_010_results.csv",
+      "source_bytes": 5791,
+      "source_sha256": "a9e7ce5c31d66a2ad101a9c45a07a5d353f0eb5be65a7f07e4d9a1dfb2a408ba",
+      "stored_bytes": 5791,
+      "stored_sha256": "a9e7ce5c31d66a2ad101a9c45a07a5d353f0eb5be65a7f07e4d9a1dfb2a408ba",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_011.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_011.csv",
+      "source_bytes": 633774,
+      "source_sha256": "2ee43c1ad37aa735e36e771f81c11e65a0e79101ded6059df84d0b3a9483ea59",
+      "stored_bytes": 65809,
+      "stored_sha256": "ace29b0b168143ae8839c3f8d15ab0c4864ed1af8c957c9ca276c1173942b526",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_011_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_011_results.csv",
+      "source_bytes": 6327,
+      "source_sha256": "e04b3e76f4a57a178578145e016b420b54205fc3bb339c5eed26b470712e83fe",
+      "stored_bytes": 6327,
+      "stored_sha256": "e04b3e76f4a57a178578145e016b420b54205fc3bb339c5eed26b470712e83fe",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_012.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_012.csv",
+      "source_bytes": 798949,
+      "source_sha256": "79869d71538eb1117867703764ac71adc678d308939d21954f213b531d2bba42",
+      "stored_bytes": 79929,
+      "stored_sha256": "2e35b5745275e1a3419f048bdd516e7748f8505be0c4b1509118a32b473138d1",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_012_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_012_results.csv",
+      "source_bytes": 6148,
+      "source_sha256": "e51791a1e36bfeda79549de413221a84aef6f3c2f4a9c71531f936d43eb716ed",
+      "stored_bytes": 6148,
+      "stored_sha256": "e51791a1e36bfeda79549de413221a84aef6f3c2f4a9c71531f936d43eb716ed",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_013.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_013.csv",
+      "source_bytes": 2343787,
+      "source_sha256": "0a30c9ccb93208b4da8cda9ff5ba0196f9c102790279e97f7693f62425f50047",
+      "stored_bytes": 201658,
+      "stored_sha256": "9b11eaa29938faeb8306dafb066f9e04636c8125fdcbb9d35d7db4e495589493",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_013_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_013_results.csv",
+      "source_bytes": 5701,
+      "source_sha256": "5d073d44ca095ab3e2d1d3bc438b2cbc1263947b345fd2e3976315c32d85251b",
+      "stored_bytes": 5701,
+      "stored_sha256": "5d073d44ca095ab3e2d1d3bc438b2cbc1263947b345fd2e3976315c32d85251b",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_014.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_014.csv",
+      "source_bytes": 2780610,
+      "source_sha256": "81c44efd4287decaf91aee3b0a33084b8cbecfb69a81712fe4c261efcf4bfd52",
+      "stored_bytes": 202139,
+      "stored_sha256": "df855dcfdc5291ab4eb35ee36e82b4f2c71e66abac57f991c7206b5224e3f5b0",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_014_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_014_results.csv",
+      "source_bytes": 6309,
+      "source_sha256": "c92e44230761274851b59e2398581805b4c2f1d70baaf994a6c292c66fd292ff",
+      "stored_bytes": 6309,
+      "stored_sha256": "c92e44230761274851b59e2398581805b4c2f1d70baaf994a6c292c66fd292ff",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_015.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_015.csv",
+      "source_bytes": 2445523,
+      "source_sha256": "35dfe31d818f149480259181c6675d3c490fc0aab961fbc0c8ca3cea4553f8ea",
+      "stored_bytes": 260570,
+      "stored_sha256": "239695acec4942e0027ac4a7825428233cdf3f1b9ef59231a223720e0c958dc5",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_015_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_015_results.csv",
+      "source_bytes": 8129,
+      "source_sha256": "929d3a8e2380ce42bc52789497b88a55253c6551ce13ee70db6477b1d2c4aff6",
+      "stored_bytes": 8129,
+      "stored_sha256": "929d3a8e2380ce42bc52789497b88a55253c6551ce13ee70db6477b1d2c4aff6",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_016.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_016.csv",
+      "source_bytes": 1778255,
+      "source_sha256": "25b702db6660c56140c0425d1d4f21aeaf070f64c05dbc2707a718a010466b93",
+      "stored_bytes": 157143,
+      "stored_sha256": "a08b44b566badf821738ebab43f04c581f5cdc4f29ba38fd93d64c68ba2c016e",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_016_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_016_results.csv",
+      "source_bytes": 8962,
+      "source_sha256": "d616c51aa21ec4aa62a45e82ab89ae2fb4beaffeb6a88966610cbe2042aa776e",
+      "stored_bytes": 8962,
+      "stored_sha256": "d616c51aa21ec4aa62a45e82ab89ae2fb4beaffeb6a88966610cbe2042aa776e",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_017.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_017.csv",
+      "source_bytes": 453957,
+      "source_sha256": "ffa62eff561845efd2eb689eb036a6fe7d91be26d717148042fec40798adcf1f",
+      "stored_bytes": 20853,
+      "stored_sha256": "36d1e1d695e85fb73975a7140bc2a6457eeb9e147bfe3b94f3eeda005107ee17",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_017_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_017_results.csv",
+      "source_bytes": 6163,
+      "source_sha256": "9f70add0802bf3fc72097c1eec49af08d88d1c5a177240e78c44071225cf6239",
+      "stored_bytes": 6163,
+      "stored_sha256": "9f70add0802bf3fc72097c1eec49af08d88d1c5a177240e78c44071225cf6239",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_018.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_018.csv",
+      "source_bytes": 1600417,
+      "source_sha256": "3295e017f19e93ff858506da2d63a75d61680f9f39a52bd8eae20469137e4f6b",
+      "stored_bytes": 92714,
+      "stored_sha256": "7799906798e84b1669b0c19d70a5d028c3b6cdddefd5e4fae4732baee0008d0a",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_018_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_018_results.csv",
+      "source_bytes": 6026,
+      "source_sha256": "422cf90525c860c4f908c307ada6ed3a26fd7e314bbc58a1c9abee7185a7032d",
+      "stored_bytes": 6026,
+      "stored_sha256": "422cf90525c860c4f908c307ada6ed3a26fd7e314bbc58a1c9abee7185a7032d",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_019.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_019.csv",
+      "source_bytes": 3119725,
+      "source_sha256": "7afbe5d7e743d40d08a37e1371f22201138537fad115ce17f1f4bfa06a7ad334",
+      "stored_bytes": 196159,
+      "stored_sha256": "0a135d3d86c12817c07389c6317f5bff95dc26cf086d942c2ee675b92342c29e",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_019_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_019_results.csv",
+      "source_bytes": 7090,
+      "source_sha256": "e7b257285e028d51e35e4ae7340dd6562f7bc5ec25d76853daf3e46524346950",
+      "stored_bytes": 7090,
+      "stored_sha256": "e7b257285e028d51e35e4ae7340dd6562f7bc5ec25d76853daf3e46524346950",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_020.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_020.csv",
+      "source_bytes": 1792472,
+      "source_sha256": "e255bace2cfac16c31cf3c54294df88420c0b5449c95396da1a3d2498ea6293d",
+      "stored_bytes": 146285,
+      "stored_sha256": "8dba3acd24c9ca894db79768e5a414562f0eaf0d0dda44f98095ce6ab2fb50ed",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_020_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_020_results.csv",
+      "source_bytes": 6362,
+      "source_sha256": "2207272959ec9d91818aaa87db15bf8c09db07386d43eae1b3dcbe4e86607798",
+      "stored_bytes": 6362,
+      "stored_sha256": "2207272959ec9d91818aaa87db15bf8c09db07386d43eae1b3dcbe4e86607798",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_021.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_021.csv",
+      "source_bytes": 1796050,
+      "source_sha256": "817a4e4ebefa4c017b2970b923e5f002d71f8752e50305877d14e7df1e84c43c",
+      "stored_bytes": 154285,
+      "stored_sha256": "f1617a78059bd9ef8357b5a92f014cefc9629e8feaa0a25ef1eb7b08ec4e8dd8",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_021_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_021_results.csv",
+      "source_bytes": 6172,
+      "source_sha256": "f43352e1403f45a8ed5c60eedc5f83f90834abd854e8be813b37b557a7e3353e",
+      "stored_bytes": 6172,
+      "stored_sha256": "f43352e1403f45a8ed5c60eedc5f83f90834abd854e8be813b37b557a7e3353e",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_022.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_022.csv",
+      "source_bytes": 1182237,
+      "source_sha256": "64b468aa75be04894564e32fa86062c488c0b507055eb5be60bcdbc5097f7df6",
+      "stored_bytes": 101626,
+      "stored_sha256": "486f8d0661b85a41ae24ab8ccc36303870d3bb7e4af25ec112c0d4fa3d4188fc",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_022_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_022_results.csv",
+      "source_bytes": 6235,
+      "source_sha256": "807c507a8afd28534365af84847b3af9fc10ea0ed6d2781208c2c9c221afe0b0",
+      "stored_bytes": 6235,
+      "stored_sha256": "807c507a8afd28534365af84847b3af9fc10ea0ed6d2781208c2c9c221afe0b0",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_023.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_023.csv",
+      "source_bytes": 1505253,
+      "source_sha256": "ba2b499c251d76e63e08babb454e6bc6f9f89c16b94921c8473c5794cbd9199f",
+      "stored_bytes": 143416,
+      "stored_sha256": "b2e5107c46e61c29c2c9040937ba00fd75be710f728cdcbda13fcd346c429fce",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_023_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_023_results.csv",
+      "source_bytes": 6846,
+      "source_sha256": "2f69ff89da4b16675ab0ab8e4dc6348fda63d9e25b1f744a46d6bb5ca9553f37",
+      "stored_bytes": 6846,
+      "stored_sha256": "2f69ff89da4b16675ab0ab8e4dc6348fda63d9e25b1f744a46d6bb5ca9553f37",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_024.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_024.csv",
+      "source_bytes": 1777932,
+      "source_sha256": "f4226f025c21501d7a1801bcd552e877a361f2b6d5ade3adf13487bd377cf61c",
+      "stored_bytes": 167845,
+      "stored_sha256": "29d55f9135ced09da8fccd82b4777c0b028be8da1b1c74b724534b2bc6f053c1",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_024_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_024_results.csv",
+      "source_bytes": 7610,
+      "source_sha256": "bdcdd6e9e8ae16a6e1d46c6d9945aaa81a07466ce496aec0ebc4523e4234146f",
+      "stored_bytes": 7610,
+      "stored_sha256": "bdcdd6e9e8ae16a6e1d46c6d9945aaa81a07466ce496aec0ebc4523e4234146f",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_025.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_025.csv",
+      "source_bytes": 3060837,
+      "source_sha256": "6af0f1728bbd09fd0f68ee689f1b44f98c4b4553110e8bd649b131c69955b9fb",
+      "stored_bytes": 308856,
+      "stored_sha256": "435e6e182a65de2f2036c5bbce304c99bef7d65ac435726ed661e0e30a30283f",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_025_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_025_results.csv",
+      "source_bytes": 6387,
+      "source_sha256": "369a34a31ab1bb2ba94e3b59727fe2fc23f1266fb478719a00fe47f9e08b68a9",
+      "stored_bytes": 6387,
+      "stored_sha256": "369a34a31ab1bb2ba94e3b59727fe2fc23f1266fb478719a00fe47f9e08b68a9",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_026.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_026.csv",
+      "source_bytes": 3058135,
+      "source_sha256": "5ab0f2b7603f4c541bfadfbe4390819c79c6ccaf2fc8f2a155fe0d7e592a0d2d",
+      "stored_bytes": 303795,
+      "stored_sha256": "e9c91271ea3651ce645b62e1bf6dc1d7448048e9abf3e145ae7ce03105aa9543",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_026_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_026_results.csv",
+      "source_bytes": 5803,
+      "source_sha256": "7188910f053f956cbb919bd1024518f3e7caf5717b57b216acf8ffe9dc98f434",
+      "stored_bytes": 5803,
+      "stored_sha256": "7188910f053f956cbb919bd1024518f3e7caf5717b57b216acf8ffe9dc98f434",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_027.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_027.csv",
+      "source_bytes": 2802018,
+      "source_sha256": "12464ed4868efe1f9d01a3d0328dd5ddf5f5a3724bc6d79e5d013546b3239e66",
+      "stored_bytes": 279812,
+      "stored_sha256": "3fd62177c8c1c0a22a7af515b4548c4ef5a882f4c59c436f5a9ec28cd35003c6",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_027_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_027_results.csv",
+      "source_bytes": 5760,
+      "source_sha256": "58cf46da14d46546e2f03cfe79976c81e6b69fde1518626a6efb188474dbfa07",
+      "stored_bytes": 5760,
+      "stored_sha256": "58cf46da14d46546e2f03cfe79976c81e6b69fde1518626a6efb188474dbfa07",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_028.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_028.csv",
+      "source_bytes": 2474382,
+      "source_sha256": "3d4ad99f63e6d2de3ce74e17830cd132b996bc6d090d77360ffc852f6927dcf7",
+      "stored_bytes": 246192,
+      "stored_sha256": "0522f1457a2334fe524857bad32f3cf81ad0111992b61c330868ddbadc1157c7",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_028_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_028_results.csv",
+      "source_bytes": 6795,
+      "source_sha256": "4d1533b443bf9cc68fbb6cbbbed01a1aac6fcb5353d1b598421b34af8e9169b5",
+      "stored_bytes": 6795,
+      "stored_sha256": "4d1533b443bf9cc68fbb6cbbbed01a1aac6fcb5353d1b598421b34af8e9169b5",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_029.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_029.csv",
+      "source_bytes": 1306866,
+      "source_sha256": "5b0495749156dd4aecdd8194e0dd44e1ba2a123354fde33fa011193dcda12356",
+      "stored_bytes": 115574,
+      "stored_sha256": "1ae50171ac55ac2aebdb71874d064506b3abe08741472159c1361674ebc19e5e",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_029_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_029_results.csv",
+      "source_bytes": 5654,
+      "source_sha256": "02742a55bbe7ed82ab33a9f234fff6865b5b54d3a15317219d92e3bbcb1d9aa7",
+      "stored_bytes": 5654,
+      "stored_sha256": "02742a55bbe7ed82ab33a9f234fff6865b5b54d3a15317219d92e3bbcb1d9aa7",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_030.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_030.csv",
+      "source_bytes": 3696845,
+      "source_sha256": "bb91caddfc660c4ddf19a81ededcf73251097c12c9b35d37175265c593759a2f",
+      "stored_bytes": 210159,
+      "stored_sha256": "5da654c12e7611c5be35b01d45d37ed5a2313be0fe801b8e0f3a861b14992d63",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_030_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_030_results.csv",
+      "source_bytes": 5858,
+      "source_sha256": "c8d377681858760cbda202054246a368a73f99ba3212d9b2cf885a9d8d7dea14",
+      "stored_bytes": 5858,
+      "stored_sha256": "c8d377681858760cbda202054246a368a73f99ba3212d9b2cf885a9d8d7dea14",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_031.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_031.csv",
+      "source_bytes": 2107845,
+      "source_sha256": "5195612d578010cebc05321390a8d4129f75454bdbb01cfcc789c7787c48434e",
+      "stored_bytes": 160706,
+      "stored_sha256": "62e0254fbeeb29ea9162bd705af80f6eb6c2c323c9adf8367add165c1c3be874",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_031_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_031_results.csv",
+      "source_bytes": 5588,
+      "source_sha256": "9776c59e337f0a09fa7b846d6e3a9a924a42d3af40c55fd3edf94b124a322c83",
+      "stored_bytes": 5588,
+      "stored_sha256": "9776c59e337f0a09fa7b846d6e3a9a924a42d3af40c55fd3edf94b124a322c83",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_032.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_032.csv",
+      "source_bytes": 1854546,
+      "source_sha256": "48be501a1ec6c78dc7150328b6083009d366f34156262ce9a808786bbf53fbd3",
+      "stored_bytes": 143453,
+      "stored_sha256": "7a36107b8e8cbf0b86d145bd364090920d4b238d44ef875d802e43dff8419b5e",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_032_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_032_results.csv",
+      "source_bytes": 5176,
+      "source_sha256": "ab57dae0603371b5c4e8f458fbb869348337f38d99d3215cbc31b06c49f38028",
+      "stored_bytes": 5176,
+      "stored_sha256": "ab57dae0603371b5c4e8f458fbb869348337f38d99d3215cbc31b06c49f38028",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_033.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_033.csv",
+      "source_bytes": 3024315,
+      "source_sha256": "c8fc1d0e11e5d71539806bd07ae256c644ce3cb23cac02bc5e05c891d25ef34e",
+      "stored_bytes": 271893,
+      "stored_sha256": "89c9ba98ec349e74a1df6e6d84ea37c71a2e1fbcc7b67b356d1cafe704f73823",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_033_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_033_results.csv",
+      "source_bytes": 5292,
+      "source_sha256": "a8d3096e6d7dc94b28c13ccf4369989a042201b9dae9b55514f216eeba2f4867",
+      "stored_bytes": 5292,
+      "stored_sha256": "a8d3096e6d7dc94b28c13ccf4369989a042201b9dae9b55514f216eeba2f4867",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_034.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_034.csv",
+      "source_bytes": 3121969,
+      "source_sha256": "3387d7b3b2bbd3d17367eefbe631aad876194e42a45bcb436ff73766b02f46e4",
+      "stored_bytes": 245415,
+      "stored_sha256": "061b785be8b738fdcce19cacef4dd5f4ec0c0d04b473fbd014f03f6ec2f43e94",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_034_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_034_results.csv",
+      "source_bytes": 7083,
+      "source_sha256": "b8079b173b326d39c448057440f6e9be24abe4726c940eb0b489056314ca50eb",
+      "stored_bytes": 7083,
+      "stored_sha256": "b8079b173b326d39c448057440f6e9be24abe4726c940eb0b489056314ca50eb",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_035.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_035.csv",
+      "source_bytes": 1236433,
+      "source_sha256": "b42d708af6a86ce5c0243be1330dc79a2f668f19ec9c7f3d04bcf7b40668bad8",
+      "stored_bytes": 89485,
+      "stored_sha256": "e0fbe4866ec648d1f8f2f2f502bc811d7206c71e78ed77f2b1f838df163c4cfa",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_035_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_035_results.csv",
+      "source_bytes": 7172,
+      "source_sha256": "6a81f55d19c94e5d7fae9201140d56c4be61ca2cf3a3219c212abe66147f5848",
+      "stored_bytes": 7172,
+      "stored_sha256": "6a81f55d19c94e5d7fae9201140d56c4be61ca2cf3a3219c212abe66147f5848",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_036.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_036.csv",
+      "source_bytes": 1285768,
+      "source_sha256": "e4a966332bd33a03ca18abaa6cc00e919e8f7a5ca2f98790796239afe12dd2ec",
+      "stored_bytes": 110854,
+      "stored_sha256": "fcb9e3fb5b1311624d71631bf35e0f84044f6440b6d3108bc188062ceb2a4028",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_036_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_036_results.csv",
+      "source_bytes": 5638,
+      "source_sha256": "ac43f1ce7b58e4ad5b18987776d0099b7a12f01f9256c4ba33ebc0bf819f4bd4",
+      "stored_bytes": 5638,
+      "stored_sha256": "ac43f1ce7b58e4ad5b18987776d0099b7a12f01f9256c4ba33ebc0bf819f4bd4",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_037.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_037.csv",
+      "source_bytes": 1219244,
+      "source_sha256": "ae2ce592a9a44edc304853526615fd23747fff20dd65d9ebe3cc5670072997d5",
+      "stored_bytes": 110629,
+      "stored_sha256": "865e8f857ea163a338fd116b39acdd90d1049f4635009dab2f308dbdaa15f1e2",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_037_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_037_results.csv",
+      "source_bytes": 5314,
+      "source_sha256": "d9dbbc95541ea5224a2f442e3af3bc4f69e08878f702f4299854a9cb2ada2b00",
+      "stored_bytes": 5314,
+      "stored_sha256": "d9dbbc95541ea5224a2f442e3af3bc4f69e08878f702f4299854a9cb2ada2b00",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_038.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_038.csv",
+      "source_bytes": 1797621,
+      "source_sha256": "fa8cddd676ada749cc3b4420dce3c38d100b28646ffaa581846362e06926d36c",
+      "stored_bytes": 214829,
+      "stored_sha256": "fec89f94ff06e11f65ad0ced1be515349f3a1ea6058d9ad6f520de92d27cbe28",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_038_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_038_results.csv",
+      "source_bytes": 7424,
+      "source_sha256": "4d85715914a6b02bf502773da37f8683b90e17e8fb32979c33fc0e9cc550cc4d",
+      "stored_bytes": 7424,
+      "stored_sha256": "4d85715914a6b02bf502773da37f8683b90e17e8fb32979c33fc0e9cc550cc4d",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_039.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_039.csv",
+      "source_bytes": 1075611,
+      "source_sha256": "29812a97f1c78e30244b12e4bd3dd0a56bb288ed21f234d6703cad5513a66d11",
+      "stored_bytes": 95248,
+      "stored_sha256": "9113a92140e8f09962829b197ed615c7bd54f6dfe917e9318a57bfb03074e152",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_039_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_039_results.csv",
+      "source_bytes": 7124,
+      "source_sha256": "53244aff2286f00d64ecd5b0a5ef17ba221a2f5694624b2119ce1be5ac8f1b39",
+      "stored_bytes": 7124,
+      "stored_sha256": "53244aff2286f00d64ecd5b0a5ef17ba221a2f5694624b2119ce1be5ac8f1b39",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_040.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_040.csv",
+      "source_bytes": 1341780,
+      "source_sha256": "84b0a9bc7f0ab958e8334177da88691635722449f096ec20c0356853b8706514",
+      "stored_bytes": 113714,
+      "stored_sha256": "e955cff025d276cd5db55acd8c2edf4ec79626231f452d3d9a7209c7dd639ca7",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_040_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_040_results.csv",
+      "source_bytes": 5927,
+      "source_sha256": "473a74b5232c68bfdd39431865c771daa57ca789cd4e9de0c34155382bc2241c",
+      "stored_bytes": 5927,
+      "stored_sha256": "473a74b5232c68bfdd39431865c771daa57ca789cd4e9de0c34155382bc2241c",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_041.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_041.csv",
+      "source_bytes": 1569340,
+      "source_sha256": "6847f026bb22a7116e05b065807adef1d14bd07a15e20cb467e38bba6dc0d9a0",
+      "stored_bytes": 123300,
+      "stored_sha256": "c6d1012af78fd443dcd0cb4e69e8d70edab573cdb949503aebbae39590b54faf",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_041_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_041_results.csv",
+      "source_bytes": 5808,
+      "source_sha256": "9ab0ee605173151cee801ba542259fa62075b14269a834e4e8c052a0c802cc55",
+      "stored_bytes": 5808,
+      "stored_sha256": "9ab0ee605173151cee801ba542259fa62075b14269a834e4e8c052a0c802cc55",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_042.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_042.csv",
+      "source_bytes": 2783814,
+      "source_sha256": "30e61350d99ef11a8e2e63b8ad1f05629886d52427f9ffcb082b2dadf34278d0",
+      "stored_bytes": 163728,
+      "stored_sha256": "62c4b91328935cfb1ba07adf3b64fe2193bfd249711df1a4ec11f043f54ae82e",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_042_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_042_results.csv",
+      "source_bytes": 6005,
+      "source_sha256": "325a14117896b9552cd18f035af4470a9e2c20c691058af9ad9364cce6fd5be3",
+      "stored_bytes": 6005,
+      "stored_sha256": "325a14117896b9552cd18f035af4470a9e2c20c691058af9ad9364cce6fd5be3",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_043.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_043.csv",
+      "source_bytes": 3365064,
+      "source_sha256": "4cbd184ebe999a1145810d5a4ab42631edd619db92bd0fa01a46069169f805de",
+      "stored_bytes": 180023,
+      "stored_sha256": "f16c2931fc3db66260458470b7ee848923d1936bc97af15a72576651cd4a6594",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_043_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_043_results.csv",
+      "source_bytes": 5776,
+      "source_sha256": "4d988f9b7ef818d2fcd3b4734234e32ffef409c146638e1a92b4608ca7916348",
+      "stored_bytes": 5776,
+      "stored_sha256": "4d988f9b7ef818d2fcd3b4734234e32ffef409c146638e1a92b4608ca7916348",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_044.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_044.csv",
+      "source_bytes": 1885417,
+      "source_sha256": "c6398a3f61c8f0a07152f34866e04fcc339613d96c674cc2eafd20c4d36dc3e9",
+      "stored_bytes": 166311,
+      "stored_sha256": "ba2ddcf5421474c0cb4133fb0b56d7f9518d9bc2a53e54d1e0a4a2a3d138188d",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_044_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_044_results.csv",
+      "source_bytes": 6912,
+      "source_sha256": "dc93482a7b3fc1da095bfdc2e5542ab7d10e72724448e81fefc20db6030a15bf",
+      "stored_bytes": 6912,
+      "stored_sha256": "dc93482a7b3fc1da095bfdc2e5542ab7d10e72724448e81fefc20db6030a15bf",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_045.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_045.csv",
+      "source_bytes": 3066493,
+      "source_sha256": "9ff4792a941df315f0f2af66bd95e59bc31e50ece302ca63dff1b6ecfd020026",
+      "stored_bytes": 247197,
+      "stored_sha256": "2c43722bd4fb3076334292d101de0306c8a30f3bcfa59be0401f973456bc7264",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_045_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_045_results.csv",
+      "source_bytes": 6419,
+      "source_sha256": "513b1dd8a9b3c63502585aec028ed38836b48228b87688a51b76046b84bb5cac",
+      "stored_bytes": 6419,
+      "stored_sha256": "513b1dd8a9b3c63502585aec028ed38836b48228b87688a51b76046b84bb5cac",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_046.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_046.csv",
+      "source_bytes": 2419762,
+      "source_sha256": "de717b382dd70d66c32d3dfdd85578d12e23098a2aac4189eb9d8d5071cd9e35",
+      "stored_bytes": 234718,
+      "stored_sha256": "8e9ce32c1e007542dc8183f46e3b84cc6851f75c033ad21955e8b5b1f42126a0",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_046_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_046_results.csv",
+      "source_bytes": 5302,
+      "source_sha256": "3dcf3e4b303d673618a3beb33a7fd74044c322378c3685fd688c96d1d2f128af",
+      "stored_bytes": 5302,
+      "stored_sha256": "3dcf3e4b303d673618a3beb33a7fd74044c322378c3685fd688c96d1d2f128af",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_047.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_047.csv",
+      "source_bytes": 2811225,
+      "source_sha256": "b409686ce345aedafc51a187bbe2e869852c33f2f7bf2bff2e6375325a11f909",
+      "stored_bytes": 274081,
+      "stored_sha256": "3f6f8820b351b7832fd68b4bb65392ae6b82ef096054e0e8f7f1b755a1123d86",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_047_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_047_results.csv",
+      "source_bytes": 5113,
+      "source_sha256": "908b5f6777295d04a71f4568c245129448cb97ecd000344976c747250635e9da",
+      "stored_bytes": 5113,
+      "stored_sha256": "908b5f6777295d04a71f4568c245129448cb97ecd000344976c747250635e9da",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_048.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_048.csv",
+      "source_bytes": 2443076,
+      "source_sha256": "7f8659d12c2cd74878f404d9655e0e82748bc9738a6b7b80b57aa446ab7703e3",
+      "stored_bytes": 205809,
+      "stored_sha256": "7cd2cee9f1d012ae3144fef5d75e5a3027ab20b53c233b2ac0ac8d7101cf468c",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_048_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_048_results.csv",
+      "source_bytes": 5018,
+      "source_sha256": "7ebdd37c84a248edf960c2833ba7e903dedc7e399024bf53ad70a43e8bede60f",
+      "stored_bytes": 5018,
+      "stored_sha256": "7ebdd37c84a248edf960c2833ba7e903dedc7e399024bf53ad70a43e8bede60f",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_049.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_049.csv",
+      "source_bytes": 1530133,
+      "source_sha256": "38730c1a7c3cbcd2f79ba2bf5e221a63be5ab8222097a4fa29a0bad28bb96308",
+      "stored_bytes": 145522,
+      "stored_sha256": "e3beef89c87402ab870058c3db7424b8f38ef5aaeb57611bacf5554a4cd60a65",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_049_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_049_results.csv",
+      "source_bytes": 5509,
+      "source_sha256": "0b2f67426fb1f37405bdc3c9473eb366c25c47817b27130245fa23c03569b842",
+      "stored_bytes": 5509,
+      "stored_sha256": "0b2f67426fb1f37405bdc3c9473eb366c25c47817b27130245fa23c03569b842",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_050.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_050.csv",
+      "source_bytes": 861254,
+      "source_sha256": "28a6e6678043fe5a19e11302e685e6a7c24a425bc6a8be8934fb72570fef1a5e",
+      "stored_bytes": 74019,
+      "stored_sha256": "301de612585629207604d72933903a0ba82795d747963d029999a21aef07e0d7",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_050_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_050_results.csv",
+      "source_bytes": 5874,
+      "source_sha256": "08f30983fb08ce58b53049883d6b42e817055c3fa35d8f3440201a4649556b55",
+      "stored_bytes": 5874,
+      "stored_sha256": "08f30983fb08ce58b53049883d6b42e817055c3fa35d8f3440201a4649556b55",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_051.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_051.csv",
+      "source_bytes": 2056751,
+      "source_sha256": "43c3c1eaff7d2c8f46d19f56952a6fb4e4f9e6cffd3cb866331f5094165c2de7",
+      "stored_bytes": 167189,
+      "stored_sha256": "a5454f15f7403a6a2f318897f20bbf2860f2e548a787cb830e44ef28e5595b5c",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_051_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_051_results.csv",
+      "source_bytes": 5662,
+      "source_sha256": "7be9fa0eb314d9d207d8bc089c72a5c1315b25a0b77d57e1c824683665cab2f7",
+      "stored_bytes": 5662,
+      "stored_sha256": "7be9fa0eb314d9d207d8bc089c72a5c1315b25a0b77d57e1c824683665cab2f7",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_052.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_052.csv",
+      "source_bytes": 2619020,
+      "source_sha256": "4f23be944c1ba797c2898ccbaff41cc5e0919f36eb21bcd3eabf371126a060c9",
+      "stored_bytes": 168835,
+      "stored_sha256": "5c4fce568814f16e8f6279279647ea3aea366d7df9b03e14d478c9c1f52c0085",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_052_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_052_results.csv",
+      "source_bytes": 5219,
+      "source_sha256": "313d4c9b78b99bd210fe22ede5425d3f5f9fd6d28ff5c31cca159c10197f54e2",
+      "stored_bytes": 5219,
+      "stored_sha256": "313d4c9b78b99bd210fe22ede5425d3f5f9fd6d28ff5c31cca159c10197f54e2",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_053.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_053.csv",
+      "source_bytes": 1958443,
+      "source_sha256": "5d3b5e8cc27a5ad2f213d250e5d995106bf9fc51e5a63c58201d64d549f88571",
+      "stored_bytes": 157639,
+      "stored_sha256": "28665e30b0d3f230db9d1ecd138ca9d1a0e83f048e5c7ae152ae36ea773ea560",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_053_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_053_results.csv",
+      "source_bytes": 5189,
+      "source_sha256": "bfc7d864071a9acfa0c82497fa20b0e2c298c97778a374f33f693b22fe2a40eb",
+      "stored_bytes": 5189,
+      "stored_sha256": "bfc7d864071a9acfa0c82497fa20b0e2c298c97778a374f33f693b22fe2a40eb",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_054.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_054.csv",
+      "source_bytes": 1893439,
+      "source_sha256": "1cf9dcff199ec841b7fb99ccbf0a19b2c2aa4ba5e319fc59183884547ff7ede2",
+      "stored_bytes": 132033,
+      "stored_sha256": "3bac522396b1be46ad5e68c7ed205fd9dbf66ca92bc020ac4c977b8abbb1ed6c",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_054_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_054_results.csv",
+      "source_bytes": 5817,
+      "source_sha256": "6945384cdb5f9525d2263de5ce7cbec439b237a2dcb602599f71d3f32363e5f5",
+      "stored_bytes": 5817,
+      "stored_sha256": "6945384cdb5f9525d2263de5ce7cbec439b237a2dcb602599f71d3f32363e5f5",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_055.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_055.csv",
+      "source_bytes": 3192108,
+      "source_sha256": "618f6941a9eed715a5db3adf10fa783b4e675d25f9bd5b6060727371d757f578",
+      "stored_bytes": 232064,
+      "stored_sha256": "e46bd481d6c4319c059f6dba0c517458b6185773b7ce263a64a5fd2fd609a95f",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_055_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_055_results.csv",
+      "source_bytes": 6015,
+      "source_sha256": "a7c1eacf0fbce3387f11289a118e282b46a14edbeb264846e161c245ff9cf512",
+      "stored_bytes": 6015,
+      "stored_sha256": "a7c1eacf0fbce3387f11289a118e282b46a14edbeb264846e161c245ff9cf512",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_056.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_056.csv",
+      "source_bytes": 2914381,
+      "source_sha256": "15da9512ffc94b17d8e2b9403f61719c6d5ddabec94837eed2a5ae323dce5dd4",
+      "stored_bytes": 274489,
+      "stored_sha256": "90ee1ba166453fc762bee4551c8d3354bcb32283a26f87a66d882131d9505fce",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_056_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_056_results.csv",
+      "source_bytes": 4876,
+      "source_sha256": "3a4ad21c1700f311d6ab059600a89f233b7eb7da893f389e7d0d1333b56ca828",
+      "stored_bytes": 4876,
+      "stored_sha256": "3a4ad21c1700f311d6ab059600a89f233b7eb7da893f389e7d0d1333b56ca828",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_057.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_057.csv",
+      "source_bytes": 2265641,
+      "source_sha256": "f82b2fa08634d83cb621dda38ca847838df24f2503e86cf9a9c3b5be29d0060d",
+      "stored_bytes": 146944,
+      "stored_sha256": "882c79e124700d4e7084e92077d2b6b72bb366add1e84435a6a278eac29f212d",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_057_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_057_results.csv",
+      "source_bytes": 5492,
+      "source_sha256": "171016e823fae32c5a65171d4cd2099877fb099e376ed0ae676614dbbbdc1b9a",
+      "stored_bytes": 5492,
+      "stored_sha256": "171016e823fae32c5a65171d4cd2099877fb099e376ed0ae676614dbbbdc1b9a",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_058.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_058.csv",
+      "source_bytes": 1962164,
+      "source_sha256": "1159993eaac9524927c7c0a32266fd6d471314b574863edf5a10a415ae6aa029",
+      "stored_bytes": 159697,
+      "stored_sha256": "db3a33674acb521624c690f8793e497509b010a9070d9ef3186d7d25f4ff3b8f",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_058_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_058_results.csv",
+      "source_bytes": 5285,
+      "source_sha256": "8b96910df37b8b1c1f31c3df3191df73d49653e8a048748a515fd353ad86e071",
+      "stored_bytes": 5285,
+      "stored_sha256": "8b96910df37b8b1c1f31c3df3191df73d49653e8a048748a515fd353ad86e071",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_059.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_059.csv",
+      "source_bytes": 2042879,
+      "source_sha256": "c40f7484efd10aeda9001555f5f21395180993bdc63bb7495862bb55cdfc2b08",
+      "stored_bytes": 222426,
+      "stored_sha256": "83d3294de58a75e72e70b3c76680e9914fd2bf31f78ee4dc66d4d3e57667d3cf",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_059_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_059_results.csv",
+      "source_bytes": 5119,
+      "source_sha256": "f7b36fc10e76d42a4cbd2c954f581828d66e11dfe61511dc32c13f5b4aa81382",
+      "stored_bytes": 5119,
+      "stored_sha256": "f7b36fc10e76d42a4cbd2c954f581828d66e11dfe61511dc32c13f5b4aa81382",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_060.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_060.csv",
+      "source_bytes": 2076178,
+      "source_sha256": "7e97bd9e834466f614e413a7e341f132c3fdea78e858a6064578b8bc9fe5038c",
+      "stored_bytes": 192658,
+      "stored_sha256": "7cf56be9e3ee4c126a56c80e36419c892b89e986da9aeb00b942efee6f4e5541",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_060_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_060_results.csv",
+      "source_bytes": 6241,
+      "source_sha256": "58373d0fcb8fef3771ab01b1e2caf7a945b06ae3b036a34ae0ff61553230df03",
+      "stored_bytes": 6241,
+      "stored_sha256": "58373d0fcb8fef3771ab01b1e2caf7a945b06ae3b036a34ae0ff61553230df03",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_061.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_061.csv",
+      "source_bytes": 2017298,
+      "source_sha256": "11669a4063a0d3b2e68384003d068a5ecbdfa2f7ba19d5b31d82aaa38c4b3436",
+      "stored_bytes": 188892,
+      "stored_sha256": "2544f442cd4e955bcc29076110d7533aaaa9bfc5c9fdd23d926c7ee9ae955337",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_061_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_061_results.csv",
+      "source_bytes": 5960,
+      "source_sha256": "094af01725586b745ca041efbceadc7cb9ce6a49c90430a5d42cc634a54eadc2",
+      "stored_bytes": 5960,
+      "stored_sha256": "094af01725586b745ca041efbceadc7cb9ce6a49c90430a5d42cc634a54eadc2",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_062.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_062.csv",
+      "source_bytes": 3685468,
+      "source_sha256": "3a5bd7d2c01e5010113bd69d66ffd858b9b60273e1a0f7c9e1e4640d9f294534",
+      "stored_bytes": 331282,
+      "stored_sha256": "de82f92b5645ea6944b716151cb9faef28e762262081d09a394b206d46d0aeb3",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_062_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_062_results.csv",
+      "source_bytes": 5098,
+      "source_sha256": "6165d5d0a359dce4ae05ba94044946675c1c8edcabfdb054aa357d57fa17baab",
+      "stored_bytes": 5098,
+      "stored_sha256": "6165d5d0a359dce4ae05ba94044946675c1c8edcabfdb054aa357d57fa17baab",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_063.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_063.csv",
+      "source_bytes": 2446818,
+      "source_sha256": "09eb7606ed3eb32e7760cf29693ccbf200bd921431bfdd21580fc0061c99d49a",
+      "stored_bytes": 238738,
+      "stored_sha256": "01e1ea56d1ae433f94105d33da467d4e975b9d5dcc2508f6098e0b9575b687af",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_063_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_063_results.csv",
+      "source_bytes": 6389,
+      "source_sha256": "d2479ed9dc28619a9b3df5282796a5867b897b1a2347ffbaad5c10af0050532c",
+      "stored_bytes": 6389,
+      "stored_sha256": "d2479ed9dc28619a9b3df5282796a5867b897b1a2347ffbaad5c10af0050532c",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_064.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_064.csv",
+      "source_bytes": 1401278,
+      "source_sha256": "a4357707320c55cc64b057de1b4e5ed10f249dc40f8f8ce7ef1de7d422e0e933",
+      "stored_bytes": 165573,
+      "stored_sha256": "8c1de2f4d6f393b71bbd582a40e8e05d9f6b154c9eea9055f4ab3b0040a9247e",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_064_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_064_results.csv",
+      "source_bytes": 5713,
+      "source_sha256": "856ce45935f75bb133ba5118faa96dd5d4dcc55e561ba9e9d984b6d0d59da016",
+      "stored_bytes": 5713,
+      "stored_sha256": "856ce45935f75bb133ba5118faa96dd5d4dcc55e561ba9e9d984b6d0d59da016",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_065.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_065.csv",
+      "source_bytes": 1463501,
+      "source_sha256": "61a363410cae7ca086560acc533632d9624cf897c743df80774434a07524bc13",
+      "stored_bytes": 156100,
+      "stored_sha256": "3fcd113be85a0e854d8db978fc0db0de0036cddb167e16c10e44efa0ef90bab1",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_065_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_065_results.csv",
+      "source_bytes": 5498,
+      "source_sha256": "a22903909271086bc1a595823f48b35683ac48a59f5b5489587a4f2a6951840a",
+      "stored_bytes": 5498,
+      "stored_sha256": "a22903909271086bc1a595823f48b35683ac48a59f5b5489587a4f2a6951840a",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_066.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_066.csv",
+      "source_bytes": 2202471,
+      "source_sha256": "ef9821d5e38f082a17c988cdf1af8b3952336f3e2ba12d6cb89a99711f5fe721",
+      "stored_bytes": 145461,
+      "stored_sha256": "7501d9c3308cd1b028b533592c5b113f3a77ee0fc992962bdb5d809967a0a9b9",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_066_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_066_results.csv",
+      "source_bytes": 6017,
+      "source_sha256": "9e46ae32e948052a9f5f219351e03ae46393bf16fff9c11e1c1a3aad6bfcfe1d",
+      "stored_bytes": 6017,
+      "stored_sha256": "9e46ae32e948052a9f5f219351e03ae46393bf16fff9c11e1c1a3aad6bfcfe1d",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_067.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_067.csv",
+      "source_bytes": 3956227,
+      "source_sha256": "42cbb347abb1c047d554b0384ea1cd7b5140d324f6a254fec4b54c10ce231661",
+      "stored_bytes": 220282,
+      "stored_sha256": "b595ef65d0f86098f208a07f84fbef402eb9255aac0ca3541056e7d778713b73",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_067_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_067_results.csv",
+      "source_bytes": 5876,
+      "source_sha256": "248a75592dc6052349a5b82c0aa2c695f15c86ac7e219c565bc5dc63b8d5cd89",
+      "stored_bytes": 5876,
+      "stored_sha256": "248a75592dc6052349a5b82c0aa2c695f15c86ac7e219c565bc5dc63b8d5cd89",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_068.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_068.csv",
+      "source_bytes": 1984616,
+      "source_sha256": "5eda8fe98cf3c4dc1827bb675f97eaee4b6d47ae4a868749d8f35e2b89052f2e",
+      "stored_bytes": 142767,
+      "stored_sha256": "90c965df82ce84720e618278640faae61514aee8b6ddfcbb2a96093c6380c24f",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_068_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_068_results.csv",
+      "source_bytes": 5914,
+      "source_sha256": "1955acdb7e63d54ebcf872aab9f1b08f6a41f9b674920cfb266caa1332d1c2c4",
+      "stored_bytes": 5914,
+      "stored_sha256": "1955acdb7e63d54ebcf872aab9f1b08f6a41f9b674920cfb266caa1332d1c2c4",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_069.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_069.csv",
+      "source_bytes": 3552990,
+      "source_sha256": "f7ae60d476f3df1e507582873aab2a26b1e1da5673ce12d05af9de8029cfb862",
+      "stored_bytes": 304945,
+      "stored_sha256": "a41585137c140576e71941edc8078492dfcc45b208860bcb83addbad6dd5afe4",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_069_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_069_results.csv",
+      "source_bytes": 5594,
+      "source_sha256": "051c9e7ee360f03a5c42d3b96915153876fb5f76ae414d3e5491b93f0aeed440",
+      "stored_bytes": 5594,
+      "stored_sha256": "051c9e7ee360f03a5c42d3b96915153876fb5f76ae414d3e5491b93f0aeed440",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_070.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_070.csv",
+      "source_bytes": 2597684,
+      "source_sha256": "85e773fdea9b2f3b5142860145e4c0a5983a7e9e14af17ec9e3d3a6ed89be870",
+      "stored_bytes": 271446,
+      "stored_sha256": "f58728b5a58cf4ba99366228d9a15a6522c212f4d475d6f7d39e1a0add94ced9",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_070_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_070_results.csv",
+      "source_bytes": 5700,
+      "source_sha256": "e94c443aca19e1634ce3eeb94fa9b3ba961c7bddd81b71dd2380e181450e7740",
+      "stored_bytes": 5700,
+      "stored_sha256": "e94c443aca19e1634ce3eeb94fa9b3ba961c7bddd81b71dd2380e181450e7740",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_071.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_071.csv",
+      "source_bytes": 2699618,
+      "source_sha256": "ca513445727b0af8cf45f1a9936d98764544c8b729a61f48e10375262e6ee6da",
+      "stored_bytes": 310410,
+      "stored_sha256": "1488e95b7d9cc36c6db5470ec1e7ba5ca5612db88fa60265d47e9dadf451a4d2",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_071_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_071_results.csv",
+      "source_bytes": 5927,
+      "source_sha256": "8bda772c1a74bf28f6ddbfdab5e9176385dda823659b05a8b23bc523eec6383e",
+      "stored_bytes": 5927,
+      "stored_sha256": "8bda772c1a74bf28f6ddbfdab5e9176385dda823659b05a8b23bc523eec6383e",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_072.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_072.csv",
+      "source_bytes": 1761143,
+      "source_sha256": "9e6b62f633898e63c76a9a2555466c0fbbaa26cf6db363c7395722d31dbd80b5",
+      "stored_bytes": 166837,
+      "stored_sha256": "2efa8c6c5f4b0b85c4f46319c53cac08d8af96b36f6999f96afdc84b9aaf598a",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_072_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_072_results.csv",
+      "source_bytes": 5603,
+      "source_sha256": "113cfe43b5c30b6ed7ed3203412ff06b2d700ba042c9d58c44bc1ea11a67833b",
+      "stored_bytes": 5603,
+      "stored_sha256": "113cfe43b5c30b6ed7ed3203412ff06b2d700ba042c9d58c44bc1ea11a67833b",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_073.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_073.csv",
+      "source_bytes": 1516167,
+      "source_sha256": "59fdfc7d3925bb6d24dea38e57356400441f7367c2a00457632e0d05cde56754",
+      "stored_bytes": 149858,
+      "stored_sha256": "8e75a8411c0c28efbe09b4a6609cce8b7893c342ddaaadd87f92edc894ad9d67",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_073_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_073_results.csv",
+      "source_bytes": 5798,
+      "source_sha256": "2c9e495aa13c00f47629f8f927a7661c687da4e7efc0d0a186d5dcd148bfdcba",
+      "stored_bytes": 5798,
+      "stored_sha256": "2c9e495aa13c00f47629f8f927a7661c687da4e7efc0d0a186d5dcd148bfdcba",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_074.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_074.csv",
+      "source_bytes": 1697987,
+      "source_sha256": "f76800dac018a9e3db1a8436a5fdc24200732dc6f071b96fcc1647450f5478b2",
+      "stored_bytes": 172315,
+      "stored_sha256": "7dfecd6e1b61dd2ec5ff3bd99d9a50aa00b9f145b4ce2ed0884bbd1280d92e4d",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_074_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_074_results.csv",
+      "source_bytes": 5088,
+      "source_sha256": "aa30df899b2c850c9027d442be756ec99a6d8a0984ce59d9d6a288dbdd10cefa",
+      "stored_bytes": 5088,
+      "stored_sha256": "aa30df899b2c850c9027d442be756ec99a6d8a0984ce59d9d6a288dbdd10cefa",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_075.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_075.csv",
+      "source_bytes": 2331470,
+      "source_sha256": "074ec8493be0d1503302f23d3a43bac15371d2ff3ee18f9801756483f6dc27da",
+      "stored_bytes": 258734,
+      "stored_sha256": "c3549226c35bde9d84f95eda4523ce37a8ee71061371424d4ad5c11028eac35f",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_075_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_075_results.csv",
+      "source_bytes": 6067,
+      "source_sha256": "7a7732e2e3e3cafd46ef0304c22b42c9dc953cdf4092c73ff8549f6c24d04677",
+      "stored_bytes": 6067,
+      "stored_sha256": "7a7732e2e3e3cafd46ef0304c22b42c9dc953cdf4092c73ff8549f6c24d04677",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_076.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_076.csv",
+      "source_bytes": 1183373,
+      "source_sha256": "fd01ece61e61018977e89eb59e315dc47016b07fb6b7a7b4a2949a32469798a8",
+      "stored_bytes": 113789,
+      "stored_sha256": "33333f36fc2d2cd58a0ceea1cd98d62a65b4b5cb2f4bfcab65e91e556343f57f",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_076_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_076_results.csv",
+      "source_bytes": 5084,
+      "source_sha256": "9902dc54d77532104228ee3a300d759e81192c8eac99161b24405a7bcd30852b",
+      "stored_bytes": 5084,
+      "stored_sha256": "9902dc54d77532104228ee3a300d759e81192c8eac99161b24405a7bcd30852b",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_077.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_077.csv",
+      "source_bytes": 3046439,
+      "source_sha256": "9a7e7d89072a60fffdf15540d19eba9d2574f4e51cf54414b3c61797718911f3",
+      "stored_bytes": 271572,
+      "stored_sha256": "3440f2f329ee0f3ae6de60047e8081ef0183890e20af3d508270a077d58dad1c",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_077_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_077_results.csv",
+      "source_bytes": 5645,
+      "source_sha256": "f468cc43058070d792703907cb503ab164fb1f36e3144093cc8815556a43c028",
+      "stored_bytes": 5645,
+      "stored_sha256": "f468cc43058070d792703907cb503ab164fb1f36e3144093cc8815556a43c028",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_078.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_078.csv",
+      "source_bytes": 1919870,
+      "source_sha256": "0e7e11366fb13c0f2ed12664f4de04b4a43290004c105fae44b4dfd09f258e35",
+      "stored_bytes": 222003,
+      "stored_sha256": "285cc2695d1717d3e4039aea84126f41a2176b98269a8023351fdd766da4807a",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_078_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_078_results.csv",
+      "source_bytes": 5130,
+      "source_sha256": "29bea9ccefc824262be8e7b1ff0b52d055a71c29fba8d3f677d5c671e7b4309a",
+      "stored_bytes": 5130,
+      "stored_sha256": "29bea9ccefc824262be8e7b1ff0b52d055a71c29fba8d3f677d5c671e7b4309a",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_079.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_079.csv",
+      "source_bytes": 2308810,
+      "source_sha256": "50726cd93eab23e6e92c8f5c6f0085350d6b810be8f1374f7cefee40a831b6bc",
+      "stored_bytes": 171613,
+      "stored_sha256": "ea4f611c01e0930fab5de37abf0c5b7de384fe0e4521e36a00e3fc7deceea8bb",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_079_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_079_results.csv",
+      "source_bytes": 5512,
+      "source_sha256": "c15348b444f97b00024ef8da7ab99c3ddbcadaf2713eccf534ccdb6064e6d71d",
+      "stored_bytes": 5512,
+      "stored_sha256": "c15348b444f97b00024ef8da7ab99c3ddbcadaf2713eccf534ccdb6064e6d71d",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_080.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_080.csv",
+      "source_bytes": 3601498,
+      "source_sha256": "ddb8fbee07eb14c9ec6cd0d2dbeb1c67913906c6e45da56664d93a344d448084",
+      "stored_bytes": 210653,
+      "stored_sha256": "d371846ca0bd5bf59dba6c89c05848e3310a5fc468d18fd7c581684d374023da",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_080_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_080_results.csv",
+      "source_bytes": 5191,
+      "source_sha256": "d96ac02cfea1813cf146f514e7f39e7aed0c0ebbf6758fdf8f2fe79a38d0fb49",
+      "stored_bytes": 5191,
+      "stored_sha256": "d96ac02cfea1813cf146f514e7f39e7aed0c0ebbf6758fdf8f2fe79a38d0fb49",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_081.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_081.csv",
+      "source_bytes": 3656162,
+      "source_sha256": "ed2c06ab9ba3645bb268f3ecc58c2a61dd1278a51d22a55e8b9a20137b27671b",
+      "stored_bytes": 255668,
+      "stored_sha256": "13f4c42cf5addbd9df73110e0b530461398042029cb95f0d00b2ea517af3bbaa",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_081_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_081_results.csv",
+      "source_bytes": 5981,
+      "source_sha256": "2942cded9c5fbdfa22580abb8dc9845db091fd6e28738db7ef083df0e3290b9d",
+      "stored_bytes": 5981,
+      "stored_sha256": "2942cded9c5fbdfa22580abb8dc9845db091fd6e28738db7ef083df0e3290b9d",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_082.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_082.csv",
+      "source_bytes": 2803284,
+      "source_sha256": "3bf30ee5fe29d21ad82222a40f0902391cc084d4d5f18b4ffefee43b8e0bba81",
+      "stored_bytes": 249608,
+      "stored_sha256": "dae6e408763642e56dd733b478e252adc174e0c861911603d8488131e5c555ec",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_082_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_082_results.csv",
+      "source_bytes": 5686,
+      "source_sha256": "6f24f224c31a37493d31977632ec240422abbb1a83ae3876c058506f76f22cb8",
+      "stored_bytes": 5686,
+      "stored_sha256": "6f24f224c31a37493d31977632ec240422abbb1a83ae3876c058506f76f22cb8",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_083.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_083.csv",
+      "source_bytes": 2145229,
+      "source_sha256": "76f034a0a5c9325be38ab574d0846ca4cdb356a3542e135174ff66662b2addf1",
+      "stored_bytes": 207819,
+      "stored_sha256": "020b0e1af005cb756707c2ff3411c72fc47f28634b1ff6a2f1cd25205ed8c707",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_083_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_083_results.csv",
+      "source_bytes": 5908,
+      "source_sha256": "f7d448a3e30c045e7006f40c20c60cb3ac51415c32e7524edc32bbbabc3d8dae",
+      "stored_bytes": 5908,
+      "stored_sha256": "f7d448a3e30c045e7006f40c20c60cb3ac51415c32e7524edc32bbbabc3d8dae",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_084.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_084.csv",
+      "source_bytes": 2732829,
+      "source_sha256": "c23184f77bcdd23d8fa18047f4965fa9ff8547412ce06660a7e6abc9d8079e11",
+      "stored_bytes": 194668,
+      "stored_sha256": "5c309f4e1b885e70756a6ffdbc07e84a3d05414fd4013f513c7f2cfb76004efb",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_084_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_084_results.csv",
+      "source_bytes": 6337,
+      "source_sha256": "e13224efee0961307ea6d97cd6ff35780ef2f0acb0faa8b6c29b52d976191274",
+      "stored_bytes": 6337,
+      "stored_sha256": "e13224efee0961307ea6d97cd6ff35780ef2f0acb0faa8b6c29b52d976191274",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_085.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_085.csv",
+      "source_bytes": 2315172,
+      "source_sha256": "e62c527e74631f6277567c7da21754e973874c25e567b5de444bad51d1bbdb18",
+      "stored_bytes": 243404,
+      "stored_sha256": "9081f26efc3e915b5f68cf6260f411d1094e18878f1180ec6f662e92e56eb1b5",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_085_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_085_results.csv",
+      "source_bytes": 6378,
+      "source_sha256": "7185c3c648309718ca24e667f1b12f941d72735ebf271ad1c326b457cd04e0af",
+      "stored_bytes": 6378,
+      "stored_sha256": "7185c3c648309718ca24e667f1b12f941d72735ebf271ad1c326b457cd04e0af",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_086.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_086.csv",
+      "source_bytes": 2051715,
+      "source_sha256": "1b4d91456e4a8fd8a679d22dcf78e2a58cc1f9208b262aa79a9cc50459cfaefe",
+      "stored_bytes": 187861,
+      "stored_sha256": "7feade2c773b49766131216b2227556e574c7e72e485b68bf9941e067f0830a3",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_086_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_086_results.csv",
+      "source_bytes": 6367,
+      "source_sha256": "1613be7a61226bab06a1d9c52be584e6522c08ad76030e2e9946a0b43a0e7f22",
+      "stored_bytes": 6367,
+      "stored_sha256": "1613be7a61226bab06a1d9c52be584e6522c08ad76030e2e9946a0b43a0e7f22",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_087.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_087.csv",
+      "source_bytes": 2284010,
+      "source_sha256": "a4430eba3efbaf2297990fbeeebd91c45d59f04bdf32537b2a0fb4eb7b8d2295",
+      "stored_bytes": 227232,
+      "stored_sha256": "0e5e9e1434eef31748ad85465495643ab2e1387b6611410fe53343e5a8b40a82",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_087_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_087_results.csv",
+      "source_bytes": 6293,
+      "source_sha256": "5da043e94a8f7c7ac4f2a31df1e25800fa83003463b6e7c825877d3574734e11",
+      "stored_bytes": 6293,
+      "stored_sha256": "5da043e94a8f7c7ac4f2a31df1e25800fa83003463b6e7c825877d3574734e11",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_088.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_088.csv",
+      "source_bytes": 2053040,
+      "source_sha256": "3920e9a5791f80610c633a9bb38b5c70b60db2365e59a79c6dc0c86bb55724fe",
+      "stored_bytes": 181152,
+      "stored_sha256": "36ea5731c1af43740fd6dc08313b27a9e69a0c8514b17e3a42ec51cdbc45103b",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_088_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_088_results.csv",
+      "source_bytes": 7936,
+      "source_sha256": "a89d53399da08bef3aca87bb80162857b40283a324164158f6627e0f44466e1e",
+      "stored_bytes": 7936,
+      "stored_sha256": "a89d53399da08bef3aca87bb80162857b40283a324164158f6627e0f44466e1e",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_089.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_089.csv",
+      "source_bytes": 2041088,
+      "source_sha256": "f44179304ce3ee04463af16711279020379c58d675f90a104b9267076884fd67",
+      "stored_bytes": 178435,
+      "stored_sha256": "c0835f918d1d0e97e485a3d425bccea9804b768383d072e167374f7c6e36e3c3",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_089_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_089_results.csv",
+      "source_bytes": 7603,
+      "source_sha256": "d655b3b399d005dd467c0fbd0aa9870890c09b4eea562caf0f682456f8f815b0",
+      "stored_bytes": 7603,
+      "stored_sha256": "d655b3b399d005dd467c0fbd0aa9870890c09b4eea562caf0f682456f8f815b0",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_090.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_090.csv",
+      "source_bytes": 2310487,
+      "source_sha256": "c06338b09c8e558ff56106a8f7a4681dfd55fe8bbc78da569b69a0bcb2c4fae7",
+      "stored_bytes": 223510,
+      "stored_sha256": "8cb1bd7ac3b156e4c0b4b4e2009c02df89875f0c66907c68824245e2d9aa5fa2",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_090_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_090_results.csv",
+      "source_bytes": 5632,
+      "source_sha256": "b2b925efe84cc5137966599141b803fe3ab1f04f6cbd51cb70418a4f668595df",
+      "stored_bytes": 5632,
+      "stored_sha256": "b2b925efe84cc5137966599141b803fe3ab1f04f6cbd51cb70418a4f668595df",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_091.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_091.csv",
+      "source_bytes": 2023097,
+      "source_sha256": "d99d091f2f21f93b4a5b1c99b2fdc367ad8b4c997cc351f05f9eae02af60355c",
+      "stored_bytes": 179860,
+      "stored_sha256": "1a451ffc06efc9d25b329956a1e888e2fb05b8b0a4db47fd287836d1cccd6e24",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_091_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_091_results.csv",
+      "source_bytes": 5367,
+      "source_sha256": "ab17b45efd4c198e2bfa2792870095bb595911d6c2c00793e3b709c9ee849515",
+      "stored_bytes": 5367,
+      "stored_sha256": "ab17b45efd4c198e2bfa2792870095bb595911d6c2c00793e3b709c9ee849515",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_092.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_092.csv",
+      "source_bytes": 2918927,
+      "source_sha256": "27eff55733e3b3c01b090e26ec6e02d8e7c67b9451d237859ea580c17d673115",
+      "stored_bytes": 229439,
+      "stored_sha256": "14a214b16648582e3ad8bcd2bc0cf63a2180a02130b43c3d044cae8c400471b5",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_092_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_092_results.csv",
+      "source_bytes": 5680,
+      "source_sha256": "65450c1a7827398596b5e5fafbbb61d00c35d6df7c90db11b3e49a3997ceb881",
+      "stored_bytes": 5680,
+      "stored_sha256": "65450c1a7827398596b5e5fafbbb61d00c35d6df7c90db11b3e49a3997ceb881",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_093.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_093.csv",
+      "source_bytes": 2365649,
+      "source_sha256": "0b9f510a45783e10619c658f5a1644d3af95d9778ff5912426a96ad7a643aa3f",
+      "stored_bytes": 210120,
+      "stored_sha256": "14035972e733824312e989681557ebd4c6201bfc14ffc64a898ed7c25a58fca8",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_093_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_093_results.csv",
+      "source_bytes": 5194,
+      "source_sha256": "83582544da0829e63e6a0d84674ad02c34d667cfb042ecff8a545774bb7d8698",
+      "stored_bytes": 5194,
+      "stored_sha256": "83582544da0829e63e6a0d84674ad02c34d667cfb042ecff8a545774bb7d8698",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_094.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_094.csv",
+      "source_bytes": 538036,
+      "source_sha256": "550149ed0d64b63410c11ab4f050bb33dcc469022d753f9d7e38a7774de44c82",
+      "stored_bytes": 60717,
+      "stored_sha256": "3fa5095c0e961d1b98eb645a40bef7fdb89c44986ae693243b54486459c7a6d4",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_094_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_094_results.csv",
+      "source_bytes": 6030,
+      "source_sha256": "6c4c51e335de347207f2cb7a3c560b2d8b292a186ea75a768d3f1d787c256520",
+      "stored_bytes": 6030,
+      "stored_sha256": "6c4c51e335de347207f2cb7a3c560b2d8b292a186ea75a768d3f1d787c256520",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_095.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_095.csv",
+      "source_bytes": 919036,
+      "source_sha256": "804000cd4bc24f1a3553d95846ae1be0b8b3b4dc2acd32ac41d5c82c8b3a1ffc",
+      "stored_bytes": 121002,
+      "stored_sha256": "ab5f32e3d343a3b68003ed81500ea006bae5997633fd460ce61c45ebc47be697",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_095_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_095_results.csv",
+      "source_bytes": 6347,
+      "source_sha256": "f1b06aebcfdd5639339d25194a1e1455bb816333819e8c1aaa064da2ac2e5742",
+      "stored_bytes": 6347,
+      "stored_sha256": "f1b06aebcfdd5639339d25194a1e1455bb816333819e8c1aaa064da2ac2e5742",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_096.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_096.csv",
+      "source_bytes": 1359983,
+      "source_sha256": "a9531d2180eba4e47856e5fc3ee96c746a6335e4beb048aa8abbe36c3502617c",
+      "stored_bytes": 133676,
+      "stored_sha256": "bcb2b805b7e68f6b8b0a5d5308b7f20d829ef3d51029157121eba5459d96e54e",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_096_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_096_results.csv",
+      "source_bytes": 5622,
+      "source_sha256": "02807f5ee481fbc773108bbe040ab9921878e7ee3a3ec85979973a3f8f580183",
+      "stored_bytes": 5622,
+      "stored_sha256": "02807f5ee481fbc773108bbe040ab9921878e7ee3a3ec85979973a3f8f580183",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_097.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_097.csv",
+      "source_bytes": 1725369,
+      "source_sha256": "aa060dda1cf17176c49df61d4861f1171ef42d2a494b835a862c189c5cc7aa06",
+      "stored_bytes": 158512,
+      "stored_sha256": "962c16f2aa83f32c19dc7c4a52d8bc275e605df8777abde8ea4c0f2a0cda914a",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_097_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_097_results.csv",
+      "source_bytes": 5463,
+      "source_sha256": "169103b922185f7d53a48320aed13e5618ba5342e1661a88623fa328efc39247",
+      "stored_bytes": 5463,
+      "stored_sha256": "169103b922185f7d53a48320aed13e5618ba5342e1661a88623fa328efc39247",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_098.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_098.csv",
+      "source_bytes": 2224366,
+      "source_sha256": "57e906bbba4b07d924accc41b73f57900a096ddedb561388680763ee6276c10b",
+      "stored_bytes": 217051,
+      "stored_sha256": "f5c7160d8c0835d6833587c846adfd52baac28c32fe7c504e768a40135dc7969",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_098_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_098_results.csv",
+      "source_bytes": 5462,
+      "source_sha256": "f04628e8def997a6489a7b098b56b2c12333adabdead7a90392d83095e85bdbe",
+      "stored_bytes": 5462,
+      "stored_sha256": "f04628e8def997a6489a7b098b56b2c12333adabdead7a90392d83095e85bdbe",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_099.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_099.csv",
+      "source_bytes": 2128334,
+      "source_sha256": "1ed4ad7714bec5b0ca19b26b4cacc6e2bda7a33f3e8e7c45c3c11d764061cb0b",
+      "stored_bytes": 203637,
+      "stored_sha256": "7da4d7eb21533eafd8f321ef065043c52036fe212f716c87cf5ec6bb1a9de02d",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_099_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_099_results.csv",
+      "source_bytes": 6328,
+      "source_sha256": "cabbda711d4c2b5dad5ae7fee65b1e3790c091a3e3cf168049ee43bad8218393",
+      "stored_bytes": 6328,
+      "stored_sha256": "cabbda711d4c2b5dad5ae7fee65b1e3790c091a3e3cf168049ee43bad8218393",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_100.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_100.csv",
+      "source_bytes": 2841672,
+      "source_sha256": "3351c1755f2663beabc5f71707a35aaba5397d2d79ff8fb57db7a578929fad66",
+      "stored_bytes": 215773,
+      "stored_sha256": "43a00c93965f969cf3282478afe2185ecb4a7b6f05b837d194804619073ae76d",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_100_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_100_results.csv",
+      "source_bytes": 5034,
+      "source_sha256": "0e62173ea7081a23420f497f15890dfa942f71051fd572f3bd50f8e01d5ae278",
+      "stored_bytes": 5034,
+      "stored_sha256": "0e62173ea7081a23420f497f15890dfa942f71051fd572f3bd50f8e01d5ae278",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_101.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_101.csv",
+      "source_bytes": 1690087,
+      "source_sha256": "8f24da6dbaa691964fc485da9964f266f3a6222caf9c804cbd27918e877fe14c",
+      "stored_bytes": 130005,
+      "stored_sha256": "a454ef04fab341624e8ee07bce82fce044e672e5a09be5c013d03edc8bd7b529",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_101_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_101_results.csv",
+      "source_bytes": 5520,
+      "source_sha256": "5c2ce9a799ca75f09ce7d4f96e9f1d83b937d348bbee2cf83535e20601e65bc2",
+      "stored_bytes": 5520,
+      "stored_sha256": "5c2ce9a799ca75f09ce7d4f96e9f1d83b937d348bbee2cf83535e20601e65bc2",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_102.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_102.csv",
+      "source_bytes": 1815105,
+      "source_sha256": "dceeb1e5d2b00d61969220830691fbf3932727f07558a2b90eb31cf7b65d6035",
+      "stored_bytes": 149037,
+      "stored_sha256": "184fea3a705ca6ba50d1e7986cb7893da0656cec5bf2ba40306d2a0ac9eab3e1",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_102_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_102_results.csv",
+      "source_bytes": 6521,
+      "source_sha256": "ef2dd6a32f9ed118ec6f76a3677ce1a4f8526d818be342c90eac2e63b38ea891",
+      "stored_bytes": 6521,
+      "stored_sha256": "ef2dd6a32f9ed118ec6f76a3677ce1a4f8526d818be342c90eac2e63b38ea891",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_103.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_103.csv",
+      "source_bytes": 2485740,
+      "source_sha256": "b75fe78142d656aa2d6a3398328c8653c9821a207555ebe15c603b85933580ff",
+      "stored_bytes": 139426,
+      "stored_sha256": "8f802122b7c6ec7e9dc9810717ce75730d642be71e04e9c7e989c474a5592901",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_103_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_103_results.csv",
+      "source_bytes": 5193,
+      "source_sha256": "88f608e22fb4459f6f324d6789a77add981417d1257d63bf85683151901c0bd5",
+      "stored_bytes": 5193,
+      "stored_sha256": "88f608e22fb4459f6f324d6789a77add981417d1257d63bf85683151901c0bd5",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_104.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_104.csv",
+      "source_bytes": 1433455,
+      "source_sha256": "39c8190a2db3bae3c5af4c90159d38706818a376813668398f3af178c86b0733",
+      "stored_bytes": 142120,
+      "stored_sha256": "ee75b44f6bf7e78406254dfc1c2737130bf241bbbcd2a00963d29cce4e687aa2",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_104_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_104_results.csv",
+      "source_bytes": 5916,
+      "source_sha256": "9e08bf2898bd7562e81a2dc4809c8bc056b76dbdf1245ce893d1faa627886f31",
+      "stored_bytes": 5916,
+      "stored_sha256": "9e08bf2898bd7562e81a2dc4809c8bc056b76dbdf1245ce893d1faa627886f31",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/inputs/batch_105.csv.gz",
+      "original_path": "Documents/week8_tool/output/classification_batches/batch_105.csv",
+      "source_bytes": 853305,
+      "source_sha256": "28d72bfbdd1d3c281f784351f0598ad3774cb93d4a8da1caf87eba802e7e54bd",
+      "stored_bytes": 89107,
+      "stored_sha256": "b5fd74dccdd875bc8230910f9b9c2a285035e97d2b8c4276572bd0e0670beebb",
+      "encoding": "gzip"
+    },
+    {
+      "path": "classification/results/batch_105_results.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/results/batch_105_results.csv",
+      "source_bytes": 3525,
+      "source_sha256": "79fdeb12492740aba2a721218ae9df785c5bc9abe5945e754f115b808a7e770a",
+      "stored_bytes": 3525,
+      "stored_sha256": "79fdeb12492740aba2a721218ae9df785c5bc9abe5945e754f115b808a7e770a",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/classification_audit_findings.csv",
+      "original_path": "Documents/week8_tool/output/classification_batches/classification_audit_findings.csv",
+      "source_bytes": 13269,
+      "source_sha256": "2ae80f88acb10ddfa383290ac1e404cf579866e93ef7c093f5c2293a36cc0c01",
+      "stored_bytes": 13269,
+      "stored_sha256": "2ae80f88acb10ddfa383290ac1e404cf579866e93ef7c093f5c2293a36cc0c01",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/CLASSIFICATION_PROMPT.original.md",
+      "original_path": "Documents/week8_tool/output/classification_batches/CLASSIFICATION_PROMPT.md",
+      "source_bytes": 3586,
+      "source_sha256": "71c65aeafe38b94037a7e676b0c108c1af2b3d7a406e37b166f24d28a829a877",
+      "stored_bytes": 3586,
+      "stored_sha256": "71c65aeafe38b94037a7e676b0c108c1af2b3d7a406e37b166f24d28a829a877",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/RUN.md",
+      "original_path": "Documents/week8_tool/output/classification_pilot/RUN.md",
+      "source_bytes": 3626,
+      "source_sha256": "de3b1b4bbc86f2ba2dfc71f473af991457b1630914affa89135f006a5b777ff5",
+      "stored_bytes": 3626,
+      "stored_sha256": "de3b1b4bbc86f2ba2dfc71f473af991457b1630914affa89135f006a5b777ff5",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/batch_01.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/batch_01.csv",
+      "source_bytes": 2305213,
+      "source_sha256": "33cc820bbc9758254c6c51eae8438f9005710067eaaa77a95ab9b8137e5f4789",
+      "stored_bytes": 2305213,
+      "stored_sha256": "33cc820bbc9758254c6c51eae8438f9005710067eaaa77a95ab9b8137e5f4789",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/batch_02.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/batch_02.csv",
+      "source_bytes": 2264665,
+      "source_sha256": "1274c6dc911fe86480721753815e911c41e63b6686fa99cfa94999ac743081be",
+      "stored_bytes": 2264665,
+      "stored_sha256": "1274c6dc911fe86480721753815e911c41e63b6686fa99cfa94999ac743081be",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/batch_03.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/batch_03.csv",
+      "source_bytes": 2149360,
+      "source_sha256": "aba33db4d1b7d7b23812e9661858d795eee068c968451ba818bbfb561de9e8b6",
+      "stored_bytes": 2149360,
+      "stored_sha256": "aba33db4d1b7d7b23812e9661858d795eee068c968451ba818bbfb561de9e8b6",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/batch_04.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/batch_04.csv",
+      "source_bytes": 2039782,
+      "source_sha256": "8fa4b7e340737fd97fdb864d189d9dd6d998de10c2ffff6c39deb99b168e1770",
+      "stored_bytes": 2039782,
+      "stored_sha256": "8fa4b7e340737fd97fdb864d189d9dd6d998de10c2ffff6c39deb99b168e1770",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v2/NEXT_RUN.md",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v2/NEXT_RUN.md",
+      "source_bytes": 1886,
+      "source_sha256": "8c8c429a472d72bfce90c2bd2ee57b56efc06439e1504457b066153fd34b281e",
+      "stored_bytes": 1886,
+      "stored_sha256": "8c8c429a472d72bfce90c2bd2ee57b56efc06439e1504457b066153fd34b281e",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v2/RUN.md",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v2/RUN.md",
+      "source_bytes": 3355,
+      "source_sha256": "8fb1c97aba53ec1efa8d77ac2e8afec7be3036d4caf7bce1478eb9bd2daed998",
+      "stored_bytes": 3355,
+      "stored_sha256": "8fb1c97aba53ec1efa8d77ac2e8afec7be3036d4caf7bce1478eb9bd2daed998",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v2/candidates.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v2/candidates.json",
+      "source_bytes": 55354,
+      "source_sha256": "a2ce836c64f7f518288c2b22aeb5cf551ccd74fe3c0fea8fba5459840026bfb2",
+      "stored_bytes": 55354,
+      "stored_sha256": "a2ce836c64f7f518288c2b22aeb5cf551ccd74fe3c0fea8fba5459840026bfb2",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v2/reference_before_run.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v2/reference_before_run.csv",
+      "source_bytes": 2718,
+      "source_sha256": "9d4ade9dd8f686255a6b2418437d6c87ef8f19f4776db41eede2583527c47171",
+      "stored_bytes": 2718,
+      "stored_sha256": "9d4ade9dd8f686255a6b2418437d6c87ef8f19f4776db41eede2583527c47171",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v2/results/comparison.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v2/results/comparison.csv",
+      "source_bytes": 12035,
+      "source_sha256": "65eba4127f67608f442893a26d6655d20f13af5959dfea14c56199a69d2ed449",
+      "stored_bytes": 12035,
+      "stored_sha256": "65eba4127f67608f442893a26d6655d20f13af5959dfea14c56199a69d2ed449",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v2/results/luna_a.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v2/results/luna_a.json",
+      "source_bytes": 7164,
+      "source_sha256": "4f417b1e0c72476cc1e809266eefb29f2c5feacdbbb8bb5429a1fba892e92f0f",
+      "stored_bytes": 7164,
+      "stored_sha256": "4f417b1e0c72476cc1e809266eefb29f2c5feacdbbb8bb5429a1fba892e92f0f",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v2/results/luna_b.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v2/results/luna_b.json",
+      "source_bytes": 8662,
+      "source_sha256": "4c029511e220f62ee25cffc5120ac20445bf8be178319fe6e649e2e9f24c4af2",
+      "stored_bytes": 8662,
+      "stored_sha256": "4c029511e220f62ee25cffc5120ac20445bf8be178319fe6e649e2e9f24c4af2",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v2/verify.py",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v2/verify.py",
+      "source_bytes": 5713,
+      "source_sha256": "0c245d14a86d78b6a38cc6fe4ebfa7f35a78a1f59ade27f3f002b926b547faa0",
+      "stored_bytes": 5713,
+      "stored_sha256": "0c245d14a86d78b6a38cc6fe4ebfa7f35a78a1f59ade27f3f002b926b547faa0",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v3/candidates.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v3/candidates.json",
+      "source_bytes": 24173,
+      "source_sha256": "7edf1f33324766717133f7a4330f38b8c4725214176c296a831160a62ef94397",
+      "stored_bytes": 24173,
+      "stored_sha256": "7edf1f33324766717133f7a4330f38b8c4725214176c296a831160a62ef94397",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v3/reference_before_run.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v3/reference_before_run.csv",
+      "source_bytes": 1431,
+      "source_sha256": "2251c8a6dd2dd3a065f77f918016aba7c584bb446456d65992da1f5b81cf72bf",
+      "stored_bytes": 1431,
+      "stored_sha256": "2251c8a6dd2dd3a065f77f918016aba7c584bb446456d65992da1f5b81cf72bf",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v3/results/comparison.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v3/results/comparison.csv",
+      "source_bytes": 10371,
+      "source_sha256": "0ea1b3c268640ea1a05f34528aee5db52c3b205bcd0fb0d89cbc41bfb0658de6",
+      "stored_bytes": 10371,
+      "stored_sha256": "0ea1b3c268640ea1a05f34528aee5db52c3b205bcd0fb0d89cbc41bfb0658de6",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v3/results/luna_a.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v3/results/luna_a.json",
+      "source_bytes": 5857,
+      "source_sha256": "8e157c38a94b82aaa2dc990f5810acd05383f81d624b0d5c4806ea56a26ba026",
+      "stored_bytes": 5857,
+      "stored_sha256": "8e157c38a94b82aaa2dc990f5810acd05383f81d624b0d5c4806ea56a26ba026",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/calibration_v3/results/luna_b.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/calibration_v3/results/luna_b.json",
+      "source_bytes": 5958,
+      "source_sha256": "8ab290a8cea2da4a575effd555d8434b8f03b201f37f2a5b91197721d33b9063",
+      "stored_bytes": 5958,
+      "stored_sha256": "8ab290a8cea2da4a575effd555d8434b8f03b201f37f2a5b91197721d33b9063",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/results/batch_01_classifications.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/results/batch_01_classifications.csv",
+      "source_bytes": 6439,
+      "source_sha256": "5285277853db81d375fa795673b2bc960c308c1e883a6d66157c822b25818419",
+      "stored_bytes": 6439,
+      "stored_sha256": "5285277853db81d375fa795673b2bc960c308c1e883a6d66157c822b25818419",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/results/batch_02_classifications.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/results/batch_02_classifications.csv",
+      "source_bytes": 6100,
+      "source_sha256": "632782fbb9ddf32e67c97c0da9af5716e23942c47c348fe4fc3c63974f40a83c",
+      "stored_bytes": 6100,
+      "stored_sha256": "632782fbb9ddf32e67c97c0da9af5716e23942c47c348fe4fc3c63974f40a83c",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/results/batch_03_classifications.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/results/batch_03_classifications.csv",
+      "source_bytes": 8920,
+      "source_sha256": "36d55b600b98f7b99d491a45c6635efe202d1600a28a1a23f646ef44553eae8d",
+      "stored_bytes": 8920,
+      "stored_sha256": "36d55b600b98f7b99d491a45c6635efe202d1600a28a1a23f646ef44553eae8d",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/results/batch_04_classifications.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/results/batch_04_classifications.csv",
+      "source_bytes": 7298,
+      "source_sha256": "ce5ef687838d0efc3ddd55d05ac03172f4ae8ac2c7faaaba9e831a9b35779bd0",
+      "stored_bytes": 7298,
+      "stored_sha256": "ce5ef687838d0efc3ddd55d05ac03172f4ae8ac2c7faaaba9e831a9b35779bd0",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/results/classifications.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/results/classifications.csv",
+      "source_bytes": 36176,
+      "source_sha256": "3a9d4db8991fe461882fa0f7f7328cb634d3acb95b49e172bc6d4d5a59ad9748",
+      "stored_bytes": 36176,
+      "stored_sha256": "3a9d4db8991fe461882fa0f7f7328cb634d3acb95b49e172bc6d4d5a59ad9748",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/review_batches.py",
+      "original_path": "Documents/week8_tool/output/classification_pilot/review_batches.py",
+      "source_bytes": 4453,
+      "source_sha256": "bcbb30bac5cbef1933ad1dd24964d617dcec500abe542eb951eead545f0b0934",
+      "stored_bytes": 4453,
+      "stored_sha256": "bcbb30bac5cbef1933ad1dd24964d617dcec500abe542eb951eead545f0b0934",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/batch_01.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/batch_01.json",
+      "source_bytes": 973994,
+      "source_sha256": "cc7a8144e51b490ca00f1efbe1e6d48824c971a17073259323ae8237c936ec82",
+      "stored_bytes": 973994,
+      "stored_sha256": "cc7a8144e51b490ca00f1efbe1e6d48824c971a17073259323ae8237c936ec82",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/batch_02.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/batch_02.json",
+      "source_bytes": 1136575,
+      "source_sha256": "c1d5e1c8cdc54ed6a496eabdba37d15cefccfa436586eb3f7e428a1c40f0cab5",
+      "stored_bytes": 1136575,
+      "stored_sha256": "c1d5e1c8cdc54ed6a496eabdba37d15cefccfa436586eb3f7e428a1c40f0cab5",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/batch_03.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/batch_03.json",
+      "source_bytes": 812910,
+      "source_sha256": "0739960fa00f63ef01c604a6c26e1a155f72f5b73d64e1a6c6a81a7d4e739f6b",
+      "stored_bytes": 812910,
+      "stored_sha256": "0739960fa00f63ef01c604a6c26e1a155f72f5b73d64e1a6c6a81a7d4e739f6b",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/batch_04.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/batch_04.json",
+      "source_bytes": 928753,
+      "source_sha256": "bfc133fba1b364807830392d4203470dc05fd39525d14b84e54267af9cb461b4",
+      "stored_bytes": 928753,
+      "stored_sha256": "bfc133fba1b364807830392d4203470dc05fd39525d14b84e54267af9cb461b4",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/results/batch_01.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/results/batch_01.json",
+      "source_bytes": 18100,
+      "source_sha256": "0d56b0de807062d7a0ab3e0e49cc6df885359c2349d55c02f71b650ec00f6467",
+      "stored_bytes": 18100,
+      "stored_sha256": "0d56b0de807062d7a0ab3e0e49cc6df885359c2349d55c02f71b650ec00f6467",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/results/batch_02.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/results/batch_02.json",
+      "source_bytes": 17509,
+      "source_sha256": "de1a1a09a9a4e7f1b5237cffe22fe9f9cdacb88f1979d206beefce02f705145f",
+      "stored_bytes": 17509,
+      "stored_sha256": "de1a1a09a9a4e7f1b5237cffe22fe9f9cdacb88f1979d206beefce02f705145f",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/results/batch_03.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/results/batch_03.json",
+      "source_bytes": 15028,
+      "source_sha256": "df77e79a81b6524642f8cc960a7af3ecb10d411af98a01a0c2e95c6bf683b5f2",
+      "stored_bytes": 15028,
+      "stored_sha256": "df77e79a81b6524642f8cc960a7af3ecb10d411af98a01a0c2e95c6bf683b5f2",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/results/batch_04.json",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/results/batch_04.json",
+      "source_bytes": 16315,
+      "source_sha256": "b1ce01e7a98ce724143d3e17b845c35e589f5dc665159daa9695eb8d57791c90",
+      "stored_bytes": 16315,
+      "stored_sha256": "b1ce01e7a98ce724143d3e17b845c35e589f5dc665159daa9695eb8d57791c90",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/results/classifications.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/results/classifications.csv",
+      "source_bytes": 54753,
+      "source_sha256": "b5a276c1b275b7a79d3a8461e7b51576e1b9170c5b4f03c6e647c8c418b763bc",
+      "stored_bytes": 54753,
+      "stored_sha256": "b5a276c1b275b7a79d3a8461e7b51576e1b9170c5b4f03c6e647c8c418b763bc",
+      "encoding": "original bytes"
+    },
+    {
+      "path": "classification/calibration/wave_100/results/spot_check.csv",
+      "original_path": "Documents/week8_tool/output/classification_pilot/wave_100/results/spot_check.csv",
+      "source_bytes": 9885,
+      "source_sha256": "d066356145eeab4dbd224980d02689e772de57f89249536963c3f5779e484104",
+      "stored_bytes": 9885,
+      "stored_sha256": "d066356145eeab4dbd224980d02689e772de57f89249536963c3f5779e484104",
+      "encoding": "original bytes"
+    }
+  ]
+}

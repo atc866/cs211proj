@@ -1,0 +1,10 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-dd8d0cd179f0b21e,LoggedMeasurementConfiguration-r16-IEs,reportType,5.5a.1,Logged Measurement Configuration,5.5a.1.3,Reception of the LoggedMeasurementConfiguration by the UE,needs_context,shared_field_name,reportType
+W4-dd8d0cd179f0b21e,LoggedMeasurementConfiguration-r16-IEs,reportType,5.5a.1,Logged Measurement Configuration,5.5a.1.2,Initiation,needs_context,container,LoggedMeasurementConfiguration
+W4-6db1e1c7c2eff5b8,ReportConfigInterRAT,reportType,5.5a.1,Logged Measurement Configuration,5.5a.1.3,Reception of the LoggedMeasurementConfiguration by the UE,needs_context,shared_field_name,reportType
+W4-8a16e1d8d4ede566,ReportConfigNR,reportType,5.5a.1,Logged Measurement Configuration,5.5a.1.3,Reception of the LoggedMeasurementConfiguration by the UE,needs_context,shared_field_name,reportType
+W4-1c4ebaf187fb6327,ReportConfigNR,reportType.cli-Periodical-r16,5.5a.1,Logged Measurement Configuration,5.5a.1.3,Reception of the LoggedMeasurementConfiguration by the UE,needs_context,container,reportType
+W4-836a61dacaea1b94,ReportConfigNR,reportType.reportOnScellActivation-r18,5.5a.1,Logged Measurement Configuration,5.5a.1.3,Reception of the LoggedMeasurementConfiguration by the UE,needs_context,container,reportType
+W4-6f12a84f96565e6a,ReportConfigNR,reportType.reportSFTD,5.5a.1,Logged Measurement Configuration,5.5a.1.3,Reception of the LoggedMeasurementConfiguration by the UE,needs_context,container,reportType
+W4-379c4006df92161b,ReportConfigNR,reportType.rxTxPeriodical-r17,5.5a.1,Logged Measurement Configuration,5.5a.1.3,Reception of the LoggedMeasurementConfiguration by the UE,needs_context,container,reportType
+W4-6805c738fbd22bb5,ReportConfigNR-SL-r16,reportType-r16,5.5a.1,Logged Measurement Configuration,5.5a.1.3,Reception of the LoggedMeasurementConfiguration by the UE,needs_context,shared_field_name,reportType

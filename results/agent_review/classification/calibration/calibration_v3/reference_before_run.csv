@@ -1,0 +1,7 @@
+candidate_id,group,structure,field_path,primary_category,secondary_category,reference_rationale
+W4-33c5387e2ba894f0,retest,MUSIM-Cell-SCG-ToRelease-r18,musim-CellToRelease-r18,functional,,The release list carries the UE preference. Its entries identify requested cells in the reporting procedure.
+W4-2ae29248aa7f8936,retest,NeedForGapsInfoNR-r16,intraFreq-needForGap-r16,functional,operational,Its immediate role is to carry gap requirements. A no-gap entry also gates inclusion of interruption information.
+W4-42e613f393164f07,retest,ApplicabilityReportConfig-r19,applicabilityConfigToAddModList-r19,operational,functional,A nonempty list is an explicit gate for including report entries in the reconfiguration response. The list also supplies sets of prediction-related parameters. Primary judgment is scoped to the supplied reception procedure.
+W4-293b1d476ca5e1c7,retest,SRS-CarrierSwitching,monitoringCells,functional,,The direct description identifies which serving cells are monitored. It does not show a separate operational decision.
+W4-afa8a65e372c6aa0,fresh,MUSIM-Cell-SCG-ToRelease-r18,scg-ReleasePreference-r18,functional,,The UE sets this field to communicate a preferred release of the SCG.
+W4-944225e5b1f92024,fresh,NeedForGapsInfoNR-r16,interFreq-needForGap-r16,functional,operational,The report carries per-band gap requirements. The no-gap value separately controls inclusion of interruption information.

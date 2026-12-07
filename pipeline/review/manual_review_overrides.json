@@ -81,17 +81,6 @@
       "reasoning": "`cellReselectionPriorities` controls cell selection priority, while `waitTime` starts T302 and informs upper layers that access barring applies. The release procedure specifies both actions separately; neither cancels or contradicts the other.",
       "consequence": "The wait timer can delay new access attempts by design. The retrieved pair does not establish an unintended access outage or conflicting cell selection rule.",
       "basis": "Manually checked the full RRCRelease handling and RRC_IDLE transition branches for both fields."
-    },
-    {
-      "candidate_ids": ["W4-17a39c6041f069c9", "W4-80f07fb95899a376"],
-      "status": "confirmed",
-      "category": "operational timer conflict",
-      "impact_domain": "radio-link recovery / reporting timer behavior",
-      "impact_severity": "Moderate, scenario-specific",
-      "clauses": ["5.5.4.1", "6.3.2"],
-      "reasoning": "For an eventTriggered report with numberOfTriggeringCells configured, clause 5.5.4.1 has a separate count-based branch that reaches report initiation without checking useT312 or starting T312. The useT312 description in clause 6.3.2 says TRUE requires the UE to use T312. When T310 is running and the count threshold is met, the field says the timer must be used but the applicable procedure branch omits the timer action.",
-      "consequence": "The UE may fail to start the configured T312 protection in the count-based reporting case. The exact connection-recovery consequence needs a timer-state scenario review, so impact is classified as moderate and scenario-specific.",
-      "basis": "Checked the complete first-cell, subsequent-cell, and numberOfTriggeringCells branches in TS 38.331 clause 5.5.4.1 against the useT312 field description in clause 6.3.2. The count-based branch does not perform the timer action required by the field description."
     }
   ],
   "advisor_seed_outside_screen": {

@@ -1,57 +1,86 @@
 # Current results
 
-## Generated weakness screen
+## Count
 
-The inventory contains **6,968 parameter records** and the automated pair screen produced **6,931 leads**. Every generated lead has a disposition. A lead is a possible relationship from co-use, similarity, name reuse, or a value-domain difference, not automatically a specification weakness.
+The inventory contains **6,968 parameter records**. The screen generated **6,931 candidate leads**. A lead is a relationship flagged for review, not a proven weakness. Current dispositions are:
 
-| Decision | Count |
-|---|---:|
-| Confirmed in generated screen | 2 |
-| Rejected as unsubstantiated screening lead | 6,929 |
-| Unresolved | 0 |
+| Decision | Count | Share of leads |
+|---|---:|---:|
+| Confirmed | 1 | 0.01% |
+| Rejected | 57 | 0.8% |
+| Unresolved | 6,873 | 99.2% |
 
-The confirmed generated findings are the project eRedCap cell-barring example and the `useT312` / `numberOfTriggeringCells` procedure conflict. The latter was absent from the earlier source-audit list because the generator's pair evidence did not show both labels in the same retrieved passage. The procedure-pilot review traced both fields through the full count-based branch in clause 5.5.4.1 and the field definition in clause 6.3.2.
+The screen categories and their current dispositions are:
 
-A rejected screen lead means its cited evidence did not establish a valid scenario with incompatible outcomes, material ambiguity, or duplicate behavior. It does not certify the entire specification or every external reference.
+| Category | Confirmed | Rejected | Unresolved | Total |
+|---|---:|---:|---:|---:|
+| Conflict | 1 | 0 | 0 | 1 |
+| Functional/operational compatibility | 0 | 3 | 3,789 | 3,792 |
+| Operational order or exception | 0 | 6 | 103 | 109 |
+| Ambiguity from reused name | 0 | 48 | 0 | 48 |
+| Redundancy or overlap | 0 | 0 | 200 | 200 |
+| Functional domain mismatch | 0 | 0 | 2,781 | 2,781 |
 
-## Source-checked findings
+These are screening categories. The project’s weakness types are conflict, ambiguity, and redundancy. A confirmed weakness requires evidence supporting a conflict, materially ambiguous reading, or redundant behavior. A rejection requires evidence for a screen-level exclusion or a targeted manual finding. Missing evidence leaves the lead unresolved.
 
-The source audit and Week 9 procedure pilot report **10 confirmed cases** across **9 issue patterns**. Two RedCap/eRedCap cell-barring cases are related manifestations of the same pattern.
+## Additional source-audit findings
 
-| Case | Type | Direct evidence | Impact assessment |
+The 6,931-row generated screen contains one confirmed eRedCap conflict seed. A separate direct source audit confirmed two additional findings that the generator had not emitted:
+
+| Finding | Type | Evidence | Supported impact |
 |---|---|---|---|
-| eRedCap 1Rx/2Rx cell barring (r18) | Conflict | TS 38.331 clauses 6.2.2 and 5.2.2.4.2: cross-ignore descriptions coexist with independent procedure tests. | High, scenario-specific cell-access impact. |
-| RedCap 1Rx/2Rx cell barring (r17) | Conflict | Same cross-ignore wording and procedure pattern in clauses 6.2.2 and 5.2.2.4.2. | High, scenario-specific cell-access impact. |
-| MUSIM aperiodic-gap field presence | Ambiguity / inconsistent presence condition | Clause 6.3.2 gives optionality wording that differs from the conditional-presence table for the shared field. | Moderate, scenario-specific interoperability risk. |
-| SCell beam ranking | Conflict | Clause 5.5.5.2 uses RSRP for SCell activation when available, while the activation configuration says `reportQuantityRS-Indexes` determines the sort quantity. | Moderate, could report a different beam than the configured RSRQ ranking. |
-| Altitude-based SSB bitmap selection | Ambiguity | Clause 6.3.2 allows hysteresis to extend altitude-range membership and applies a bitmap per range, without a priority rule for overlapping active ranges. | Moderate, measurement coverage and mobility reporting may differ. |
-| Event D2 moving-reference selection | Ambiguity | Clause 5.5.4.15a uses optional `eventD2PhysCellId` to select among configured moving reference locations, but the clauses do not state which applies if it is absent and multiple locations exist. | Moderate, event triggering and mobility reporting may differ. |
-| n2 best-cell history with `maxReportCells=1` | Conflict | Clauses 5.5.4.1 and 5.5.5.1 compare the best two cells but allow the report to retain only one prior neighbour. | Moderate, the UE may not reliably apply the n2 change-suppression condition. |
-| T312 with count-triggered events | Conflict | Clause 5.5.4.1's `numberOfTriggeringCells` branch starts reporting without the T312 action; clause 6.3.2 says `useT312=TRUE` requires use of T312. | Moderate, scenario-specific timer and recovery behavior. |
-| Tied H1 reporting triggers | Ambiguity | Clause 5.5.5.1 retains the event with the smallest altitude-threshold difference but gives no tie-break rule when two events have the same minimum. | Low to moderate, the retained measurement identity and timer can differ. |
-| n1 best-cell suppression on a subsequent trigger | Conflict | The field description limits sending to best-cell changes, but clause 5.5.4.1 initiates reporting for a subsequent triggering cell without applying that check. | Low to moderate, can cause extra reports and bypass suppression. |
+| RedCap 1Rx/2Rx cell barring (r17) | Conflict | The same cross-ignore field descriptions and independent 1Rx/2Rx procedure disjuncts appear in clauses 6.2.2 and 5.2.2.4.2 as in the eRedCap r18 case. | High, scenario-specific cell-access impact. |
+| MUSIM aperiodic-gap field presence | Ambiguity / inconsistent presence condition | Clause 6.3.2 says `musim-Starting-SFN-AndSubframe` is optional for aperiodic gap preference, while its conditional-presence table makes it mandatory for aperiodic configuration and absent otherwise. The same MUSIM-GapInfo is used in assistance and configuration contexts. A 3GPP CR submission describes the same inconsistency and possible UE/network presence disagreement; it was not pursued, so it is corroborating analysis rather than an adopted correction. | Moderate, scenario-specific interoperability risk for MUSIM gap signaling; broader service effects are not established. |
 
-The [Week 9 pilot review table](../results/week9_pilot_findings.csv) preserves all 33 reviewer findings, the original verdicts, our merged dispositions, cited clauses, scenarios, impacts, and unresolved limits. Four reviewer rows remain unresolved, representing three issue groups after deduplication; these include one QCL-SSB resource-mapping premise and several scope or value-range questions. Nineteen reviewer rows were rejected as resolved by the cited rules or as data/classification leads. Reviewer duplicates are counted once in the 10-case total.
+These two findings are recorded in [`pipeline/review/source_audit_findings.json`](../pipeline/review/source_audit_findings.json) and copied to `results/source_audit_findings.json`. They are outside the 6,931 generated-lead denominator. Thus the current source-audited total is **3 confirmed findings**, while the generated screen still has 1 confirmed, 57 rejected, and 6,873 unresolved leads. The [3GPP CR 4554 submission](https://portal.3gpp.org/DesktopModules/CRs/CrDetails.aspx?CrId=517773) identifies the MUSIM presence inconsistency and its interworking concern; the portal marks it NotPursued.
 
-The [3GPP CR 4554 submission](https://portal.3gpp.org/DesktopModules/CRs/CrDetails.aspx?CrId=517773) also describes the MUSIM presence discrepancy. The portal marks it NotPursued, so it corroborates the report but is not an adopted correction.
+## What the review missed
 
-## Classification results from the branch pilot
+The previous review changed **3,892 unresolved leads to rejected** because the retrieved excerpts did not already show incompatible outcomes. That was an error: lack of proof in a short excerpt is not proof that the complete rules are compatible. I restored the **3,789 functional/operational compatibility leads** and **103 order/exception leads** to unresolved status pending full pair-specific branch and outcome review.
 
-The branch's classification run covers **2,617 fields** in 105 batches, not the full 6,968-record inventory. The results label 1,276 functional, 1,331 operational, and 10 insufficient-evidence records, with 279 secondary-role labels. A separate audit lists **36 open flags**, including proposed primary-label changes and cases needing clearer evidence. Treat the batch classifications as a reviewed subset, not final whole-inventory totals.
+A second problem was treating different field paths or containers as proof against redundancy or domain mismatch. A path difference alone does not establish independent behavior, and a different ASN.1 domain under a separate structure does not establish whether two versioned fields keep the same semantic meaning. I reopened another **2,981 leads**: 200 redundancy/overlap leads and 2,781 functional domain mismatch leads. The pipeline now keeps all 6,873 pending leads open until the missing semantic scope, applicability, and behavior are checked.
 
-## Remaining limits
+Both field names appear together in retrieved excerpts for 378 compatibility leads and 9 order/exception leads. These co-mentions help locate source passages but do not determine whether the complete rules conflict. The 200 redundancy leads need a check of declarations, parent/child paths, presence conditions, allowed values, and independent procedure effects. The 2,781 domain leads need semantic matching across structures/releases and comparison of their valid uses.
 
-The Week 9 procedure pilot's input consisted of 473 measurement-reporting fields and 95 beam-failure-recovery fields. Its 33 reviewer rows are candidate findings, not a census of every possible defect. The pilot's T312 and measurement-reporting results were checked against the local TS 38.331 v19.3.0 clauses. Cross-spec checks against TS 38.321 and TS 38.213 resolved the no-dedicated-resource fallback and CSI-RS threshold claims; the QCL-SSB dangling-resource premise remains open because configuration validity is not established. The advisor's beam/handover scenario also remains separate and unvalidated.
+The **57 rejected leads** consist of 48 reused-name screen exclusions and 9 manually reviewed cases. Reused names across separately named ASN.1 structures are not, by themselves, ambiguous because the field paths identify separate scopes. The nine manual reviews cover PDCP branches, RLF timers, MIB values, and wait time/cell reselection priority. The single confirmed lead is the project eRedCap case.
 
-No security compromise or handshake failure is confirmed. The project has not demonstrated broader service interruption for the Week 9 reporting cases.
+## Highest-impact cases checked
+
+| Case | Possible impact | Decision |
+|---|---|---|
+| eRedCap 1Rx/2Rx cell barring | A UE that supports both modes may treat a cell as barred even though its supported 2Rx mode is allowed, preventing access to that cell. | **Confirmed** for the scenario in TS 38.331 clauses 6.2.2 and 5.2.2.4.2. High, scenario-specific impact. |
+| Beam measurement and handover | If a needed neighbor report is missing and the serving link fails first, service could be interrupted. | **Unvalidated advisor scenario**, outside the 6,931 leads. The source distinguishes `ssb-ToMeasure` (what to measure) from `includeBeamMeasurements` (whether per-beam values are reported). The exact configuration and alternate measurement/report paths still need checking. |
+| MIB SSB/PDCCH values | Inconsistent values could affect SIB1 acquisition. | **Rejected lead after manual review.** The cited procedure applies both values together; this pair did not show competing requirements. |
+| PDCP re-establishment and recovery | A wrong branch could affect bearer state or packet delivery. | **Six leads rejected after manual review.** The local procedures select explicit `else, if` branches or involve different bearer scopes. No security compromise was established. |
+
+The RLF timer pair was also rejected after manual review: setup, release, absence, and DAPS cases specify which timer source applies. It did not establish a conflict.
+
+## Impact and security
+
+The three source-audited findings have two high, scenario-specific cell-access impacts and one moderate, scenario-specific MUSIM interoperability risk. Impact remains **unassigned for 6,873 unresolved leads** because their scenarios and consequences still need review. The 57 rejected leads have no weakness impact assigned. No security compromise or handshake failure is confirmed. The beam/handover scenario remains a separate unvalidated hypothesis, not part of the confirmed count.
+
+These totals describe generated leads against the current TS 38.331 v19.3.0 source snapshot. Next, group the 6,873 unresolved leads by parent, procedure, and retrieved clause; then compare complete rule applicability, allowed values, branch precedence, cross-references, and resulting behavior. Other specifications and external references are not fully loaded. The advisor’s beam scenario still needs checks against TS 38.215, TS 38.133, and the complete applicable measurement-report configuration and network criteria.
 
 ## Files
 
-- [`results/evidence_review.html`](../results/evidence_review.html): searchable field-level reader for all 6,968 records.
-- [`results/findings.csv.gz`](../results/findings.csv.gz): all 6,931 generated leads and their dispositions.
-- [`results/week9_pilot_findings.csv`](../results/week9_pilot_findings.csv): merged Week 9 procedure-pilot findings and evidence.
-- [`results/summary.json`](../results/summary.json): generated-screen and source-audit totals.
-- [`results/week9_pilot_summary.json`](../results/week9_pilot_summary.json): pilot verdicts, deduplicated issues, and classification audit totals.
-- [`results/source_audit_findings.json`](../results/source_audit_findings.json): the two earlier findings outside the generated screen.
+- [`results/evidence_review.html`](../results/evidence_review.html): searchable field-by-field reader with cited evidence and procedure context for all 6,968 records.
+- `results/findings.csv.gz`: complete lead list with category, disposition, impact, severity, and review method.
+- `results/summary.json`: generated-lead totals by status and category, impact counts, review-correction notes, and the separate source-audit count.
+- `results/source_audit_findings.json`: two additional source-audited findings outside the generated-lead denominator.
+- `pipeline/review/manual_review_overrides.json`: the nine manually checked cases and separate advisor scenario.
+- `pipeline/review/output/review_evidence.jsonl.gz`: source passages and reasoning for each lead.
 
-See [`METHOD.md`](METHOD.md) for the pipeline and decision rule.
+See [how the analysis works](METHOD.md) for definitions and the review rules.
+
+## Separate agent review archive
+
+The [agent classification process](../results/agent_review/classification/README.md) and [weakness-analysis run index](../results/agent_review/weakness_analysis/README.md) preserve the 2,617-field agent review and the pilot plus rounds 2–4 for Codex and Gemini. These saved review outputs have independent scopes and verdicts. They have not been reconciled into the generated screening or source-audit counts on this page.
+
+
+## Week 9 procedure pilot (separate review)
+
+The imported Week 9 pilot contains 33 reviewer rows from measurement-reporting and beam-failure-recovery procedures. Our separate adjudication marked 9 rows confirmed, 20 rejected, and 4 unresolved; after deduplication these represent 7 confirmed issue groups and 3 unresolved groups. Six confirmed groups are outside the generated leads; one group overlaps a generated lead. This pilot has not been reconciled against the newer main-branch screening and agent rounds, so do not add its counts to the source-audited total above. See [`week9_pilot_findings.csv`](../results/week9_pilot_findings.csv) and [`week9_pilot_summary.json`](../results/week9_pilot_summary.json).
+
+## New agent impact analyses
+
+The latest agent archive contains 80 source-supported reviewer rows across the pilot and Rounds 2–4. Its impact analysis assigns 29 High, 27 Medium, 11 Low, and 13 Informational ratings. These are row-level ratings, not unique weakness counts: providers repeat claims, and some causes recur across rounds. The impact reports classify possible consequences of the original claims; they do not revalidate the underlying weaknesses. In particular, Round 2 CR-10 and Round 4 VER-REEST-001 describe the same conditional-handover recovery control-flow issue and should be presented as one issue pending the cross-round deduplication. See [`fresh impact analysis index`](../results/agent_review/impact_analysis/fresh_spec_review/README.md) and [`manual sample review`](MANUAL_SAMPLE_REVIEW.md).

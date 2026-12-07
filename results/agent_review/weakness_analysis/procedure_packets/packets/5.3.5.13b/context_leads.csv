@@ -1,0 +1,2 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-570393035e65e970,RRCReconfiguration-IEs,radioBearerConfig,5.3.5.13b,SCG deactivation,5.3.5.13b,SCG deactivation,needs_context,shared_field_name,radioBearerConfig

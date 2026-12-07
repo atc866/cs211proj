@@ -1,0 +1,3 @@
+candidate_id,structure,field_path,packet_clause,procedure_title,supporting_clause,clause_title,link_status,evidence_types,matched_terms
+W4-56262c2fc1e7ff02,MaxMIMO-LayerPreferenceFR2-2-r17,reducedMaxMIMO-LayersFR2-2-r17,5.7.4.3a,Setting the contents of OverheatingAssistance IE,5.7.4.3a,Setting the contents of OverheatingAssistance IE,needs_context,shared_field_name,reducedMaxMIMO-LayersFR2-2
+W4-0ac1fbf3c792ce35,OverheatingAssistance-r17,reducedMaxMIMO-LayersFR2-2,5.7.4.3a,Setting the contents of OverheatingAssistance IE,5.7.4.3a,Setting the contents of OverheatingAssistance IE,needs_context,shared_field_name,reducedMaxMIMO-LayersFR2-2
