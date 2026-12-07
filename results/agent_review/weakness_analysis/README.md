@@ -2,7 +2,7 @@
 
 ## Scope and evidence
 
-This collection preserves the separate agent/LLM weakness review against TS 38.331 v19.3.0. The pilot covered measurement reporting and beam failure recovery. Round 2 covered radio bearer configuration (§5.3.5.6) and conditional reconfiguration (§5.3.5.13), including applicable reception steps in §5.3.5.3. Round 3 covered RRC connection release (§5.3.8) and resume (§5.3.13).
+This collection preserves the separate agent/LLM weakness review against TS 38.331 v19.3.0. The pilot covered measurement reporting and beam failure recovery. Round 2 covered radio bearer configuration (§5.3.5.6) and conditional reconfiguration (§5.3.5.13), including applicable reception steps in §5.3.5.3. Round 3 covered RRC connection release (§5.3.8) and resume (§5.3.13). Round 4 adds RLF-report and recovery claims; its files are preserved under `round_4/` and summarized in the separate impact-analysis archive.
 
 The inputs combine original field evidence, agent-assigned primary and secondary roles, and inclusion reasons. A row can supply indirect context rather than a direct rule for the selected field. [Procedure packets](procedure_packets/README.md) contain full locally indexed clause text, routed fields, and possible context links. Their historical README explains routing and evidence limitations. The [coverage index](procedure_packets/coverage.csv) and [field catalog](procedure_packets/field_catalog.csv) are useful starting points.
 
@@ -43,8 +43,10 @@ The saved verifier uses `supported`, `resolved_by_spec`, `insufficient_evidence`
 | round_2/gemini | 18 | 16 | 1 | 1 | 0 | [results](round_2/gemini/verified_findings.csv) |
 | round_3/codex | 11 | 7 | 3 | 1 | 0 | [results](round_3/codex/verified_findings.csv) |
 | round_3/gemini | 12 | 10 | 1 | 1 | 0 | [results](round_3/gemini/verified_findings.csv) |
+| round_4/codex | 13 | 11 | 2 | 0 | 0 | [results](round_4/codex/verified_findings.csv) |
+| round_4/gemini | 11 | 10 | 1 | 0 | 0 | [results](round_4/gemini/verified_findings.csv) |
 
-Each run directory also contains `functional_candidates.csv`, `operational_candidates.csv`, and `cross_track_candidates.csv`. These are first-pass claims rather than extra confirmed findings. [summary.json](summary.json) records their per-track counts and each verifier's verdict totals.
+Each Round 2–4 run directory also contains `functional_candidates.csv`, `operational_candidates.csv`, and `cross_track_candidates.csv`. These are first-pass claims rather than extra confirmed findings. [summary.json](summary.json) records their per-track counts and each verifier's verdict totals.
 
 Counts are per run. Findings may overlap between Codex and Gemini and between rounds, so no combined unique-weakness total is asserted. Reconcile the claims and adjudicate evidence before adding anything to the [pipeline's confirmed findings](../../../docs/RESULTS.md).
 
@@ -53,6 +55,8 @@ Counts are per run. Findings may overlap between Codex and Gemini and between ro
 1. Choose a run and open its `verified_findings.csv`; IDs are local to that run. Follow retained source/merged finding IDs to the candidate files in the same directory.
 2. Match the cited candidate IDs and field paths to [the classification review](../classification/README.md), then inspect the [input evidence](inputs/) and exact procedure packet clauses.
 3. Read the complete applicability branches and relevant external references before accepting an implementation-impact claim.
+
+Round 4 contains 13 Codex and 11 Gemini verifier rows (11 and 10 `supported`, respectively); these round-level rows can overlap across providers and do not represent unique weaknesses. See [the manual source review](../../../docs/MANUAL_SAMPLE_REVIEW.md) for independently checked examples, deduplication, and caveats.
 
 The six large input CSVs are stored losslessly as gzip, including the original 145 MiB resume and 132 MiB conditional-reconfiguration files. From the repository root, use `gzip -dc results/agent_review/weakness_analysis/inputs/rrc_connection_resume.csv.gz > /tmp/rrc_connection_resume.csv`, or stream with Python's `gzip.open(..., 'rt', encoding='utf-8-sig', newline='')` and `csv.DictReader` after increasing `csv.field_size_limit(100_000_000)`. The same command pattern applies to every `.csv.gz` input.
 
